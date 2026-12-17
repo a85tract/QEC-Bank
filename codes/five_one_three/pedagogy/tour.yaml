@@ -1,0 +1,56 @@
+version: 1
+title: "Five-qubit code: read perfection from four mixed checks"
+subtitle: "Cyclic XZZX incidence, non-CSS commutation, and a complete single-fault syndrome table."
+lattices:
+  main: {entry: five_one_three, label: "five cyclic qubit positions"}
+item_notes:
+  main:
+    incidence:
+      "0":
+        label: "First cyclic generator"
+        explanation: "XZZX_ acts on four consecutive cyclic positions and leaves the fifth idle."
+      "1":
+        label: "One-step translate"
+        explanation: "_XZZX shifts the same Pauli word by one position."
+      "2":
+        label: "Wrapped translate"
+        explanation: "X_XZZ shows the word after it wraps through cyclic position zero."
+      "3":
+        label: "Fourth independent row"
+        explanation: "ZX_XZ completes an independent generating set; the remaining cyclic translate is dependent."
+steps:
+  - title: "Begin with a cycle, not a spatial lattice"
+    narrative: "The five black nodes are algebraic cyclic positions. Four mixed-Pauli relations generate the stabilizer; the pentagonal placement displays translation symmetry and makes no hardware-locality claim."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "five_one_three.build incidence coordinates and stabilizer rank"}
+    refs: [laflamme1996perfect, bennett1996mixed]
+  - title: "The seed word mixes X and Z"
+    narrative: "Select the first generator. Its exact word is XZZX_: two X actions, two Z actions, and one idle position. Exhausting the whole stabilizer row space finds no nonidentity pure-X or pure-Z element, so this is genuinely non-CSS rather than only a mixed choice of generators."
+    state: {lattice: main, mode: incidence, filter: all, highlight: 0}
+    origin: {kind: verified, method: "five_one_three.STABILIZERS[0] and nonzero stabilizer row-space enumeration"}
+    refs: [laflamme1996perfect, gottesman1997stabilizer]
+  - title: "Translate the word once"
+    narrative: "The next row is the one-site cyclic translate _XZZX. Translation changes which fault anticommutes with the row while preserving its mixed-Pauli shape."
+    state: {lattice: main, mode: incidence, filter: all, highlight: 1}
+    origin: {kind: verified, method: "five_one_three.STABILIZERS[1]"}
+    refs: [laflamme1996perfect]
+  - title: "Wrap through the cyclic boundary"
+    narrative: "The third generator, X_XZZ, makes the wrap explicit: the support is cyclic even though the drawing has a chosen top node. The incidence graph, rather than geometric distance, is the invariant object."
+    state: {lattice: main, mode: incidence, filter: all, highlight: 2}
+    origin: {kind: verified, method: "five_one_three.STABILIZERS[2]"}
+    refs: [laflamme1996perfect]
+  - title: "Mixed rows still commute"
+    narrative: "The fourth row completes a rank-four independent set. For every pair, the number of unlike overlapping Paulis is even, so the symplectic inner product vanishes although no nontrivial stabilizer is purely X or purely Z."
+    state: {lattice: main, mode: incidence, filter: all, highlight: 3}
+    origin: {kind: verified, method: "CheckMatrix.validate symplectic products"}
+    refs: [laflamme1996perfect, gottesman1997stabilizer]
+  - title: "Perfection is a syndrome statement"
+    narrative: "Enumerating X, Y, and Z on every single position gives a distinct nonzero stabilizer syndrome for every such fault. The syndrome space is therefore used without collisions at the single-fault level."
+    state: {lattice: main, mode: incidence, filter: all, highlight: 0}
+    origin: {kind: verified, method: "single-qubit Pauli syndrome enumeration from cm.stab"}
+    refs: [laflamme1996perfect, bennett1996mixed]
+  - title: "Close the distance proof, then interrogate"
+    narrative: "XXXXX and ZZZZZ are a logical X/Z pair. Multiplying either by the first stabilizer gives a weight-three logical representative, while syndrome injectivity excludes weight one and two. Now select any check and track a chosen fault around the cycle; its four anticommutation bits are the exact lookup address."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "logical normalizer, stabilizer equivalence, and syndrome-bijection reproduction"}
+    refs: [laflamme1996perfect, gottesman1997stabilizer]
