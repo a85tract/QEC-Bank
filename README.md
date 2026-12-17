@@ -1,5 +1,7 @@
 # QEC-Bank
 
+[![Tests](https://github.com/a85tract/QEC-Bank/actions/workflows/tests.yml/badge.svg)](https://github.com/a85tract/QEC-Bank/actions/workflows/tests.yml)
+
 QEC-Bank is a machine-checked dataset of quantum error-correcting codes. Each
 entry records a code family, its concrete instances, their parameters, and
 where every number comes from.
@@ -49,6 +51,27 @@ print(cm.n, cm.k, exact_distance(cm)[0])   # 13 1 3
 Each `codes/<id>/instances.yaml` lists the parameters of the recorded
 instances and their claims, so every `verified` value of n, k, and d for these
 codes can be recomputed this way.
+
+## Codes with full source
+
+`codes/` holds the entry text, the instance data, and the constructor for 13
+codes: the [[4,2,2]] code, the [[5,1,3]] code, the Steane code, the
+[[15,1,3]] quantum Reed-Muller code, the 6.6.6 color code, the surface code,
+the toric code, the Bacon-Shor code, the honeycomb Floquet code, the
+dynamic-automorphism 2D color code, the bivariate bicycle codes, the quantum
+expander code, and the Haah cubic code. The remaining entries are published
+as data under `exports/` and on the site.
+
+## Running the tests
+
+```sh
+pip install numpy pyyaml jsonschema pytest
+python -m pytest
+```
+
+The suite covers the `qeclib` modules. It also rebuilds every instance
+recorded under `codes/` and recomputes its `verified` values of n and k, and
+of d for instances of up to 40 qubits.
 
 ## License
 
