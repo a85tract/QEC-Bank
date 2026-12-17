@@ -7,7 +7,7 @@ statement: >-
   syndrome bits.
 why_it_matters: >-
   Quantum-expander and related HGP memories have code-capacity algorithms, but
-  the Atlas cannot compare their operational memory performance until the
+  QEC-Bank cannot compare their operational memory performance until the
   extraction circuit, detector model, decoder, and noise normalization are one
   versioned executable contract.
 current_proxy: >-

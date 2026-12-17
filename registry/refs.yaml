@@ -1,4 +1,4 @@
-# Controlled bibkey vocabulary for structured Atlas citations. ``alias_of``
+# Controlled bibkey vocabulary for structured QEC-Bank citations. ``alias_of``
 # preserves an explicitly known alternate key without treating it as a second
 # paper. Existing structured keys remain canonical when a fetch-verified T11
 # sweep used a different key for the same paper.

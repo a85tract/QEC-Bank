@@ -7,4 +7,4 @@
 - {id: qldpc, name: qLDPC, definition: "Bounded check weight and qubit degree as n grows", parents: []}
 - {id: subsystem, name: Subsystem, definition: "Has a nontrivial gauge group", parents: []}
 - {id: dynamical, name: Dynamical / Floquet, definition: "Defined by a measurement schedule with period > 1", parents: []}
-- {id: textbook, name: Textbook spine, definition: "Seed group 1 of the Atlas", parents: [small-code]}
+- {id: textbook, name: Textbook spine, definition: "Seed group 1 of QEC-Bank", parents: [small-code]}

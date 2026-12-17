@@ -86,5 +86,5 @@
 - id: none-known
   name: No standard decoder known
   type: none
-  description: Marks an honest algorithmic gap where the Atlas has no broadly accepted decoder for the stated code and noise setting.
+  description: Marks an honest algorithmic gap where QEC-Bank has no broadly accepted decoder for the stated code and noise setting.
   refs: []
