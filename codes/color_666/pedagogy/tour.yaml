@@ -1,0 +1,89 @@
+version: 1
+title: "6.6.6 color code: faces, color boundaries, and one logical string"
+subtitle: "Grow the Steane patch, pair X/Z checks on every face, then follow a string to the matching boundary."
+lattices:
+  d3:
+    {entry: color_666, instance: d3_triangle, label: "distance-three color-code triangle"}
+  d5:
+    {entry: color_666, instance: d5_triangle, label: "distance-five color-code triangle"}
+item_notes:
+  d3:
+    construction:
+      "0":
+        label: "Blue boundary face"
+        explanation: "This clipped face has four data vertices and carries both an X and a Z stabilizer."
+    logical:
+      "0":
+        label: "Distance-three logical X"
+        explanation: "X on the three left-boundary data sites commutes with every face check."
+      "1":
+        label: "Distance-three logical Z"
+        explanation: "Z on the same odd support anticommutes with the logical X exactly once modulo two."
+  d5:
+    construction:
+      "2":
+        label: "Green bulk hexagon"
+        explanation: "All six surrounding data sites belong to this face."
+      "9":
+        label: "Green color boundary"
+        explanation: "Green string excitations may condense at this side of the triangle."
+    incidence:
+      "2":
+        label: "X check on the green bulk face"
+        explanation: "This is row two of the shared face-incidence matrix in the X half of the CSS check matrix."
+      "11":
+        label: "Z check on the same green bulk face"
+        explanation: "Nine X rows come first, so item eleven is the Z partner of face item two."
+    logical:
+      "0":
+        label: "Distance-five logical X"
+        explanation: "The left-boundary representative contains five X operators."
+      "1":
+        label: "Distance-five logical Z"
+        explanation: "The matching five-site Z representative crosses logical X on an odd number of qubits."
+steps:
+  - title: "Start with the smallest triangle"
+    narrative: "Seven data qubits and three colored faces make the distance-three patch. Each colored region is geometry, not a Pauli type: the same region will supply one X check and one Z check. This is the Steane block seen as the first member of a growing topological family."
+    state: {lattice: d3, mode: construction, filter: all}
+    origin: {kind: verified, method: "constructor.site_indices(3) + constructor.face_data(3)"}
+    refs: [bombin2006topological, chamberland2020triangular]
+  - title: "Inspect a clipped boundary face"
+    narrative: "The highlighted blue face has four vertices because the bulk hexagon is cut by two sides of the finite triangle. Boundary weight is therefore part of the patch convention; the name 6.6.6 describes the bulk and does not force every finite check to have weight six."
+    state: {lattice: d3, mode: construction, filter: all, highlight: 0}
+    origin: {kind: verified, method: "constructor.face_data(3)[0]"}
+    refs: [bombin2006topological, chamberland2020triangular]
+  - title: "Grow without changing the local rule"
+    narrative: "The distance-five patch has nineteen data sites and nine faces. The highlighted interior face now has all six neighbors, while the clipped faces still terminate the three sides. Growth repeats one incidence grammar instead of concatenating seven-qubit blocks."
+    state: {lattice: d5, mode: construction, filter: all, highlight: 2}
+    origin: {kind: verified, method: "constructor.face_data(5)[2] + CheckMatrix.n"}
+    refs: [bombin2006topological, chamberland2020triangular]
+  - title: "Name the boundary, not just the edge"
+    narrative: "The highlighted side is the green color boundary. A green string may terminate there because its endpoint excitation condenses at that boundary. Red, green, and blue boundaries are not interchangeable with the Pauli-boundary taxonomy used by other color-code patches."
+    state: {lattice: d5, mode: construction, filter: all, highlight: 9}
+    origin: {kind: curated, ref: kesselring2024anyon}
+    refs: [bombin2007homological, kesselring2024anyon]
+  - title: "Turn one face into an X stabilizer"
+    narrative: "Switch to incidence mode. The highlighted X check is the product of X on the six vertices of the same green bulk face. Every neighboring face shares zero or two vertices with it, which is the geometric parity behind commutation with all Z checks."
+    state: {lattice: d5, mode: incidence, filter: X, highlight: 2}
+    origin: {kind: verified, method: "CheckMatrix.from_css(face_incidence, face_incidence) + CheckMatrix.validate"}
+    refs: [bombin2006topological]
+  - title: "Pair it with the Z stabilizer"
+    narrative: "The highlighted Z row has exactly the same six-qubit support as the preceding X row. Self-duality is literal equality of the two incidence matrices here; it is what lets a transversal Hadamard exchange the check families instead of leaving the codespace."
+    state: {lattice: d5, mode: incidence, filter: Z, highlight: 11}
+    origin: {kind: verified, method: "constructor._incidence_matrix(5, faces) used as HX and HZ"}
+    refs: [bombin2006topological]
+  - title: "Follow the protected boundary string"
+    narrative: "Logical X and logical Z use the five data sites on the left boundary. Each face overlaps that support evenly, so both strings commute with every stabilizer. Their shared support has odd size, so X and Z anticommute; exact CSS enumeration finds no lighter nontrivial logical for this instance."
+    state: {lattice: d5, mode: logical, filter: all}
+    origin: {kind: verified, method: "constructor.logical_support(5) + qeclib.distance.exact_distance"}
+    refs: [bombin2007homological, chamberland2020triangular]
+  - title: "Unfold the branching picture"
+    narrative: "In the color-code picture, three colored string sectors meet and can branch. Under a local Clifford unfolding, the same protected data becomes attached surface-code sheets; the triangle boundary is a fold, not three independent logical qubits. This second picture is useful when adapting matching decoders."
+    state: {lattice: d5, mode: logical, filter: all, highlight: 0}
+    origin: {kind: curated, ref: kubica2015unfolding}
+    refs: [kubica2015unfolding, delfosse2014projection]
+  - title: "Interrogate color, Pauli type, and boundary separately"
+    narrative: "Leave the distance-five patch in free exploration. In construction mode, select a face color or boundary; in incidence mode, compare the X and Z rows on that face; in logical mode, inspect the protected string. Keeping these three labels separate prevents the most common category error in finite color-code diagrams."
+    state: {lattice: d5, mode: construction, filter: all}
+    origin: {kind: verified, method: "color-666-three-color-triangle-scene-v1"}
+    refs: [bombin2006topological, kesselring2024anyon]

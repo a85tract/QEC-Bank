@@ -1,0 +1,2170 @@
+{
+  "assertions": [
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Expanding the selected triangular face boundaries gives identical binary X- and Z-check matrices. Their sparse symplectic rows are the universal executable object used for commutation, rank, logical, and small-distance checks.",
+        "origin": {
+          "converter": "color_666.build face incidence -> CheckMatrix.from_css",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "bombin2006topological",
+          "chamberland2020triangular"
+        ],
+        "rung": "R1",
+        "type": "symplectic-css-checks"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:0@c902fe42dc86f7d96273f26d7e853dfe44f792987de1c14ac88378bc7876389a",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/0",
+      "source_sha256": "c902fe42dc86f7d96273f26d7e853dfe44f792987de1c14ac88378bc7876389a",
+      "version_id": "atlas-assertion:color_666:views:0@sha256:c902fe42dc86f7d96273f26d7e853dfe44f792987de1c14ac88378bc7876389a"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Remove every third point from an integer triangular index grid and read the removed points as face centers. The six surrounding sites form a bulk hexagon, while clipping at the three sides gives boundary faces. The resulting face-incidence matrix is used for both X and Z checks; even face weights and even pairwise overlaps make the CSS commutation visible before any rank calculation.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "bombin2006topological",
+          "chamberland2020triangular"
+        ],
+        "rung": "R2",
+        "type": "vertex-face-css"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:1@3c9ce841ec08fc8654c7c1916fd85f8b01a1cd6fbd9c00a12db0b765d0517969",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/1",
+      "source_sha256": "3c9ce841ec08fc8654c7c1916fd85f8b01a1cd6fbd9c00a12db0b765d0517969",
+      "version_id": "atlas-assertion:color_666:views:1@sha256:3c9ce841ec08fc8654c7c1916fd85f8b01a1cd6fbd9c00a12db0b765d0517969"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Red, green, and blue strings are deformable by multiplying face checks. A colored string may end only on the matching color boundary. In the triangular patch, representatives of different colors and Pauli types describe one protected logical pair rather than three independent qubits.",
+        "origin": {
+          "kind": "curated",
+          "ref": "bombin2007homological"
+        },
+        "refs": [
+          "bombin2007homological",
+          "kesselring2024anyon"
+        ],
+        "rung": "R2",
+        "type": "colored-homology"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:2@606cdefc3cbf5224da61c61c94649d67c413af8a29c68492becedde79ba0d7fb",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/2",
+      "source_sha256": "606cdefc3cbf5224da61c61c94649d67c413af8a29c68492becedde79ba0d7fb",
+      "version_id": "atlas-assertion:color_666:views:2@sha256:606cdefc3cbf5224da61c61c94649d67c413af8a29c68492becedde79ba0d7fb"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "A local Clifford unfolding turns the triangular color-code data into attached surface-code sheets. The three color boundaries become a folded arrangement of rough and smooth boundary sectors, explaining why color-code strings branch while the unfolded strings look surface-code-like.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kubica2015unfolding"
+        },
+        "refs": [
+          "kubica2015unfolding"
+        ],
+        "rung": "R5",
+        "type": "folded-surface-code"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:3@6b4cd25f53c2f4f92f29d949affc623b9eaa506e8687aa5f8d9d9c62919565fc",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/3",
+      "source_sha256": "6b4cd25f53c2f4f92f29d949affc623b9eaa506e8687aa5f8d9d9c62919565fc",
+      "version_id": "atlas-assertion:color_666:views:3@sha256:6b4cd25f53c2f4f92f29d949affc623b9eaa506e8687aa5f8d9d9c62919565fc"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "With perfect syndrome, maximum-likelihood decoding maps to a random three-body Ising problem: one data-qubit error couples the three colored checks meeting that vertex. The dictionary exposes correlations that a naive independent matching of defect pairs would discard.",
+        "origin": {
+          "kind": "curated",
+          "ref": "katzgraber2009threshold"
+        },
+        "refs": [
+          "katzgraber2009threshold"
+        ],
+        "rung": "R5",
+        "type": "random-three-body-ising"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:4@a61ed81e15f43ca26f6d432600c872fffc46a88cd7ef3f6f364018289f2fbdc7",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:4",
+      "index": 4,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/4",
+      "source_sha256": "a61ed81e15f43ca26f6d432600c872fffc46a88cd7ef3f6f364018289f2fbdc7",
+      "version_id": "atlas-assertion:color_666:views:4@sha256:a61ed81e15f43ca26f6d432600c872fffc46a88cd7ef3f6f364018289f2fbdc7"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "A boundary is specified by which anyons condense there, not merely by the pigment used in a drawing. This separates the three color boundaries used by this constructor from Pauli boundaries and gives a precise language for surgery interfaces and domain walls.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kesselring2024anyon"
+        },
+        "refs": [
+          "kesselring2024anyon"
+        ],
+        "rung": "R5",
+        "type": "anyon-condensation"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:5@02f38978f86e7c1c5c1e5e905864b3682543974ea897371b4ee8c8d167458bb2",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:5",
+      "index": 5,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/5",
+      "source_sha256": "02f38978f86e7c1c5c1e5e905864b3682543974ea897371b4ee8c8d167458bb2",
+      "version_id": "atlas-assertion:color_666:views:5@sha256:02f38978f86e7c1c5c1e5e905864b3682543974ea897371b4ee8c8d167458bb2"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The two-dimensional locality-preserving gate bound stops at the Clifford level. The color code saturates that useful level through its transversal Clifford structure, but universality needs a mechanism such as injection, distillation, switching, or surgery that is not one constant-depth local gate on the isolated patch.",
+        "origin": {
+          "kind": "curated",
+          "ref": "bravyi2013classification"
+        },
+        "refs": [
+          "bravyi2013classification"
+        ],
+        "rung": "R5",
+        "type": "locality-bound"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:6@a3a0207b074612fc7447a9eecdb82a165e40ba882c4344c9a7382332159c2439",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:6",
+      "index": 6,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/6",
+      "source_sha256": "a3a0207b074612fc7447a9eecdb82a165e40ba882c4344c9a7382332159c2439",
+      "version_id": "atlas-assertion:color_666:views:6@sha256:a3a0207b074612fc7447a9eecdb82a165e40ba882c4344c9a7382332159c2439"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Small color-code encoding tensors can be contracted and their logical operators pushed through the network. Contraction constructs a new larger code with its own boundary data; it is not permission to infer a finite 6.6.6 patch from the bulk tiling name alone.",
+        "origin": {
+          "kind": "curated",
+          "ref": "farrelly2022localtensor"
+        },
+        "refs": [
+          "farrelly2022localtensor"
+        ],
+        "rung": "R5",
+        "type": "tensor-network"
+      },
+      "evidence_id": "atlas-evidence:color_666:views:7@aacc59fd6abbb17a33f433c844389ba7958e359120a5556113ca3a30e2ba5ab6",
+      "field": "views",
+      "id": "atlas-assertion:color_666:views:7",
+      "index": 7,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/views/7",
+      "source_sha256": "aacc59fd6abbb17a33f433c844389ba7958e359120a5556113ca3a30e2ba5ab6",
+      "version_id": "atlas-assertion:color_666:views:7@sha256:aacc59fd6abbb17a33f433c844389ba7958e359120a5556113ca3a30e2ba5ab6"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:categories:0@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "field": "categories",
+      "id": "atlas-assertion:color_666:categories:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/categories/0",
+      "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "version_id": "atlas-assertion:color_666:categories:0@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "topological",
+        "origin": {
+          "kind": "curated",
+          "ref": "bombin2006topological"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:categories:1@bc3ccc2ae11cc1239490f4a800dd2f79c1fbdfd03e46e68f1bc313007d178a9f",
+      "field": "categories",
+      "id": "atlas-assertion:color_666:categories:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/categories/1",
+      "source_sha256": "bc3ccc2ae11cc1239490f4a800dd2f79c1fbdfd03e46e68f1bc313007d178a9f",
+      "version_id": "atlas-assertion:color_666:categories:1@sha256:bc3ccc2ae11cc1239490f4a800dd2f79c1fbdfd03e46e68f1bc313007d178a9f"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "qldpc",
+        "origin": {
+          "kind": "curated",
+          "ref": "bombin2007optimal"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:categories:2@24e49703d3fc631454ff35c72cba14e73094e62c64929c4fc043cb4d34c7a98f",
+      "field": "categories",
+      "id": "atlas-assertion:color_666:categories:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/categories/2",
+      "source_sha256": "24e49703d3fc631454ff35c72cba14e73094e62c64929c4fc043cb4d34c7a98f",
+      "version_id": "atlas-assertion:color_666:categories:2@sha256:24e49703d3fc631454ff35c72cba14e73094e62c64929c4fc043cb4d34c7a98f"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "mwpm",
+        "noise": "code-capacity Pauli noise with perfect syndrome on a three-color triangular boundary",
+        "notes": "Projection or restriction turns each color-pair sector into a surface-code matching problem, then a lifting step reconciles the correlated projections into one color-code correction. Boundary connected components are part of the algorithm; applying the closed-surface lifting rule unchanged can reduce the effective distance.",
+        "refs": [
+          "delfosse2014projection",
+          "chamberland2020triangular"
+        ],
+        "status": "research-grade"
+      },
+      "evidence_id": "atlas-evidence:color_666:decoders:0@a9068633a4147dfccb75d980bc149bb9d63d424a92a98129d7d3045f4a6a63d8",
+      "field": "decoders",
+      "id": "atlas-assertion:color_666:decoders:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/decoders/0",
+      "source_sha256": "a9068633a4147dfccb75d980bc149bb9d63d424a92a98129d7d3045f4a6a63d8",
+      "version_id": "atlas-assertion:color_666:decoders:0@sha256:a9068633a4147dfccb75d980bc149bb9d63d424a92a98129d7d3045f4a6a63d8"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "mwpm",
+        "noise": "perfect-syndrome Pauli noise on the standard triangular patch with all three color boundaries retained in one nonorientable matching graph",
+        "notes": "Möbius matching folds the three boundary sectors into a single graph so that a pairing can cross the seam instead of choosing three independent color projections. Its numerical performance is decoder- and noise-model-specific, so this entry does not attach a bare threshold to the check matrix.",
+        "refs": [
+          "sahay2022mobius"
+        ],
+        "status": "research-grade"
+      },
+      "evidence_id": "atlas-evidence:color_666:decoders:1@60caf5a62cdc281f2d1418b915876b93845019d685bc6637af42501cc3e85d49",
+      "field": "decoders",
+      "id": "atlas-assertion:color_666:decoders:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/decoders/1",
+      "source_sha256": "60caf5a62cdc281f2d1418b915876b93845019d685bc6637af42501cc3e85d49",
+      "version_id": "atlas-assertion:color_666:decoders:1@sha256:60caf5a62cdc281f2d1418b915876b93845019d685bc6637af42501cc3e85d49"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "mwpm",
+        "noise": "repeated circuit-level syndrome extraction with detector events, correlated faults, and a specified measurement schedule",
+        "notes": "Circuit-level matching must be built from the actual detector error model. Flag outcomes, superdense or middle-out extraction, and the reconciliation rule change the graph and its weights; results for one circuit are not an extraction-independent property of the 6.6.6 family.",
+        "refs": [
+          "chamberland2020triangular",
+          "gidney2023color",
+          "lee2025colordecoder"
+        ],
+        "status": "research-grade"
+      },
+      "evidence_id": "atlas-evidence:color_666:decoders:2@bc7c6b27ad0ee8f299f061bbeba1aff92fc204f5ec22d4bbb938f1c926f6d00c",
+      "field": "decoders",
+      "id": "atlas-assertion:color_666:decoders:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/decoders/2",
+      "source_sha256": "bc7c6b27ad0ee8f299f061bbeba1aff92fc204f5ec22d4bbb938f1c926f6d00c",
+      "version_id": "atlas-assertion:color_666:decoders:2@sha256:bc7c6b27ad0ee8f299f061bbeba1aff92fc204f5ec22d4bbb938f1c926f6d00c"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one parallel physical-H layer; self-duality swaps each paired X/Z face stabilizer and exchanges the declared logical X and Z representatives",
+        "gate": "H",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bombin2006topological"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:operations:0@94a40b1b8eefdc9dc857da82f92997d18746c7bd9ec137453fc1432d554c5ed6",
+      "field": "operations",
+      "id": "atlas-assertion:color_666:operations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/operations/0",
+      "source_sha256": "94a40b1b8eefdc9dc857da82f92997d18746c7bd9ec137453fc1432d554c5ed6",
+      "version_id": "atlas-assertion:color_666:operations:0@sha256:94a40b1b8eefdc9dc857da82f92997d18746c7bd9ec137453fc1432d554c5ed6"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one parallel layer with physical S on even row-major qubit labels and S-dagger on odd labels; every face contains equal bipartition counts, while the odd left-boundary representative maps X_L to i X_L Z_L; reversing the physical pattern implements the logical dagger",
+        "gate": "S in the declared boundary-logical convention",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bombin2006topological"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:operations:1@e34ec2c0d79b9b86926dbf22e13caf04052eafcc9702c6614542f00d7cbd50f1",
+      "field": "operations",
+      "id": "atlas-assertion:color_666:operations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/operations/1",
+      "source_sha256": "e34ec2c0d79b9b86926dbf22e13caf04052eafcc9702c6614542f00d7cbd50f1",
+      "version_id": "atlas-assertion:color_666:operations:1@sha256:e34ec2c0d79b9b86926dbf22e13caf04052eafcc9702c6614542f00d7cbd50f1"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one pairwise physical-CNOT layer between corresponding data qubits; alignment, routing, syndrome extraction, and recovery are additional",
+        "gate": "CNOT between aligned patches",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bombin2006topological"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:operations:2@a59195b9912b215cc0908cbbdc1670993d01f5e596173abcf776b2f77cd14e7c",
+      "field": "operations",
+      "id": "atlas-assertion:color_666:operations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/operations/2",
+      "source_sha256": "a59195b9912b215cc0908cbbdc1670993d01f5e596173abcf776b2f77cd14e7c",
+      "version_id": "atlas-assertion:color_666:operations:2@sha256:a59195b9912b215cc0908cbbdc1670993d01f5e596173abcf776b2f77cd14e7c"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "compatible color-boundary interfaces, an ancilla region, repeated joint checks, decoding, and feed-forward; the cited low-overhead layout mixes 6.6.6 and 4.8.8 regions",
+        "gate": "joint logical Pauli measurements",
+        "level": "measurement-based Clifford interface",
+        "mechanism": "surgery",
+        "origin": {
+          "kind": "claimed",
+          "ref": "thomsen2024lowoverhead"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:operations:3@5fc79a7a92c7cbb801b764e1ef9a5f3742c32ed5d7b18c831b489ec63f01071e",
+      "field": "operations",
+      "id": "atlas-assertion:color_666:operations:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/operations/3",
+      "source_sha256": "5fc79a7a92c7cbb801b764e1ef9a5f3742c32ed5d7b18c831b489ec63f01071e",
+      "version_id": "atlas-assertion:color_666:operations:3@sha256:5fc79a7a92c7cbb801b764e1ef9a5f3742c32ed5d7b18c831b489ec63f01071e"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "a prepared or distilled resource state, verification or acceptance, logical Pauli measurements, and classical feed-forward; the cited factory uses color-code lattice surgery rather than adding a native transversal non-Clifford gate to the isolated patch",
+        "gate": "non-Clifford gate by magic-state injection or distillation",
+        "level": "non-Clifford resource protocol",
+        "mechanism": "measurement-based",
+        "origin": {
+          "kind": "claimed",
+          "ref": "lee2025magiccolor"
+        }
+      },
+      "evidence_id": "atlas-evidence:color_666:operations:4@5e1e03e1d09d5722887c77d4583c3e4dd87bf44ef92478d17cd2fe13ba0f2595",
+      "field": "operations",
+      "id": "atlas-assertion:color_666:operations:4",
+      "index": 4,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/operations/4",
+      "source_sha256": "5e1e03e1d09d5722887c77d4583c3e4dd87bf44ef92478d17cd2fe13ba0f2595",
+      "version_id": "atlas-assertion:color_666:operations:4@sha256:5e1e03e1d09d5722887c77d4583c3e4dd87bf44ef92478d17cd2fe13ba0f2595"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The smallest triangular member was encoded and used for logical operations. This realizes the Steane/color-code intersection at fixed distance, not growth of the 6.6.6 family.",
+        "platform": "trapped-ion seven-qubit triangular block",
+        "refs": [
+          "nigg2014topological"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:color_666:realizations:0@9d125d8c83edd7a2954805bc3558b0a9008650434da9a49f28d8ae67c8cc4ab3",
+      "field": "realizations",
+      "id": "atlas-assertion:color_666:realizations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/realizations/0",
+      "source_sha256": "9d125d8c83edd7a2954805bc3558b0a9008650434da9a49f28d8ae67c8cc4ab3",
+      "version_id": "atlas-assertion:color_666:realizations:0@sha256:9d125d8c83edd7a2954805bc3558b0a9008650434da9a49f28d8ae67c8cc4ab3"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Fault-tolerant Clifford primitives on small color-code blocks were combined with logical magic-state preparation and injection. The universal protocol includes the injected resource; it is not a universal transversal gate set of one two-dimensional patch.",
+        "platform": "trapped-ion fault-tolerant logical processor",
+        "refs": [
+          "postler2022universal"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:color_666:realizations:1@8337bd3cd00f40b721c7b7fbab88834955dd0421223f599bf8f832ab7ea95480",
+      "field": "realizations",
+      "id": "atlas-assertion:color_666:realizations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/realizations/1",
+      "source_sha256": "8337bd3cd00f40b721c7b7fbab88834955dd0421223f599bf8f832ab7ea95480",
+      "version_id": "atlas-assertion:color_666:realizations:1@sha256:8337bd3cd00f40b721c7b7fbab88834955dd0421223f599bf8f832ab7ea95480"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Many small color-code blocks were moved and coupled through transversal logical operations inside a larger architecture. The experiment is a multi-block operation result, not an increasing-distance memory test.",
+        "platform": "reconfigurable neutral-atom logical architecture",
+        "refs": [
+          "bluvstein2024logical"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:color_666:realizations:2@56c7ec896c35f7d515850c05334ce1c3191731b7a800b9b3d242f68b84f8b9f6",
+      "field": "realizations",
+      "id": "atlas-assertion:color_666:realizations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/realizations/2",
+      "source_sha256": "56c7ec896c35f7d515850c05334ce1c3191731b7a800b9b3d242f68b84f8b9f6",
+      "version_id": "atlas-assertion:color_666:realizations:2@sha256:56c7ec896c35f7d515850c05334ce1c3191731b7a800b9b3d242f68b84f8b9f6"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Two finite code sizes were operated with repeated syndrome extraction, hardware-specific decoding, transversal Clifford gates, magic-state injection, and logical teleportation by surgery. Size scaling, gate benchmarks, and surgery are distinct claims with distinct observables.",
+        "platform": "superconducting triangular color-code processor",
+        "refs": [
+          "lacroix2025scaling"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:color_666:realizations:3@51367b5d5df4a1d0d811e1fd3c0bed84591c43e4541dbb1a2000cf05cac39933",
+      "field": "realizations",
+      "id": "atlas-assertion:color_666:realizations:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/realizations/3",
+      "source_sha256": "51367b5d5df4a1d0d811e1fd3c0bed84591c43e4541dbb1a2000cf05cac39933",
+      "version_id": "atlas-assertion:color_666:realizations:3@sha256:51367b5d5df4a1d0d811e1fd3c0bed84591c43e4541dbb1a2000cf05cac39933"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "This entry fixes the honeycomb bulk tiling and one explicit triangular three-color boundary convention inside the wider family of 2D color codes on trivalent, face-three-colorable cellulations.",
+        "refs": [
+          "bombin2006topological",
+          "bombin2007homological"
+        ],
+        "target": "color_code_2d",
+        "type": "special_case_of"
+      },
+      "evidence_id": "atlas-evidence:color_666:relations:0@a4a33812dd0b8a9334e20e8da42b7fb9a915bacfecffa2db4339d0971205eee5",
+      "field": "relations",
+      "id": "atlas-assertion:color_666:relations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/relations/0",
+      "source_sha256": "a4a33812dd0b8a9334e20e8da42b7fb9a915bacfecffa2db4339d0971205eee5",
+      "version_id": "atlas-assertion:color_666:relations:0@sha256:a4a33812dd0b8a9334e20e8da42b7fb9a915bacfecffa2db4339d0971205eee5"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "Local Clifford unfolding maps a closed 2D color code to two surface-code copies; for the triangular boundary, the copies remain attached along a fold. This is an equivalence dictionary, not the constructor recipe used for the exact face-incidence matrix here.",
+        "refs": [
+          "kubica2015unfolding"
+        ],
+        "target": "surface",
+        "type": "product_of"
+      },
+      "evidence_id": "atlas-evidence:color_666:relations:1@e58bacf008b1aaaaddc4988ba730ef9c7fb512adeafb4e94d2f1ced8aea5cc7a",
+      "field": "relations",
+      "id": "atlas-assertion:color_666:relations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/relations/1",
+      "source_sha256": "e58bacf008b1aaaaddc4988ba730ef9c7fb512adeafb4e94d2f1ced8aea5cc7a",
+      "version_id": "atlas-assertion:color_666:relations:1@sha256:e58bacf008b1aaaaddc4988ba730ef9c7fb512adeafb4e94d2f1ced8aea5cc7a"
+    },
+    {
+      "applies_to": {
+        "id": "atlas-entity:color_666#subject",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "The 6.6.6 and 4.8.8 tilings realize the same abstract 2D color-code order, while face weights, finite-boundary staircases, qubit counts, and extraction circuits differ and must not be transferred numerically.",
+        "refs": [
+          "bombin2007optimal"
+        ],
+        "target": "color_488",
+        "type": "same_bulk_phase_as"
+      },
+      "evidence_id": "atlas-evidence:color_666:relations:2@01f2671af13e0b32336f6b7e25b15971321dc04eb72057eaad95a995caba3a11",
+      "field": "relations",
+      "id": "atlas-assertion:color_666:relations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "preserve-narrow-child-scope",
+      "source_locator": "color_666/card.yaml#/relations/2",
+      "source_sha256": "01f2671af13e0b32336f6b7e25b15971321dc04eb72057eaad95a995caba3a11",
+      "version_id": "atlas-assertion:color_666:relations:2@sha256:01f2671af13e0b32336f6b7e25b15971321dc04eb72057eaad95a995caba3a11"
+    }
+  ],
+  "compatibility_projection": {
+    "status": "exact",
+    "value": "class"
+  },
+  "completion_scopes": [
+    {
+      "authority": "C2 does not transfer child completeness to parent",
+      "entity_id": "eczoo-entity:triangular_color#collection",
+      "status": "new-broad-skeleton",
+      "tier": "T0"
+    },
+    {
+      "authority": "existing Atlas completion evidence",
+      "entity_id": "atlas-entity:color_666#subject",
+      "status": "preserved-child-scope",
+      "tier": "T3"
+    }
+  ],
+  "decision_class": "scoped-expansion",
+  "entities": [
+    {
+      "collection_semantics": [
+        "property-class"
+      ],
+      "form": "collection",
+      "id": "eczoo-entity:triangular_color#collection",
+      "lineage": {
+        "action": "carried-forward",
+        "previous_version_ids": [
+          "eczoo-entity:triangular_color#collection@qec-atlas-eczoo-ontology-v1"
+        ],
+        "superseded_by_entity_ids": [],
+        "supersedes_entity_ids": []
+      },
+      "ontology_version": "qec-atlas-eczoo-ontology-v2",
+      "projection": {
+        "status": "exact",
+        "value": "class"
+      },
+      "provenance": {
+        "authority": "T206+C1-C7",
+        "evidence_locators": [
+          "atlas:atlas/color_666/card.yaml#/identity",
+          "atlas:atlas/color_666/card.yaml#/eczoo/zoo_id",
+          "t205:docs/lit/color_666/color_666-foundations.md",
+          "t206:codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml",
+          "owner:docs/design-references/2026-08-29-t207-atlas-eczoo-crosswalk-v1-owner-decision.md"
+        ]
+      },
+      "scope_boundary": "Carried forward from the accepted T206 denotation.",
+      "source_node_ids": [
+        "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color"
+      ],
+      "status": "active",
+      "subject_role": "code",
+      "version_id": "eczoo-entity:triangular_color#collection@qec-atlas-eczoo-ontology-v2"
+    },
+    {
+      "collection_semantics": [
+        "indexed-family"
+      ],
+      "form": "collection",
+      "id": "atlas-entity:color_666#subject",
+      "lineage": {
+        "action": "atlas-scope-made-explicit",
+        "previous_version_ids": [
+          "atlas-page:color_666@legacy-subject"
+        ],
+        "superseded_by_entity_ids": [],
+        "supersedes_entity_ids": []
+      },
+      "ontology_version": "qec-atlas-eczoo-ontology-v2",
+      "projection": {
+        "status": "exact",
+        "value": "family"
+      },
+      "provenance": {
+        "authority": "C2-scoped-expansion",
+        "evidence_locators": [
+          "atlas:atlas/color_666/card.yaml#/identity",
+          "atlas:atlas/color_666/card.yaml#/eczoo/zoo_id",
+          "t205:docs/lit/color_666/color_666-foundations.md",
+          "t206:codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml",
+          "owner:docs/design-references/2026-08-29-t207-atlas-eczoo-crosswalk-v1-owner-decision.md"
+        ]
+      },
+      "scope_boundary": "Triangular trivalent-boundary 6.6.6 patches represented by Atlas.",
+      "source_node_ids": [
+        "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color"
+      ],
+      "status": "active",
+      "subject_role": "code",
+      "version_id": "atlas-entity:color_666#subject@qec-atlas-eczoo-ontology-v2"
+    }
+  ],
+  "formalization": {
+    "constructor_relation": "parameterized-generator",
+    "coverage": "exact",
+    "domain": "parameterized",
+    "formal_ir_v2": {
+      "bridge": "exact-v1-finite-payload-envelope-v1",
+      "expected_payload_comparison": "byte-and-semantic-identical",
+      "replay_required": true,
+      "schema": "qec-atlas-formal-ir-v2",
+      "target_path": "computed/formal_ir/atlas-formal-ir-v2.jsonl"
+    },
+    "id": "atlas-formalization:color_666",
+    "instance_role": "member",
+    "instances": [
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "3e18aa728af65df142e09dc4edb28882373a345f1b52a300ce1eca5a1434f04a",
+          "payload_sha256": "5b19b82c01616decfc34d962d462ef28c7fe36ce6c473f500a43bce29c3dc014",
+          "semantic_hash": "ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2"
+        },
+        "id": "atlas-instance:color_666:d3_triangle",
+        "label": "d3_triangle",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2:small-exact-distance-enumeration:fb6feb4857beb0b5798bdb50fd76507d16785a1855d556ee66349d7b5b81a142@1",
+            "certificate:ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2:structural-validity:a74b63f9895cf1c35666ef46ca10a308726c93ec2982687ae2279e73ba31d633@1"
+          ],
+          "instance_record_sha256": "61cf6f0fa615b3850c17059cf062b34a8a8cbf889bd7a4c547f746ab56181fb8",
+          "lean_report_sha256": "01931f594b825a4eb85c91eaf0261b4b2373f80607707a05719ef18819263168",
+          "semantic_hash": "ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "de52a56b4160ca54c9ddd1ae515b10ed74b2cf018c0556322d827f53e97f6c4f",
+        "v2_envelope_id": "formal-ir-v2:color_666:d3_triangle"
+      },
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "3e18aa728af65df142e09dc4edb28882373a345f1b52a300ce1eca5a1434f04a",
+          "payload_sha256": "e2d73c099e08d30ecd5d629db0705962645373158e0bb7394353176991fd586b",
+          "semantic_hash": "5aa729fd32cf837925fe0aa6939a9de4d5b2824557bb6f4cd9ccb3a9a07bdc6e"
+        },
+        "id": "atlas-instance:color_666:d5_triangle",
+        "label": "d5_triangle",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:5aa729fd32cf837925fe0aa6939a9de4d5b2824557bb6f4cd9ccb3a9a07bdc6e:structural-validity:d89c77fa5ccae36a1205358e0065c1c1db6d9ad7a8ad28625c3a6dd4c9ac42e4@1"
+          ],
+          "instance_record_sha256": "c734e4dea947670480dc3a01ea2e25d8918aeb6c95a619ef9a3efbd3fce1dee8",
+          "lean_report_sha256": "9399e8016a3c2f0a028a9b31201afcce9c18d311c4f3eb76dde678aef145ffd9",
+          "semantic_hash": "5aa729fd32cf837925fe0aa6939a9de4d5b2824557bb6f4cd9ccb3a9a07bdc6e"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "6b2d32e4b2ac34d2235d375f51aa07986f96525dfb8e0c99ec7796383e6a5a9c",
+        "v2_envelope_id": "formal-ir-v2:color_666:d5_triangle"
+      },
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "3e18aa728af65df142e09dc4edb28882373a345f1b52a300ce1eca5a1434f04a",
+          "payload_sha256": "1c4d10f9ad399d8207b77615809ab112adb85ba8f4f14ee089fbd7ca155b7d4f",
+          "semantic_hash": "974b58bc1202ba9672f5aaf80ae26a8734868f2009e1aab1571d94fc4fe57541"
+        },
+        "id": "atlas-instance:color_666:d7_triangle",
+        "label": "d7_triangle",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:974b58bc1202ba9672f5aaf80ae26a8734868f2009e1aab1571d94fc4fe57541:structural-validity:8e28acd4ae18917e9f1926743fc84860c02dc5440b780c7f02094b04eff16ff6@1"
+          ],
+          "instance_record_sha256": "c56cca464bed5b05382fda119548978328980263e0343589ad02cf780c23dab6",
+          "lean_report_sha256": "24cb804b8e136882e2be38c3a6353ed4455f87bdfe085718c4abea4f5a011e59",
+          "semantic_hash": "974b58bc1202ba9672f5aaf80ae26a8734868f2009e1aab1571d94fc4fe57541"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "ebf5a4302235c1628687a5511a5efde2124ea13117802e011fd3545bd5eae52d",
+        "v2_envelope_id": "formal-ir-v2:color_666:d7_triangle"
+      }
+    ],
+    "lean": {
+      "checker": "qec-atlas-lean-complete-v1",
+      "checker_semantics": "unchanged",
+      "envelope_only_change": true,
+      "expected_instances": 3,
+      "replay_required": true,
+      "target_path": "computed/lean_proofs/complete-v2/certificate-set.json"
+    },
+    "scope_status": "clean",
+    "target_entity_id": "atlas-entity:color_666#subject"
+  },
+  "hold": {
+    "clean_coverage": true,
+    "ids": [],
+    "migration_blocking": false,
+    "state": "none"
+  },
+  "id": "color_666",
+  "identities": {
+    "assertion_ids": [
+      "atlas-assertion:color_666:views:0",
+      "atlas-assertion:color_666:views:1",
+      "atlas-assertion:color_666:views:2",
+      "atlas-assertion:color_666:views:3",
+      "atlas-assertion:color_666:views:4",
+      "atlas-assertion:color_666:views:5",
+      "atlas-assertion:color_666:views:6",
+      "atlas-assertion:color_666:views:7",
+      "atlas-assertion:color_666:categories:0",
+      "atlas-assertion:color_666:categories:1",
+      "atlas-assertion:color_666:categories:2",
+      "atlas-assertion:color_666:decoders:0",
+      "atlas-assertion:color_666:decoders:1",
+      "atlas-assertion:color_666:decoders:2",
+      "atlas-assertion:color_666:operations:0",
+      "atlas-assertion:color_666:operations:1",
+      "atlas-assertion:color_666:operations:2",
+      "atlas-assertion:color_666:operations:3",
+      "atlas-assertion:color_666:operations:4",
+      "atlas-assertion:color_666:realizations:0",
+      "atlas-assertion:color_666:realizations:1",
+      "atlas-assertion:color_666:realizations:2",
+      "atlas-assertion:color_666:realizations:3",
+      "atlas-assertion:color_666:relations:0",
+      "atlas-assertion:color_666:relations:1",
+      "atlas-assertion:color_666:relations:2"
+    ],
+    "entity_ids": [
+      "eczoo-entity:triangular_color#collection",
+      "atlas-entity:color_666#subject"
+    ],
+    "evidence_ids": [
+      "atlas-evidence:color_666:views:0@c902fe42dc86f7d96273f26d7e853dfe44f792987de1c14ac88378bc7876389a",
+      "atlas-evidence:color_666:views:1@3c9ce841ec08fc8654c7c1916fd85f8b01a1cd6fbd9c00a12db0b765d0517969",
+      "atlas-evidence:color_666:views:2@606cdefc3cbf5224da61c61c94649d67c413af8a29c68492becedde79ba0d7fb",
+      "atlas-evidence:color_666:views:3@6b4cd25f53c2f4f92f29d949affc623b9eaa506e8687aa5f8d9d9c62919565fc",
+      "atlas-evidence:color_666:views:4@a61ed81e15f43ca26f6d432600c872fffc46a88cd7ef3f6f364018289f2fbdc7",
+      "atlas-evidence:color_666:views:5@02f38978f86e7c1c5c1e5e905864b3682543974ea897371b4ee8c8d167458bb2",
+      "atlas-evidence:color_666:views:6@a3a0207b074612fc7447a9eecdb82a165e40ba882c4344c9a7382332159c2439",
+      "atlas-evidence:color_666:views:7@aacc59fd6abbb17a33f433c844389ba7958e359120a5556113ca3a30e2ba5ab6",
+      "atlas-evidence:color_666:categories:0@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "atlas-evidence:color_666:categories:1@bc3ccc2ae11cc1239490f4a800dd2f79c1fbdfd03e46e68f1bc313007d178a9f",
+      "atlas-evidence:color_666:categories:2@24e49703d3fc631454ff35c72cba14e73094e62c64929c4fc043cb4d34c7a98f",
+      "atlas-evidence:color_666:decoders:0@a9068633a4147dfccb75d980bc149bb9d63d424a92a98129d7d3045f4a6a63d8",
+      "atlas-evidence:color_666:decoders:1@60caf5a62cdc281f2d1418b915876b93845019d685bc6637af42501cc3e85d49",
+      "atlas-evidence:color_666:decoders:2@bc7c6b27ad0ee8f299f061bbeba1aff92fc204f5ec22d4bbb938f1c926f6d00c",
+      "atlas-evidence:color_666:operations:0@94a40b1b8eefdc9dc857da82f92997d18746c7bd9ec137453fc1432d554c5ed6",
+      "atlas-evidence:color_666:operations:1@e34ec2c0d79b9b86926dbf22e13caf04052eafcc9702c6614542f00d7cbd50f1",
+      "atlas-evidence:color_666:operations:2@a59195b9912b215cc0908cbbdc1670993d01f5e596173abcf776b2f77cd14e7c",
+      "atlas-evidence:color_666:operations:3@5fc79a7a92c7cbb801b764e1ef9a5f3742c32ed5d7b18c831b489ec63f01071e",
+      "atlas-evidence:color_666:operations:4@5e1e03e1d09d5722887c77d4583c3e4dd87bf44ef92478d17cd2fe13ba0f2595",
+      "atlas-evidence:color_666:realizations:0@9d125d8c83edd7a2954805bc3558b0a9008650434da9a49f28d8ae67c8cc4ab3",
+      "atlas-evidence:color_666:realizations:1@8337bd3cd00f40b721c7b7fbab88834955dd0421223f599bf8f832ab7ea95480",
+      "atlas-evidence:color_666:realizations:2@56c7ec896c35f7d515850c05334ce1c3191731b7a800b9b3d242f68b84f8b9f6",
+      "atlas-evidence:color_666:realizations:3@51367b5d5df4a1d0d811e1fd3c0bed84591c43e4541dbb1a2000cf05cac39933",
+      "atlas-evidence:color_666:relations:0@a4a33812dd0b8a9334e20e8da42b7fb9a915bacfecffa2db4339d0971205eee5",
+      "atlas-evidence:color_666:relations:1@e58bacf008b1aaaaddc4988ba730ef9c7fb512adeafb4e94d2f1ced8aea5cc7a",
+      "atlas-evidence:color_666:relations:2@01f2671af13e0b32336f6b7e25b15971321dc04eb72057eaad95a995caba3a11"
+    ],
+    "formalization_id": "atlas-formalization:color_666",
+    "instance_ids": [
+      "atlas-instance:color_666:d3_triangle",
+      "atlas-instance:color_666:d5_triangle",
+      "atlas-instance:color_666:d7_triangle"
+    ],
+    "page_id": "atlas-page:color_666",
+    "source_node_ids": [
+      "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color"
+    ]
+  },
+  "instances": [
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "3e18aa728af65df142e09dc4edb28882373a345f1b52a300ce1eca5a1434f04a",
+        "payload_sha256": "5b19b82c01616decfc34d962d462ef28c7fe36ce6c473f500a43bce29c3dc014",
+        "semantic_hash": "ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2"
+      },
+      "id": "atlas-instance:color_666:d3_triangle",
+      "label": "d3_triangle",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2:small-exact-distance-enumeration:fb6feb4857beb0b5798bdb50fd76507d16785a1855d556ee66349d7b5b81a142@1",
+          "certificate:ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2:structural-validity:a74b63f9895cf1c35666ef46ca10a308726c93ec2982687ae2279e73ba31d633@1"
+        ],
+        "instance_record_sha256": "61cf6f0fa615b3850c17059cf062b34a8a8cbf889bd7a4c547f746ab56181fb8",
+        "lean_report_sha256": "01931f594b825a4eb85c91eaf0261b4b2373f80607707a05719ef18819263168",
+        "semantic_hash": "ca511e62e161400d9e15ca3663206dbedb454b2590a9dcf973285b892034e2e2"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "de52a56b4160ca54c9ddd1ae515b10ed74b2cf018c0556322d827f53e97f6c4f",
+      "v2_envelope_id": "formal-ir-v2:color_666:d3_triangle"
+    },
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "3e18aa728af65df142e09dc4edb28882373a345f1b52a300ce1eca5a1434f04a",
+        "payload_sha256": "e2d73c099e08d30ecd5d629db0705962645373158e0bb7394353176991fd586b",
+        "semantic_hash": "5aa729fd32cf837925fe0aa6939a9de4d5b2824557bb6f4cd9ccb3a9a07bdc6e"
+      },
+      "id": "atlas-instance:color_666:d5_triangle",
+      "label": "d5_triangle",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:5aa729fd32cf837925fe0aa6939a9de4d5b2824557bb6f4cd9ccb3a9a07bdc6e:structural-validity:d89c77fa5ccae36a1205358e0065c1c1db6d9ad7a8ad28625c3a6dd4c9ac42e4@1"
+        ],
+        "instance_record_sha256": "c734e4dea947670480dc3a01ea2e25d8918aeb6c95a619ef9a3efbd3fce1dee8",
+        "lean_report_sha256": "9399e8016a3c2f0a028a9b31201afcce9c18d311c4f3eb76dde678aef145ffd9",
+        "semantic_hash": "5aa729fd32cf837925fe0aa6939a9de4d5b2824557bb6f4cd9ccb3a9a07bdc6e"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "6b2d32e4b2ac34d2235d375f51aa07986f96525dfb8e0c99ec7796383e6a5a9c",
+      "v2_envelope_id": "formal-ir-v2:color_666:d5_triangle"
+    },
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "3e18aa728af65df142e09dc4edb28882373a345f1b52a300ce1eca5a1434f04a",
+        "payload_sha256": "1c4d10f9ad399d8207b77615809ab112adb85ba8f4f14ee089fbd7ca155b7d4f",
+        "semantic_hash": "974b58bc1202ba9672f5aaf80ae26a8734868f2009e1aab1571d94fc4fe57541"
+      },
+      "id": "atlas-instance:color_666:d7_triangle",
+      "label": "d7_triangle",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:974b58bc1202ba9672f5aaf80ae26a8734868f2009e1aab1571d94fc4fe57541:structural-validity:8e28acd4ae18917e9f1926743fc84860c02dc5440b780c7f02094b04eff16ff6@1"
+        ],
+        "instance_record_sha256": "c56cca464bed5b05382fda119548978328980263e0343589ad02cf780c23dab6",
+        "lean_report_sha256": "24cb804b8e136882e2be38c3a6353ed4455f87bdfe085718c4abea4f5a011e59",
+        "semantic_hash": "974b58bc1202ba9672f5aaf80ae26a8734868f2009e1aab1571d94fc4fe57541"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "ebf5a4302235c1628687a5511a5efde2124ea13117802e011fd3545bd5eae52d",
+      "v2_envelope_id": "formal-ir-v2:color_666:d7_triangle"
+    }
+  ],
+  "legacy_card": {
+    "categories": [
+      {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      },
+      {
+        "id": "topological",
+        "origin": {
+          "kind": "curated",
+          "ref": "bombin2006topological"
+        }
+      },
+      {
+        "id": "qldpc",
+        "origin": {
+          "kind": "curated",
+          "ref": "bombin2007optimal"
+        }
+      }
+    ],
+    "claim_gaps": [
+      {
+        "property": "d",
+        "target": "wanted:certified-lower-bounds"
+      }
+    ],
+    "decoders": [
+      {
+        "id": "mwpm",
+        "noise": "code-capacity Pauli noise with perfect syndrome on a three-color triangular boundary",
+        "notes": "Projection or restriction turns each color-pair sector into a surface-code matching problem, then a lifting step reconciles the correlated projections into one color-code correction. Boundary connected components are part of the algorithm; applying the closed-surface lifting rule unchanged can reduce the effective distance.",
+        "refs": [
+          "delfosse2014projection",
+          "chamberland2020triangular"
+        ],
+        "status": "research-grade"
+      },
+      {
+        "id": "mwpm",
+        "noise": "perfect-syndrome Pauli noise on the standard triangular patch with all three color boundaries retained in one nonorientable matching graph",
+        "notes": "Möbius matching folds the three boundary sectors into a single graph so that a pairing can cross the seam instead of choosing three independent color projections. Its numerical performance is decoder- and noise-model-specific, so this entry does not attach a bare threshold to the check matrix.",
+        "refs": [
+          "sahay2022mobius"
+        ],
+        "status": "research-grade"
+      },
+      {
+        "id": "mwpm",
+        "noise": "repeated circuit-level syndrome extraction with detector events, correlated faults, and a specified measurement schedule",
+        "notes": "Circuit-level matching must be built from the actual detector error model. Flag outcomes, superdense or middle-out extraction, and the reconciliation rule change the graph and its weights; results for one circuit are not an extraction-independent property of the 6.6.6 family.",
+        "refs": [
+          "chamberland2020triangular",
+          "gidney2023color",
+          "lee2025colordecoder"
+        ],
+        "status": "research-grade"
+      }
+    ],
+    "description": "A self-dual CSS family cut from the hexagonal tiling: data qubits occupy vertices, and every three-colored face carries both an X check and a Z check on the same support. The finite patch has one red, one green, and one blue boundary, so same-colored strings may terminate while a boundary-to-boundary string remains logical. The constructor fixes the standard odd-distance triangle explicitly; the bulk label 6.6.6 alone would not specify those finite boundaries or the qubit count.",
+    "eczoo": {
+      "classification": "variant",
+      "source": {
+        "blob_url": "https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml",
+        "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+        "page_url": "https://errorcorrectionzoo.org/c/triangular_color",
+        "path": "codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml",
+        "repository_url": "https://github.com/errorcorrectionzoo/eczoo_data",
+        "retrieved_on": "2026-08-05",
+        "sha256": "94de45a54cd7fe6ba4a8aa245c600905afa37a3e81ce48df1bfb549de81b954d"
+      },
+      "status": "mapped",
+      "zoo_id": "triangular_color"
+    },
+    "fit": {
+      "platforms": [
+        "nearest-neighbour-hexagonal-array",
+        "trapped-ion-all-to-all",
+        "neutral-atom-reconfigurable",
+        "superconducting-planar-array"
+      ],
+      "tasks": [
+        "fault-tolerant-memory",
+        "transversal-Clifford-operations",
+        "lattice-surgery"
+      ]
+    },
+    "id": "color_666",
+    "identity": {
+      "aliases": [
+        "honeycomb color code",
+        "triangular 6.6.6 color code",
+        "hexagonal color code"
+      ],
+      "canonical_name": "6.6.6 color code",
+      "variant": "standard triangular patch with three color boundaries"
+    },
+    "kind": "family",
+    "operations": [
+      {
+        "cost": "one parallel physical-H layer; self-duality swaps each paired X/Z face stabilizer and exchanges the declared logical X and Z representatives",
+        "gate": "H",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bombin2006topological"
+        }
+      },
+      {
+        "cost": "one parallel layer with physical S on even row-major qubit labels and S-dagger on odd labels; every face contains equal bipartition counts, while the odd left-boundary representative maps X_L to i X_L Z_L; reversing the physical pattern implements the logical dagger",
+        "gate": "S in the declared boundary-logical convention",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bombin2006topological"
+        }
+      },
+      {
+        "cost": "one pairwise physical-CNOT layer between corresponding data qubits; alignment, routing, syndrome extraction, and recovery are additional",
+        "gate": "CNOT between aligned patches",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bombin2006topological"
+        }
+      },
+      {
+        "cost": "compatible color-boundary interfaces, an ancilla region, repeated joint checks, decoding, and feed-forward; the cited low-overhead layout mixes 6.6.6 and 4.8.8 regions",
+        "gate": "joint logical Pauli measurements",
+        "level": "measurement-based Clifford interface",
+        "mechanism": "surgery",
+        "origin": {
+          "kind": "claimed",
+          "ref": "thomsen2024lowoverhead"
+        }
+      },
+      {
+        "cost": "a prepared or distilled resource state, verification or acceptance, logical Pauli measurements, and classical feed-forward; the cited factory uses color-code lattice surgery rather than adding a native transversal non-Clifford gate to the isolated patch",
+        "gate": "non-Clifford gate by magic-state injection or distillation",
+        "level": "non-Clifford resource protocol",
+        "mechanism": "measurement-based",
+        "origin": {
+          "kind": "claimed",
+          "ref": "lee2025magiccolor"
+        }
+      }
+    ],
+    "params": {
+      "boundary": "Exact finite-patch convention. The supported literal is 'three-color-triangle'; other 6.6.6 boundaries define different families.",
+      "distance": "Odd code distance at least three; also the weight of the constructor's left-boundary logical X and Z representatives."
+    },
+    "presentation": {
+      "guided_tour": {
+        "status": "available"
+      },
+      "orienting_view": {
+        "kind": "lattice",
+        "status": "available"
+      }
+    },
+    "realizations": [
+      {
+        "description": "The smallest triangular member was encoded and used for logical operations. This realizes the Steane/color-code intersection at fixed distance, not growth of the 6.6.6 family.",
+        "platform": "trapped-ion seven-qubit triangular block",
+        "refs": [
+          "nigg2014topological"
+        ],
+        "status": "demonstrated"
+      },
+      {
+        "description": "Fault-tolerant Clifford primitives on small color-code blocks were combined with logical magic-state preparation and injection. The universal protocol includes the injected resource; it is not a universal transversal gate set of one two-dimensional patch.",
+        "platform": "trapped-ion fault-tolerant logical processor",
+        "refs": [
+          "postler2022universal"
+        ],
+        "status": "demonstrated"
+      },
+      {
+        "description": "Many small color-code blocks were moved and coupled through transversal logical operations inside a larger architecture. The experiment is a multi-block operation result, not an increasing-distance memory test.",
+        "platform": "reconfigurable neutral-atom logical architecture",
+        "refs": [
+          "bluvstein2024logical"
+        ],
+        "status": "demonstrated"
+      },
+      {
+        "description": "Two finite code sizes were operated with repeated syndrome extraction, hardware-specific decoding, transversal Clifford gates, magic-state injection, and logical teleportation by surgery. Size scaling, gate benchmarks, and surgery are distinct claims with distinct observables.",
+        "platform": "superconducting triangular color-code processor",
+        "refs": [
+          "lacroix2025scaling"
+        ],
+        "status": "demonstrated"
+      }
+    ],
+    "refs": [
+      "bombin2006topological",
+      "bombin2007homological",
+      "bombin2007optimal",
+      "chamberland2020triangular",
+      "kubica2015unfolding",
+      "kesselring2024anyon",
+      "katzgraber2009threshold",
+      "ohzeki2009accuracy",
+      "andrist2011tricolored",
+      "farrelly2022localtensor",
+      "delfosse2014projection",
+      "sahay2022mobius",
+      "gidney2023color",
+      "lee2025colordecoder",
+      "landahl2011color",
+      "nigg2014topological",
+      "postler2022universal",
+      "bluvstein2024logical",
+      "lacroix2025scaling",
+      "thomsen2024lowoverhead",
+      "chamberland2020magic",
+      "bravyi2013classification",
+      "lee2025magiccolor"
+    ],
+    "relations": [
+      {
+        "how": "This entry fixes the honeycomb bulk tiling and one explicit triangular three-color boundary convention inside the wider family of 2D color codes on trivalent, face-three-colorable cellulations.",
+        "refs": [
+          "bombin2006topological",
+          "bombin2007homological"
+        ],
+        "target": "color_code_2d",
+        "type": "special_case_of"
+      },
+      {
+        "how": "Local Clifford unfolding maps a closed 2D color code to two surface-code copies; for the triangular boundary, the copies remain attached along a fold. This is an equivalence dictionary, not the constructor recipe used for the exact face-incidence matrix here.",
+        "refs": [
+          "kubica2015unfolding"
+        ],
+        "target": "surface",
+        "type": "product_of"
+      },
+      {
+        "how": "The 6.6.6 and 4.8.8 tilings realize the same abstract 2D color-code order, while face weights, finite-boundary staircases, qubit counts, and extraction circuits differ and must not be transferred numerically.",
+        "refs": [
+          "bombin2007optimal"
+        ],
+        "target": "color_488",
+        "type": "same_bulk_phase_as"
+      }
+    ],
+    "tier": "T3",
+    "views": [
+      {
+        "description": "Expanding the selected triangular face boundaries gives identical binary X- and Z-check matrices. Their sparse symplectic rows are the universal executable object used for commutation, rank, logical, and small-distance checks.",
+        "origin": {
+          "converter": "color_666.build face incidence -> CheckMatrix.from_css",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "bombin2006topological",
+          "chamberland2020triangular"
+        ],
+        "rung": "R1",
+        "type": "symplectic-css-checks"
+      },
+      {
+        "description": "Remove every third point from an integer triangular index grid and read the removed points as face centers. The six surrounding sites form a bulk hexagon, while clipping at the three sides gives boundary faces. The resulting face-incidence matrix is used for both X and Z checks; even face weights and even pairwise overlaps make the CSS commutation visible before any rank calculation.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "bombin2006topological",
+          "chamberland2020triangular"
+        ],
+        "rung": "R2",
+        "type": "vertex-face-css"
+      },
+      {
+        "description": "Red, green, and blue strings are deformable by multiplying face checks. A colored string may end only on the matching color boundary. In the triangular patch, representatives of different colors and Pauli types describe one protected logical pair rather than three independent qubits.",
+        "origin": {
+          "kind": "curated",
+          "ref": "bombin2007homological"
+        },
+        "refs": [
+          "bombin2007homological",
+          "kesselring2024anyon"
+        ],
+        "rung": "R2",
+        "type": "colored-homology"
+      },
+      {
+        "description": "A local Clifford unfolding turns the triangular color-code data into attached surface-code sheets. The three color boundaries become a folded arrangement of rough and smooth boundary sectors, explaining why color-code strings branch while the unfolded strings look surface-code-like.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kubica2015unfolding"
+        },
+        "refs": [
+          "kubica2015unfolding"
+        ],
+        "rung": "R5",
+        "type": "folded-surface-code"
+      },
+      {
+        "description": "With perfect syndrome, maximum-likelihood decoding maps to a random three-body Ising problem: one data-qubit error couples the three colored checks meeting that vertex. The dictionary exposes correlations that a naive independent matching of defect pairs would discard.",
+        "origin": {
+          "kind": "curated",
+          "ref": "katzgraber2009threshold"
+        },
+        "refs": [
+          "katzgraber2009threshold"
+        ],
+        "rung": "R5",
+        "type": "random-three-body-ising"
+      },
+      {
+        "description": "A boundary is specified by which anyons condense there, not merely by the pigment used in a drawing. This separates the three color boundaries used by this constructor from Pauli boundaries and gives a precise language for surgery interfaces and domain walls.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kesselring2024anyon"
+        },
+        "refs": [
+          "kesselring2024anyon"
+        ],
+        "rung": "R5",
+        "type": "anyon-condensation"
+      },
+      {
+        "description": "The two-dimensional locality-preserving gate bound stops at the Clifford level. The color code saturates that useful level through its transversal Clifford structure, but universality needs a mechanism such as injection, distillation, switching, or surgery that is not one constant-depth local gate on the isolated patch.",
+        "origin": {
+          "kind": "curated",
+          "ref": "bravyi2013classification"
+        },
+        "refs": [
+          "bravyi2013classification"
+        ],
+        "rung": "R5",
+        "type": "locality-bound"
+      },
+      {
+        "description": "Small color-code encoding tensors can be contracted and their logical operators pushed through the network. Contraction constructs a new larger code with its own boundary data; it is not permission to infer a finite 6.6.6 patch from the bulk tiling name alone.",
+        "origin": {
+          "kind": "curated",
+          "ref": "farrelly2022localtensor"
+        },
+        "refs": [
+          "farrelly2022localtensor"
+        ],
+        "rung": "R5",
+        "type": "tensor-network"
+      }
+    ],
+    "visual_instance": "d5_triangle"
+  },
+  "page": {
+    "assertion_subject_entity_id": "atlas-entity:color_666#subject",
+    "completion_scopes": [
+      {
+        "authority": "C2 does not transfer child completeness to parent",
+        "entity_id": "eczoo-entity:triangular_color#collection",
+        "status": "new-broad-skeleton",
+        "tier": "T0"
+      },
+      {
+        "authority": "existing Atlas completion evidence",
+        "entity_id": "atlas-entity:color_666#subject",
+        "status": "preserved-child-scope",
+        "tier": "T3"
+      }
+    ],
+    "composition": "scoped-expansion",
+    "id": "atlas-page:color_666",
+    "presented_entity_ids": [
+      "eczoo-entity:triangular_color#collection",
+      "atlas-entity:color_666#subject"
+    ],
+    "primary_entity_id": "eczoo-entity:triangular_color#collection",
+    "redirects": [],
+    "route": "/entries/color_666.html",
+    "route_action": "preserve-stable-route",
+    "route_continuity": "same-route-no-redirect",
+    "source_path": "atlas/color_666"
+  },
+  "parent_content": {
+    "child_relation": {
+      "assertion_id": "atlas-parent-assertion:color_666:child-relation",
+      "from": "atlas-entity:color_666#subject",
+      "origin": {
+        "kind": "verified",
+        "method": "owner-approved-C2-scoped-expansion"
+      },
+      "to": "eczoo-entity:triangular_color#collection",
+      "type": "narrower-than"
+    },
+    "description": {
+      "applies_to": "eczoo-entity:triangular_color#collection",
+      "assertion_id": "atlas-parent-assertion:color_666:description",
+      "origin": {
+        "kind": "claimed",
+        "locators": [
+          "/description#paragraph:0",
+          "/description#paragraph:1"
+        ],
+        "method": "pinned-eczoo-source",
+        "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color"
+      },
+      "text": "The 6.6.6 color-code collection consists of two-dimensional color codes on honeycomb patches. The source treats the familiar triangular patch as a usual member rather than as the whole denotation."
+    },
+    "entry_id": "color_666",
+    "parent_entity_id": "eczoo-entity:triangular_color#collection",
+    "scope": {
+      "applies_to": "eczoo-entity:triangular_color#collection",
+      "assertion_id": "atlas-parent-assertion:color_666:scope",
+      "excludes": [
+        "Restricting the collection to Atlas's triangular trivalent-boundary child.",
+        "Transferring the child entry's T3 completion to the collection."
+      ],
+      "includes": [
+        "Honeycomb-patch color codes covered by the source.",
+        "The usual triangular patch and other source-compatible patch choices."
+      ],
+      "origin": {
+        "kind": "claimed",
+        "locators": [
+          "/description#paragraph:0",
+          "/description#paragraph:1"
+        ],
+        "method": "pinned-eczoo-source-plus-owner-scope-decision",
+        "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color"
+      }
+    },
+    "source": {
+      "locators": [
+        "/description#paragraph:0",
+        "/description#paragraph:1",
+        "/protection#paragraph:0"
+      ],
+      "node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color",
+      "path": "codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml",
+      "sha256": "94de45a54cd7fe6ba4a8aa245c600905afa37a3e81ce48df1bfb549de81b954d",
+      "zoo_id": "triangular_color"
+    },
+    "tier": "T0",
+    "variant_map": {
+      "applies_to": "eczoo-entity:triangular_color#collection",
+      "assertion_id": "atlas-parent-assertion:color_666:variant-map",
+      "completeness": "source-axis-map",
+      "variants": [
+        {
+          "atlas_status": "broad-parent-axis",
+          "id": "honeycomb-patch",
+          "label": "General source-compatible honeycomb patch",
+          "origin": {
+            "kind": "claimed",
+            "locators": [
+              "/description#paragraph:0"
+            ],
+            "method": "pinned-eczoo-source",
+            "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color"
+          }
+        },
+        {
+          "atlas_status": "broad-parent-axis",
+          "id": "usual-triangular-patch",
+          "label": "Usual triangular patch",
+          "origin": {
+            "kind": "claimed",
+            "locators": [
+              "/description#paragraph:1"
+            ],
+            "method": "pinned-eczoo-source",
+            "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color"
+          }
+        },
+        {
+          "atlas_status": "formalized-child",
+          "id": "triangular-trivalent-boundary-child",
+          "label": "Atlas triangular trivalent-boundary subfamily",
+          "origin": {
+            "kind": "verified",
+            "method": "owner-approved-C2-scoped-expansion"
+          }
+        }
+      ]
+    }
+  },
+  "projection": {
+    "method": "embedded-utf8-source-v1",
+    "source_sha256": "96d0175b93b3dadf4aab8d5a55c0941dba2ad21e4e205118b716d9fe7dce8bf4",
+    "status": "exact"
+  },
+  "schema": "qec-atlas-entry-card-v2",
+  "scoped_facets": {
+    "categories": [
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "css",
+          "origin": {
+            "kind": "verified"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:categories:0@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "field": "categories",
+        "id": "atlas-assertion:color_666:categories:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/categories/0",
+        "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "version_id": "atlas-assertion:color_666:categories:0@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "topological",
+          "origin": {
+            "kind": "curated",
+            "ref": "bombin2006topological"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:categories:1@bc3ccc2ae11cc1239490f4a800dd2f79c1fbdfd03e46e68f1bc313007d178a9f",
+        "field": "categories",
+        "id": "atlas-assertion:color_666:categories:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/categories/1",
+        "source_sha256": "bc3ccc2ae11cc1239490f4a800dd2f79c1fbdfd03e46e68f1bc313007d178a9f",
+        "version_id": "atlas-assertion:color_666:categories:1@sha256:bc3ccc2ae11cc1239490f4a800dd2f79c1fbdfd03e46e68f1bc313007d178a9f"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "qldpc",
+          "origin": {
+            "kind": "curated",
+            "ref": "bombin2007optimal"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:categories:2@24e49703d3fc631454ff35c72cba14e73094e62c64929c4fc043cb4d34c7a98f",
+        "field": "categories",
+        "id": "atlas-assertion:color_666:categories:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/categories/2",
+        "source_sha256": "24e49703d3fc631454ff35c72cba14e73094e62c64929c4fc043cb4d34c7a98f",
+        "version_id": "atlas-assertion:color_666:categories:2@sha256:24e49703d3fc631454ff35c72cba14e73094e62c64929c4fc043cb4d34c7a98f"
+      }
+    ],
+    "decoders": [
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "mwpm",
+          "noise": "code-capacity Pauli noise with perfect syndrome on a three-color triangular boundary",
+          "notes": "Projection or restriction turns each color-pair sector into a surface-code matching problem, then a lifting step reconciles the correlated projections into one color-code correction. Boundary connected components are part of the algorithm; applying the closed-surface lifting rule unchanged can reduce the effective distance.",
+          "refs": [
+            "delfosse2014projection",
+            "chamberland2020triangular"
+          ],
+          "status": "research-grade"
+        },
+        "evidence_id": "atlas-evidence:color_666:decoders:0@a9068633a4147dfccb75d980bc149bb9d63d424a92a98129d7d3045f4a6a63d8",
+        "field": "decoders",
+        "id": "atlas-assertion:color_666:decoders:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/decoders/0",
+        "source_sha256": "a9068633a4147dfccb75d980bc149bb9d63d424a92a98129d7d3045f4a6a63d8",
+        "version_id": "atlas-assertion:color_666:decoders:0@sha256:a9068633a4147dfccb75d980bc149bb9d63d424a92a98129d7d3045f4a6a63d8"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "mwpm",
+          "noise": "perfect-syndrome Pauli noise on the standard triangular patch with all three color boundaries retained in one nonorientable matching graph",
+          "notes": "Möbius matching folds the three boundary sectors into a single graph so that a pairing can cross the seam instead of choosing three independent color projections. Its numerical performance is decoder- and noise-model-specific, so this entry does not attach a bare threshold to the check matrix.",
+          "refs": [
+            "sahay2022mobius"
+          ],
+          "status": "research-grade"
+        },
+        "evidence_id": "atlas-evidence:color_666:decoders:1@60caf5a62cdc281f2d1418b915876b93845019d685bc6637af42501cc3e85d49",
+        "field": "decoders",
+        "id": "atlas-assertion:color_666:decoders:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/decoders/1",
+        "source_sha256": "60caf5a62cdc281f2d1418b915876b93845019d685bc6637af42501cc3e85d49",
+        "version_id": "atlas-assertion:color_666:decoders:1@sha256:60caf5a62cdc281f2d1418b915876b93845019d685bc6637af42501cc3e85d49"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "mwpm",
+          "noise": "repeated circuit-level syndrome extraction with detector events, correlated faults, and a specified measurement schedule",
+          "notes": "Circuit-level matching must be built from the actual detector error model. Flag outcomes, superdense or middle-out extraction, and the reconciliation rule change the graph and its weights; results for one circuit are not an extraction-independent property of the 6.6.6 family.",
+          "refs": [
+            "chamberland2020triangular",
+            "gidney2023color",
+            "lee2025colordecoder"
+          ],
+          "status": "research-grade"
+        },
+        "evidence_id": "atlas-evidence:color_666:decoders:2@bc7c6b27ad0ee8f299f061bbeba1aff92fc204f5ec22d4bbb938f1c926f6d00c",
+        "field": "decoders",
+        "id": "atlas-assertion:color_666:decoders:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/decoders/2",
+        "source_sha256": "bc7c6b27ad0ee8f299f061bbeba1aff92fc204f5ec22d4bbb938f1c926f6d00c",
+        "version_id": "atlas-assertion:color_666:decoders:2@sha256:bc7c6b27ad0ee8f299f061bbeba1aff92fc204f5ec22d4bbb938f1c926f6d00c"
+      }
+    ],
+    "operations": [
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one parallel physical-H layer; self-duality swaps each paired X/Z face stabilizer and exchanges the declared logical X and Z representatives",
+          "gate": "H",
+          "level": "Clifford",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "claimed",
+            "ref": "bombin2006topological"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:operations:0@94a40b1b8eefdc9dc857da82f92997d18746c7bd9ec137453fc1432d554c5ed6",
+        "field": "operations",
+        "id": "atlas-assertion:color_666:operations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/operations/0",
+        "source_sha256": "94a40b1b8eefdc9dc857da82f92997d18746c7bd9ec137453fc1432d554c5ed6",
+        "version_id": "atlas-assertion:color_666:operations:0@sha256:94a40b1b8eefdc9dc857da82f92997d18746c7bd9ec137453fc1432d554c5ed6"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one parallel layer with physical S on even row-major qubit labels and S-dagger on odd labels; every face contains equal bipartition counts, while the odd left-boundary representative maps X_L to i X_L Z_L; reversing the physical pattern implements the logical dagger",
+          "gate": "S in the declared boundary-logical convention",
+          "level": "Clifford",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "claimed",
+            "ref": "bombin2006topological"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:operations:1@e34ec2c0d79b9b86926dbf22e13caf04052eafcc9702c6614542f00d7cbd50f1",
+        "field": "operations",
+        "id": "atlas-assertion:color_666:operations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/operations/1",
+        "source_sha256": "e34ec2c0d79b9b86926dbf22e13caf04052eafcc9702c6614542f00d7cbd50f1",
+        "version_id": "atlas-assertion:color_666:operations:1@sha256:e34ec2c0d79b9b86926dbf22e13caf04052eafcc9702c6614542f00d7cbd50f1"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one pairwise physical-CNOT layer between corresponding data qubits; alignment, routing, syndrome extraction, and recovery are additional",
+          "gate": "CNOT between aligned patches",
+          "level": "Clifford",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "claimed",
+            "ref": "bombin2006topological"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:operations:2@a59195b9912b215cc0908cbbdc1670993d01f5e596173abcf776b2f77cd14e7c",
+        "field": "operations",
+        "id": "atlas-assertion:color_666:operations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/operations/2",
+        "source_sha256": "a59195b9912b215cc0908cbbdc1670993d01f5e596173abcf776b2f77cd14e7c",
+        "version_id": "atlas-assertion:color_666:operations:2@sha256:a59195b9912b215cc0908cbbdc1670993d01f5e596173abcf776b2f77cd14e7c"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "compatible color-boundary interfaces, an ancilla region, repeated joint checks, decoding, and feed-forward; the cited low-overhead layout mixes 6.6.6 and 4.8.8 regions",
+          "gate": "joint logical Pauli measurements",
+          "level": "measurement-based Clifford interface",
+          "mechanism": "surgery",
+          "origin": {
+            "kind": "claimed",
+            "ref": "thomsen2024lowoverhead"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:operations:3@5fc79a7a92c7cbb801b764e1ef9a5f3742c32ed5d7b18c831b489ec63f01071e",
+        "field": "operations",
+        "id": "atlas-assertion:color_666:operations:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/operations/3",
+        "source_sha256": "5fc79a7a92c7cbb801b764e1ef9a5f3742c32ed5d7b18c831b489ec63f01071e",
+        "version_id": "atlas-assertion:color_666:operations:3@sha256:5fc79a7a92c7cbb801b764e1ef9a5f3742c32ed5d7b18c831b489ec63f01071e"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "a prepared or distilled resource state, verification or acceptance, logical Pauli measurements, and classical feed-forward; the cited factory uses color-code lattice surgery rather than adding a native transversal non-Clifford gate to the isolated patch",
+          "gate": "non-Clifford gate by magic-state injection or distillation",
+          "level": "non-Clifford resource protocol",
+          "mechanism": "measurement-based",
+          "origin": {
+            "kind": "claimed",
+            "ref": "lee2025magiccolor"
+          }
+        },
+        "evidence_id": "atlas-evidence:color_666:operations:4@5e1e03e1d09d5722887c77d4583c3e4dd87bf44ef92478d17cd2fe13ba0f2595",
+        "field": "operations",
+        "id": "atlas-assertion:color_666:operations:4",
+        "index": 4,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/operations/4",
+        "source_sha256": "5e1e03e1d09d5722887c77d4583c3e4dd87bf44ef92478d17cd2fe13ba0f2595",
+        "version_id": "atlas-assertion:color_666:operations:4@sha256:5e1e03e1d09d5722887c77d4583c3e4dd87bf44ef92478d17cd2fe13ba0f2595"
+      }
+    ],
+    "realizations": [
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The smallest triangular member was encoded and used for logical operations. This realizes the Steane/color-code intersection at fixed distance, not growth of the 6.6.6 family.",
+          "platform": "trapped-ion seven-qubit triangular block",
+          "refs": [
+            "nigg2014topological"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:color_666:realizations:0@9d125d8c83edd7a2954805bc3558b0a9008650434da9a49f28d8ae67c8cc4ab3",
+        "field": "realizations",
+        "id": "atlas-assertion:color_666:realizations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/realizations/0",
+        "source_sha256": "9d125d8c83edd7a2954805bc3558b0a9008650434da9a49f28d8ae67c8cc4ab3",
+        "version_id": "atlas-assertion:color_666:realizations:0@sha256:9d125d8c83edd7a2954805bc3558b0a9008650434da9a49f28d8ae67c8cc4ab3"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Fault-tolerant Clifford primitives on small color-code blocks were combined with logical magic-state preparation and injection. The universal protocol includes the injected resource; it is not a universal transversal gate set of one two-dimensional patch.",
+          "platform": "trapped-ion fault-tolerant logical processor",
+          "refs": [
+            "postler2022universal"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:color_666:realizations:1@8337bd3cd00f40b721c7b7fbab88834955dd0421223f599bf8f832ab7ea95480",
+        "field": "realizations",
+        "id": "atlas-assertion:color_666:realizations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/realizations/1",
+        "source_sha256": "8337bd3cd00f40b721c7b7fbab88834955dd0421223f599bf8f832ab7ea95480",
+        "version_id": "atlas-assertion:color_666:realizations:1@sha256:8337bd3cd00f40b721c7b7fbab88834955dd0421223f599bf8f832ab7ea95480"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Many small color-code blocks were moved and coupled through transversal logical operations inside a larger architecture. The experiment is a multi-block operation result, not an increasing-distance memory test.",
+          "platform": "reconfigurable neutral-atom logical architecture",
+          "refs": [
+            "bluvstein2024logical"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:color_666:realizations:2@56c7ec896c35f7d515850c05334ce1c3191731b7a800b9b3d242f68b84f8b9f6",
+        "field": "realizations",
+        "id": "atlas-assertion:color_666:realizations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/realizations/2",
+        "source_sha256": "56c7ec896c35f7d515850c05334ce1c3191731b7a800b9b3d242f68b84f8b9f6",
+        "version_id": "atlas-assertion:color_666:realizations:2@sha256:56c7ec896c35f7d515850c05334ce1c3191731b7a800b9b3d242f68b84f8b9f6"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Two finite code sizes were operated with repeated syndrome extraction, hardware-specific decoding, transversal Clifford gates, magic-state injection, and logical teleportation by surgery. Size scaling, gate benchmarks, and surgery are distinct claims with distinct observables.",
+          "platform": "superconducting triangular color-code processor",
+          "refs": [
+            "lacroix2025scaling"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:color_666:realizations:3@51367b5d5df4a1d0d811e1fd3c0bed84591c43e4541dbb1a2000cf05cac39933",
+        "field": "realizations",
+        "id": "atlas-assertion:color_666:realizations:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/realizations/3",
+        "source_sha256": "51367b5d5df4a1d0d811e1fd3c0bed84591c43e4541dbb1a2000cf05cac39933",
+        "version_id": "atlas-assertion:color_666:realizations:3@sha256:51367b5d5df4a1d0d811e1fd3c0bed84591c43e4541dbb1a2000cf05cac39933"
+      }
+    ],
+    "relations": [
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "This entry fixes the honeycomb bulk tiling and one explicit triangular three-color boundary convention inside the wider family of 2D color codes on trivalent, face-three-colorable cellulations.",
+          "refs": [
+            "bombin2006topological",
+            "bombin2007homological"
+          ],
+          "target": "color_code_2d",
+          "type": "special_case_of"
+        },
+        "evidence_id": "atlas-evidence:color_666:relations:0@a4a33812dd0b8a9334e20e8da42b7fb9a915bacfecffa2db4339d0971205eee5",
+        "field": "relations",
+        "id": "atlas-assertion:color_666:relations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/relations/0",
+        "source_sha256": "a4a33812dd0b8a9334e20e8da42b7fb9a915bacfecffa2db4339d0971205eee5",
+        "version_id": "atlas-assertion:color_666:relations:0@sha256:a4a33812dd0b8a9334e20e8da42b7fb9a915bacfecffa2db4339d0971205eee5"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "Local Clifford unfolding maps a closed 2D color code to two surface-code copies; for the triangular boundary, the copies remain attached along a fold. This is an equivalence dictionary, not the constructor recipe used for the exact face-incidence matrix here.",
+          "refs": [
+            "kubica2015unfolding"
+          ],
+          "target": "surface",
+          "type": "product_of"
+        },
+        "evidence_id": "atlas-evidence:color_666:relations:1@e58bacf008b1aaaaddc4988ba730ef9c7fb512adeafb4e94d2f1ced8aea5cc7a",
+        "field": "relations",
+        "id": "atlas-assertion:color_666:relations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/relations/1",
+        "source_sha256": "e58bacf008b1aaaaddc4988ba730ef9c7fb512adeafb4e94d2f1ced8aea5cc7a",
+        "version_id": "atlas-assertion:color_666:relations:1@sha256:e58bacf008b1aaaaddc4988ba730ef9c7fb512adeafb4e94d2f1ced8aea5cc7a"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "The 6.6.6 and 4.8.8 tilings realize the same abstract 2D color-code order, while face weights, finite-boundary staircases, qubit counts, and extraction circuits differ and must not be transferred numerically.",
+          "refs": [
+            "bombin2007optimal"
+          ],
+          "target": "color_488",
+          "type": "same_bulk_phase_as"
+        },
+        "evidence_id": "atlas-evidence:color_666:relations:2@01f2671af13e0b32336f6b7e25b15971321dc04eb72057eaad95a995caba3a11",
+        "field": "relations",
+        "id": "atlas-assertion:color_666:relations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/relations/2",
+        "source_sha256": "01f2671af13e0b32336f6b7e25b15971321dc04eb72057eaad95a995caba3a11",
+        "version_id": "atlas-assertion:color_666:relations:2@sha256:01f2671af13e0b32336f6b7e25b15971321dc04eb72057eaad95a995caba3a11"
+      }
+    ],
+    "views": [
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Expanding the selected triangular face boundaries gives identical binary X- and Z-check matrices. Their sparse symplectic rows are the universal executable object used for commutation, rank, logical, and small-distance checks.",
+          "origin": {
+            "converter": "color_666.build face incidence -> CheckMatrix.from_css",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "bombin2006topological",
+            "chamberland2020triangular"
+          ],
+          "rung": "R1",
+          "type": "symplectic-css-checks"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:0@c902fe42dc86f7d96273f26d7e853dfe44f792987de1c14ac88378bc7876389a",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/0",
+        "source_sha256": "c902fe42dc86f7d96273f26d7e853dfe44f792987de1c14ac88378bc7876389a",
+        "version_id": "atlas-assertion:color_666:views:0@sha256:c902fe42dc86f7d96273f26d7e853dfe44f792987de1c14ac88378bc7876389a"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Remove every third point from an integer triangular index grid and read the removed points as face centers. The six surrounding sites form a bulk hexagon, while clipping at the three sides gives boundary faces. The resulting face-incidence matrix is used for both X and Z checks; even face weights and even pairwise overlaps make the CSS commutation visible before any rank calculation.",
+          "origin": {
+            "kind": "canonical"
+          },
+          "refs": [
+            "bombin2006topological",
+            "chamberland2020triangular"
+          ],
+          "rung": "R2",
+          "type": "vertex-face-css"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:1@3c9ce841ec08fc8654c7c1916fd85f8b01a1cd6fbd9c00a12db0b765d0517969",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/1",
+        "source_sha256": "3c9ce841ec08fc8654c7c1916fd85f8b01a1cd6fbd9c00a12db0b765d0517969",
+        "version_id": "atlas-assertion:color_666:views:1@sha256:3c9ce841ec08fc8654c7c1916fd85f8b01a1cd6fbd9c00a12db0b765d0517969"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Red, green, and blue strings are deformable by multiplying face checks. A colored string may end only on the matching color boundary. In the triangular patch, representatives of different colors and Pauli types describe one protected logical pair rather than three independent qubits.",
+          "origin": {
+            "kind": "curated",
+            "ref": "bombin2007homological"
+          },
+          "refs": [
+            "bombin2007homological",
+            "kesselring2024anyon"
+          ],
+          "rung": "R2",
+          "type": "colored-homology"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:2@606cdefc3cbf5224da61c61c94649d67c413af8a29c68492becedde79ba0d7fb",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/2",
+        "source_sha256": "606cdefc3cbf5224da61c61c94649d67c413af8a29c68492becedde79ba0d7fb",
+        "version_id": "atlas-assertion:color_666:views:2@sha256:606cdefc3cbf5224da61c61c94649d67c413af8a29c68492becedde79ba0d7fb"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "A local Clifford unfolding turns the triangular color-code data into attached surface-code sheets. The three color boundaries become a folded arrangement of rough and smooth boundary sectors, explaining why color-code strings branch while the unfolded strings look surface-code-like.",
+          "origin": {
+            "kind": "curated",
+            "ref": "kubica2015unfolding"
+          },
+          "refs": [
+            "kubica2015unfolding"
+          ],
+          "rung": "R5",
+          "type": "folded-surface-code"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:3@6b4cd25f53c2f4f92f29d949affc623b9eaa506e8687aa5f8d9d9c62919565fc",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/3",
+        "source_sha256": "6b4cd25f53c2f4f92f29d949affc623b9eaa506e8687aa5f8d9d9c62919565fc",
+        "version_id": "atlas-assertion:color_666:views:3@sha256:6b4cd25f53c2f4f92f29d949affc623b9eaa506e8687aa5f8d9d9c62919565fc"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "With perfect syndrome, maximum-likelihood decoding maps to a random three-body Ising problem: one data-qubit error couples the three colored checks meeting that vertex. The dictionary exposes correlations that a naive independent matching of defect pairs would discard.",
+          "origin": {
+            "kind": "curated",
+            "ref": "katzgraber2009threshold"
+          },
+          "refs": [
+            "katzgraber2009threshold"
+          ],
+          "rung": "R5",
+          "type": "random-three-body-ising"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:4@a61ed81e15f43ca26f6d432600c872fffc46a88cd7ef3f6f364018289f2fbdc7",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:4",
+        "index": 4,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/4",
+        "source_sha256": "a61ed81e15f43ca26f6d432600c872fffc46a88cd7ef3f6f364018289f2fbdc7",
+        "version_id": "atlas-assertion:color_666:views:4@sha256:a61ed81e15f43ca26f6d432600c872fffc46a88cd7ef3f6f364018289f2fbdc7"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "A boundary is specified by which anyons condense there, not merely by the pigment used in a drawing. This separates the three color boundaries used by this constructor from Pauli boundaries and gives a precise language for surgery interfaces and domain walls.",
+          "origin": {
+            "kind": "curated",
+            "ref": "kesselring2024anyon"
+          },
+          "refs": [
+            "kesselring2024anyon"
+          ],
+          "rung": "R5",
+          "type": "anyon-condensation"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:5@02f38978f86e7c1c5c1e5e905864b3682543974ea897371b4ee8c8d167458bb2",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:5",
+        "index": 5,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/5",
+        "source_sha256": "02f38978f86e7c1c5c1e5e905864b3682543974ea897371b4ee8c8d167458bb2",
+        "version_id": "atlas-assertion:color_666:views:5@sha256:02f38978f86e7c1c5c1e5e905864b3682543974ea897371b4ee8c8d167458bb2"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The two-dimensional locality-preserving gate bound stops at the Clifford level. The color code saturates that useful level through its transversal Clifford structure, but universality needs a mechanism such as injection, distillation, switching, or surgery that is not one constant-depth local gate on the isolated patch.",
+          "origin": {
+            "kind": "curated",
+            "ref": "bravyi2013classification"
+          },
+          "refs": [
+            "bravyi2013classification"
+          ],
+          "rung": "R5",
+          "type": "locality-bound"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:6@a3a0207b074612fc7447a9eecdb82a165e40ba882c4344c9a7382332159c2439",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:6",
+        "index": 6,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/6",
+        "source_sha256": "a3a0207b074612fc7447a9eecdb82a165e40ba882c4344c9a7382332159c2439",
+        "version_id": "atlas-assertion:color_666:views:6@sha256:a3a0207b074612fc7447a9eecdb82a165e40ba882c4344c9a7382332159c2439"
+      },
+      {
+        "applies_to": {
+          "id": "atlas-entity:color_666#subject",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Small color-code encoding tensors can be contracted and their logical operators pushed through the network. Contraction constructs a new larger code with its own boundary data; it is not permission to infer a finite 6.6.6 patch from the bulk tiling name alone.",
+          "origin": {
+            "kind": "curated",
+            "ref": "farrelly2022localtensor"
+          },
+          "refs": [
+            "farrelly2022localtensor"
+          ],
+          "rung": "R5",
+          "type": "tensor-network"
+        },
+        "evidence_id": "atlas-evidence:color_666:views:7@aacc59fd6abbb17a33f433c844389ba7958e359120a5556113ca3a30e2ba5ab6",
+        "field": "views",
+        "id": "atlas-assertion:color_666:views:7",
+        "index": 7,
+        "legacy_scope": "subject",
+        "migration_action": "preserve-narrow-child-scope",
+        "source_locator": "color_666/card.yaml#/views/7",
+        "source_sha256": "aacc59fd6abbb17a33f433c844389ba7958e359120a5556113ca3a30e2ba5ab6",
+        "version_id": "atlas-assertion:color_666:views:7@sha256:aacc59fd6abbb17a33f433c844389ba7958e359120a5556113ca3a30e2ba5ab6"
+      }
+    ]
+  },
+  "source": {
+    "collection": "atlas",
+    "encoding": "utf-8",
+    "entry_id": "color_666",
+    "path": "atlas/color_666/card.yaml",
+    "sha256": "96d0175b93b3dadf4aab8d5a55c0941dba2ad21e4e205118b716d9fe7dce8bf4",
+    "text": "id: color_666\nkind: family\nidentity:\n  canonical_name: \"6.6.6 color code\"\n  variant: \"standard triangular patch with three color boundaries\"\n  aliases:\n    - \"honeycomb color code\"\n    - \"triangular 6.6.6 color code\"\n    - \"hexagonal color code\"\npresentation:\n  orienting_view: {status: available, kind: lattice}\n  guided_tour: {status: available}\neczoo:\n  status: mapped\n  zoo_id: triangular_color\n  classification: variant\n  source:\n    repository_url: https://github.com/errorcorrectionzoo/eczoo_data\n    commit: b2437d9e2dc09284e04c66ef72ee81b7ed7bd129\n    retrieved_on: \"2026-08-05\"\n    path: codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml\n    sha256: 94de45a54cd7fe6ba4a8aa245c600905afa37a3e81ce48df1bfb549de81b954d\n    page_url: https://errorcorrectionzoo.org/c/triangular_color\n    blob_url: https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml\ndescription: >-\n  A self-dual CSS family cut from the hexagonal tiling: data qubits occupy\n  vertices, and every three-colored face carries both an X check and a Z\n  check on the same support. The finite patch has one red, one green, and one\n  blue boundary, so same-colored strings may terminate while a\n  boundary-to-boundary string remains logical. The constructor fixes the\n  standard odd-distance triangle explicitly; the bulk label 6.6.6 alone would\n  not specify those finite boundaries or the qubit count.\nclaim_gaps:\n  - {property: d, target: wanted:certified-lower-bounds}\nviews:\n  - rung: R1\n    type: symplectic-css-checks\n    description: >-\n      Expanding the selected triangular face boundaries gives identical binary\n      X- and Z-check matrices. Their sparse symplectic rows are the universal\n      executable object used for commutation, rank, logical, and small-distance\n      checks.\n    origin:\n      kind: derived\n      converter: \"color_666.build face incidence -> CheckMatrix.from_css\"\n      version: \"v1\"\n    refs: [bombin2006topological, chamberland2020triangular]\n  - rung: R2\n    type: vertex-face-css\n    description: >-\n      Remove every third point from an integer triangular index grid and read\n      the removed points as face centers. The six surrounding sites form a\n      bulk hexagon, while clipping at the three sides gives boundary faces.\n      The resulting face-incidence matrix is used for both X and Z checks;\n      even face weights and even pairwise overlaps make the CSS commutation\n      visible before any rank calculation.\n    origin: {kind: canonical}\n    refs: [bombin2006topological, chamberland2020triangular]\n  - rung: R2\n    type: colored-homology\n    description: >-\n      Red, green, and blue strings are deformable by multiplying face checks.\n      A colored string may end only on the matching color boundary. In the\n      triangular patch, representatives of different colors and Pauli types\n      describe one protected logical pair rather than three independent\n      qubits.\n    origin: {kind: curated, ref: bombin2007homological}\n    refs: [bombin2007homological, kesselring2024anyon]\n  - rung: R5\n    type: folded-surface-code\n    description: >-\n      A local Clifford unfolding turns the triangular color-code data into\n      attached surface-code sheets. The three color boundaries become a\n      folded arrangement of rough and smooth boundary sectors, explaining\n      why color-code strings branch while the unfolded strings look\n      surface-code-like.\n    origin: {kind: curated, ref: kubica2015unfolding}\n    refs: [kubica2015unfolding]\n  - rung: R5\n    type: random-three-body-ising\n    description: >-\n      With perfect syndrome, maximum-likelihood decoding maps to a random\n      three-body Ising problem: one data-qubit error couples the three colored\n      checks meeting that vertex. The dictionary exposes correlations that a\n      naive independent matching of defect pairs would discard.\n    origin: {kind: curated, ref: katzgraber2009threshold}\n    refs: [katzgraber2009threshold]\n  - rung: R5\n    type: anyon-condensation\n    description: >-\n      A boundary is specified by which anyons condense there, not merely by\n      the pigment used in a drawing. This separates the three color\n      boundaries used by this constructor from Pauli boundaries and gives a\n      precise language for surgery interfaces and domain walls.\n    origin: {kind: curated, ref: kesselring2024anyon}\n    refs: [kesselring2024anyon]\n  - rung: R5\n    type: locality-bound\n    description: >-\n      The two-dimensional locality-preserving gate bound stops at the\n      Clifford level. The color code saturates that useful level through its\n      transversal Clifford structure, but universality needs a mechanism such\n      as injection, distillation, switching, or surgery that is not one\n      constant-depth local gate on the isolated patch.\n    origin: {kind: curated, ref: bravyi2013classification}\n    refs: [bravyi2013classification]\n  - rung: R5\n    type: tensor-network\n    description: >-\n      Small color-code encoding tensors can be contracted and their logical\n      operators pushed through the network. Contraction constructs a new\n      larger code with its own boundary data; it is not permission to infer a\n      finite 6.6.6 patch from the bulk tiling name alone.\n    origin: {kind: curated, ref: farrelly2022localtensor}\n    refs: [farrelly2022localtensor]\ncategories:\n  - {id: css, origin: {kind: verified}}\n  - {id: topological, origin: {kind: curated, ref: bombin2006topological}}\n  - {id: qldpc, origin: {kind: curated, ref: bombin2007optimal}}\nrefs:\n  - bombin2006topological\n  - bombin2007homological\n  - bombin2007optimal\n  - chamberland2020triangular\n  - kubica2015unfolding\n  - kesselring2024anyon\n  - katzgraber2009threshold\n  - ohzeki2009accuracy\n  - andrist2011tricolored\n  - farrelly2022localtensor\n  - delfosse2014projection\n  - sahay2022mobius\n  - gidney2023color\n  - lee2025colordecoder\n  - landahl2011color\n  - nigg2014topological\n  - postler2022universal\n  - bluvstein2024logical\n  - lacroix2025scaling\n  - thomsen2024lowoverhead\n  - chamberland2020magic\n  - bravyi2013classification\n  - lee2025magiccolor\nparams:\n  distance: >-\n    Odd code distance at least three; also the weight of the constructor's\n    left-boundary logical X and Z representatives.\n  boundary: >-\n    Exact finite-patch convention. The supported literal is\n    'three-color-triangle'; other 6.6.6 boundaries define different families.\nvisual_instance: d5_triangle\ntier: T3\nfit:\n  platforms:\n    - nearest-neighbour-hexagonal-array\n    - trapped-ion-all-to-all\n    - neutral-atom-reconfigurable\n    - superconducting-planar-array\n  tasks:\n    - fault-tolerant-memory\n    - transversal-Clifford-operations\n    - lattice-surgery\ndecoders:\n  - id: mwpm\n    status: research-grade\n    noise: >-\n      code-capacity Pauli noise with perfect syndrome on a three-color\n      triangular boundary\n    notes: >-\n      Projection or restriction turns each color-pair sector into a\n      surface-code matching problem, then a lifting step reconciles the\n      correlated projections into one color-code correction. Boundary\n      connected components are part of the algorithm; applying the\n      closed-surface lifting rule unchanged can reduce the effective distance.\n    refs: [delfosse2014projection, chamberland2020triangular]\n  - id: mwpm\n    status: research-grade\n    noise: >-\n      perfect-syndrome Pauli noise on the standard triangular patch with all\n      three color boundaries retained in one nonorientable matching graph\n    notes: >-\n      Möbius matching folds the three boundary sectors into a single graph so\n      that a pairing can cross the seam instead of choosing three independent\n      color projections. Its numerical performance is decoder- and\n      noise-model-specific, so this entry does not attach a bare threshold to\n      the check matrix.\n    refs: [sahay2022mobius]\n  - id: mwpm\n    status: research-grade\n    noise: >-\n      repeated circuit-level syndrome extraction with detector events,\n      correlated faults, and a specified measurement schedule\n    notes: >-\n      Circuit-level matching must be built from the actual detector error\n      model. Flag outcomes, superdense or middle-out extraction, and the\n      reconciliation rule change the graph and its weights; results for one\n      circuit are not an extraction-independent property of the 6.6.6 family.\n    refs: [chamberland2020triangular, gidney2023color, lee2025colordecoder]\nrealizations:\n  - platform: \"trapped-ion seven-qubit triangular block\"\n    status: demonstrated\n    description: >-\n      The smallest triangular member was encoded and used for logical\n      operations. This realizes the Steane/color-code intersection at fixed\n      distance, not growth of the 6.6.6 family.\n    refs: [nigg2014topological]\n  - platform: \"trapped-ion fault-tolerant logical processor\"\n    status: demonstrated\n    description: >-\n      Fault-tolerant Clifford primitives on small color-code blocks were\n      combined with logical magic-state preparation and injection. The\n      universal protocol includes the injected resource; it is not a\n      universal transversal gate set of one two-dimensional patch.\n    refs: [postler2022universal]\n  - platform: \"reconfigurable neutral-atom logical architecture\"\n    status: demonstrated\n    description: >-\n      Many small color-code blocks were moved and coupled through transversal\n      logical operations inside a larger architecture. The experiment is a\n      multi-block operation result, not an increasing-distance memory test.\n    refs: [bluvstein2024logical]\n  - platform: \"superconducting triangular color-code processor\"\n    status: demonstrated\n    description: >-\n      Two finite code sizes were operated with repeated syndrome extraction,\n      hardware-specific decoding, transversal Clifford gates, magic-state\n      injection, and logical teleportation by surgery. Size scaling, gate\n      benchmarks, and surgery are distinct claims with distinct observables.\n    refs: [lacroix2025scaling]\nrelations:\n  - type: special_case_of\n    target: color_code_2d\n    how: >-\n      This entry fixes the honeycomb bulk tiling and one explicit triangular\n      three-color boundary convention inside the wider family of 2D color\n      codes on trivalent, face-three-colorable cellulations.\n    refs: [bombin2006topological, bombin2007homological]\n  - type: product_of\n    target: surface\n    how: >-\n      Local Clifford unfolding maps a closed 2D color code to two surface-code\n      copies; for the triangular boundary, the copies remain attached along a\n      fold. This is an equivalence dictionary, not the constructor recipe used\n      for the exact face-incidence matrix here.\n    refs: [kubica2015unfolding]\n  - type: same_bulk_phase_as\n    target: color_488\n    how: >-\n      The 6.6.6 and 4.8.8 tilings realize the same abstract 2D color-code\n      order, while face weights, finite-boundary staircases, qubit counts, and\n      extraction circuits differ and must not be transferred numerically.\n    refs: [bombin2007optimal]\noperations:\n  - gate: \"H\"\n    mechanism: transversal\n    level: \"Clifford\"\n    cost: >-\n      one parallel physical-H layer; self-duality swaps each paired X/Z face\n      stabilizer and exchanges the declared logical X and Z representatives\n    origin: {kind: claimed, ref: bombin2006topological}\n  - gate: \"S in the declared boundary-logical convention\"\n    mechanism: transversal\n    level: \"Clifford\"\n    cost: >-\n      one parallel layer with physical S on even row-major qubit labels and\n      S-dagger on odd labels; every face contains equal bipartition counts,\n      while the odd left-boundary representative maps X_L to i X_L Z_L;\n      reversing the physical pattern implements the logical dagger\n    origin: {kind: claimed, ref: bombin2006topological}\n  - gate: \"CNOT between aligned patches\"\n    mechanism: transversal\n    level: \"Clifford\"\n    cost: >-\n      one pairwise physical-CNOT layer between corresponding data qubits;\n      alignment, routing, syndrome extraction, and recovery are additional\n    origin: {kind: claimed, ref: bombin2006topological}\n  - gate: \"joint logical Pauli measurements\"\n    mechanism: surgery\n    level: \"measurement-based Clifford interface\"\n    cost: >-\n      compatible color-boundary interfaces, an ancilla region, repeated joint\n      checks, decoding, and feed-forward; the cited low-overhead layout mixes\n      6.6.6 and 4.8.8 regions\n    origin: {kind: claimed, ref: thomsen2024lowoverhead}\n  - gate: \"non-Clifford gate by magic-state injection or distillation\"\n    mechanism: measurement-based\n    level: \"non-Clifford resource protocol\"\n    cost: >-\n      a prepared or distilled resource state, verification or acceptance,\n      logical Pauli measurements, and classical feed-forward; the cited\n      factory uses color-code lattice surgery rather than adding a native\n      transversal non-Clifford gate to the isolated patch\n    origin: {kind: claimed, ref: lee2025magiccolor}\n",
+    "version": "qec-atlas-card-v1"
+  },
+  "source_binding": {
+    "binding_state": "clean-with-scoped-expansion",
+    "legacy_source": {
+      "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+      "continuity": "same-path-same-bytes",
+      "path": "codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml",
+      "sha256": "94de45a54cd7fe6ba4a8aa245c600905afa37a3e81ce48df1bfb549de81b954d",
+      "zoo_id": "triangular_color"
+    },
+    "source_commit": "5c11f03d77895fe46564fe792288304fe4b6a998",
+    "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:triangular_color",
+    "source_path": "codes/quantum/qubits/stabilizer/topological/color/2d_color/triangular_color/triangular_color.yml",
+    "source_sha256": "94de45a54cd7fe6ba4a8aa245c600905afa37a3e81ce48df1bfb549de81b954d",
+    "t206_entity_ids": [
+      "eczoo-entity:triangular_color#collection"
+    ],
+    "target_denotation_entity_ids": [
+      "eczoo-entity:triangular_color#collection"
+    ],
+    "target_disposition": "atomic"
+  },
+  "target_version": "entry-ontology-v2"
+}

@@ -1,0 +1,26 @@
+- label: d3_triangle
+  params: {distance: 3, boundary: three-color-triangle}
+  claims:
+    - {property: n, value: 7, origin: {kind: verified}}
+    - {property: k, value: 1, origin: {kind: verified}}
+    - {property: d, exact: 3, origin: {kind: verified}}
+    - {property: css, value: true, origin: {kind: verified}}
+
+- label: d5_triangle
+  params: {distance: 5, boundary: three-color-triangle}
+  claims:
+    - {property: n, value: 19, origin: {kind: verified}}
+    - {property: k, value: 1, origin: {kind: verified}}
+    - {property: d, exact: 5, origin: {kind: verified}}
+    - {property: css, value: true, origin: {kind: verified}}
+
+- label: d7_triangle
+  params: {distance: 7, boundary: three-color-triangle}
+  claims:
+    - {property: n, value: 37, origin: {kind: verified}}
+    - {property: k, value: 1, origin: {kind: verified}}
+    - property: d
+      lower: {value: 7}
+      upper: {value: 7, method: literature}
+      origin: {kind: claimed, ref: chamberland2020triangular}
+    - {property: css, value: true, origin: {kind: verified}}
