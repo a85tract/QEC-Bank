@@ -666,7 +666,7 @@ to this source. The intermediate symplectic proof of cleaning, the
 Pauli-basis proof of (2.1), and the expanded hierarchy induction are supplied
 here so that the paper is provenance rather than a missing proof step.
 
-Atlas citation note: `atlas/surface/card.yaml` currently uses the bibkey
+QEC-Bank citation note: `codes/surface/card.yaml` currently uses the bibkey
 `bravyi2013classification`, while
 `docs/lit/surface/surface-foundations.md` uses
 `bravyikonig2013classification` for the same fetch-verified paper. T4 permits

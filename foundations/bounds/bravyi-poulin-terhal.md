@@ -749,7 +749,7 @@ boundary-algebra step, correctability criterion, entropy cancellation, and
 constant-scale choices so that the cited paper supplies provenance rather
 than a missing proof.
 
-Atlas citation note: `atlas/surface/card.yaml` uses the bibkey
+QEC-Bank citation note: `codes/surface/card.yaml` uses the bibkey
 `bravyi2010tradeoffs`, while
 `docs/lit/surface/surface-foundations.md` uses
 `bravyipoulinterhal2010tradeoffs` for the same fetch-verified paper. T5

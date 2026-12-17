@@ -37,9 +37,9 @@ x_i z&#x27;_i+z_i x&#x27;_i \pmod 2.
 <p>Then <span class='math-inline'>\(\langle v,w\rangle_s=v^T\Lambda w\)</span>. A collection of stabilizer rows is mutually commuting exactly when its binary check matrix <span class='math-inline'>\(H\)</span> satisfies <span class='math-inline'>\(H\Lambda H^T=0\)</span>. The pairwise parity rule and the matrix criterion are the same statement at different scales.</p>
 <h2 id='what-the-lean-bridge-proves'>What the Lean bridge proves</h2>
 <p>The bridge is deliberately small. It imports only <code>QEC.Stabilizer.Foundations.BinarySymplectic.SymplecticInner</code> from the exact pinned QECLean checkout and defines a total translation from any two Boolean functions <code>x z : Fin n → Bool</code> to QECLean&#x27;s phase-zero Pauli group element.</p>
-<p>Its first theorem expands the QECLean symplectic sum term by term and proves that it equals the Atlas sum above. Its second theorem rewrites QECLean&#x27;s named <code>commutes_iff_symplectic_inner_zero</code> theorem through that equality. Thus the machine-checked chain is</p>
+<p>Its first theorem expands the QECLean symplectic sum term by term and proves that it equals the QEC-Bank sum above. Its second theorem rewrites QECLean&#x27;s named <code>commutes_iff_symplectic_inner_zero</code> theorem through that equality. Thus the machine-checked chain is</p>
 <div class='math-display'>\[
-\text{Atlas bits}
+\text{QEC-Bank bits}
 \rightarrow\text{QECLean Pauli}
 \rightarrow\text{QECLean symplectic product}
 \rightarrow\text{commutation}.
@@ -47,6 +47,6 @@ x_i z&#x27;_i+z_i x&#x27;_i \pmod 2.
 <p>The proof then evaluates both frozen fixtures and prints every theorem&#x27;s axiom dependencies. Accepted output may use only <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>; <code>sorry</code>, <code>sorryAx</code>, <code>Lean.ofReduceBool</code>, and <code>native_decide</code> are refused. The committed manifest is verified offline during <code>make verify</code>. Re-running Lean itself is opt-in because it requires the exact pinned external toolchain and dependency checkout.</p>
 <p>The machine result has origin <code>{kind: verified, method: v9-production-focused-qeclean-replay}</code>. Its resource limits have origin <code>{kind: bounded, method: human-owner-authorized-t139-v8-envelope-2026-08-15}</code>.</p>
 <h2 id='what-this-proof-does-not-claim'>What this proof does not claim</h2>
-<p>This bridge proves the representation and commutation seam only. It does not formalize a stabilizer code, CSS construction, distance, decoder, threshold, or any Atlas code instance. It also does not close the broader Lean Wanted item. Those gaps stay explicit because a trustworthy narrow theorem is more useful than an umbrella claim whose assumptions and trust boundary are hard to audit.</p>
+<p>This bridge proves the representation and commutation seam only. It does not formalize a stabilizer code, CSS construction, distance, decoder, threshold, or any QEC-Bank code instance. It also does not close the broader Lean Wanted item. Those gaps stay explicit because a trustworthy narrow theorem is more useful than an umbrella claim whose assumptions and trust boundary are hard to audit.</p>
 <h2 id='litmus-questions'>Litmus questions</h2>
 <ul><li>Given <code>[x|z]</code>, can you recover the local Pauli at every qubit without a phase convention left unspecified?</li><li>Can you point to the two local anticommutations that make <code>XX</code> commute with <code>ZZ</code>?</li><li>Can you explain why a single <code>X_</code>–<code>Z_</code> overlap changes the parity?</li><li>Can you derive <code>HΛHᵀ=0</code> by applying the pairwise rule to every row pair?</li><li>Can you state exactly where the checked bridge stops before making a claim about stabilizer codes or distance?</li></ul></div></body></html>

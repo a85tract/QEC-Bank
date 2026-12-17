@@ -93,12 +93,12 @@ pinned QECLean checkout and defines a total translation from any two Boolean
 functions `x z : Fin n → Bool` to QECLean's phase-zero Pauli group element.
 
 Its first theorem expands the QECLean symplectic sum term by term and proves
-that it equals the Atlas sum above. Its second theorem rewrites QECLean's named
+that it equals the QEC-Bank sum above. Its second theorem rewrites QECLean's named
 `commutes_iff_symplectic_inner_zero` theorem through that equality. Thus the
 machine-checked chain is
 
 \[
-\text{Atlas bits}
+\text{QEC-Bank bits}
 \rightarrow\text{QECLean Pauli}
 \rightarrow\text{QECLean symplectic product}
 \rightarrow\text{commutation}.
@@ -120,7 +120,7 @@ limits have origin
 
 This bridge proves the representation and commutation seam only. It does not
 formalize a stabilizer code, CSS construction, distance, decoder, threshold,
-or any Atlas code instance. It also does not close the broader Lean Wanted
+or any QEC-Bank code instance. It also does not close the broader Lean Wanted
 item. Those gaps stay explicit because a trustworthy narrow theorem is more
 useful than an umbrella claim whose assumptions and trust boundary are hard to
 audit.
