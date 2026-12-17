@@ -1,0 +1,7 @@
+- label: n4
+  params: {}
+  claims:
+    - {property: n, value: 4, origin: {kind: verified}}
+    - {property: k, value: 2, origin: {kind: verified}}
+    - {property: d, exact: 2, origin: {kind: verified}}
+    - {property: css, value: true, origin: {kind: verified}}
