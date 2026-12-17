@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "QEC Atlas instances v0.1",
+  "title": "QEC-Bank instances v0.1",
   "type": "array",
   "items": {
     "type": "object",

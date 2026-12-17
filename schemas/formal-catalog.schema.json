@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "QEC Atlas formal catalog v1",
+  "title": "QEC-Bank formal catalog v1",
   "type": "object",
   "required": ["schema", "id", "entry", "formal", "artifacts", "completeness", "provenance"],
   "additionalProperties": false,

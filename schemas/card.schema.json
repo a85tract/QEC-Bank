@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "QEC Atlas card v0.3",
+  "title": "QEC-Bank card v0.3",
   "type": "object",
   "required": ["id", "kind", "identity", "presentation", "categories", "refs", "params", "tier"],
   "additionalProperties": false,

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://qec-atlas.local/schemas/scene.schema.json",
-  "title": "QEC Atlas Scene v2",
+  "title": "QEC-Bank Scene v2",
   "oneOf": [
     {
       "$ref": "#/$defs/scene2d"

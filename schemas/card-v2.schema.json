@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://qec-atlas.org/schemas/card-v2.schema.json",
-  "title": "QEC Atlas Card v2",
+  "title": "QEC-Bank Card v2",
   "type": "object",
   "required": [
     "schema",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "qec-atlas-entry-card-v2",
-  "title": "QEC Atlas multi-axis Entry Card v2 shadow source",
+  "title": "QEC-Bank multi-axis Entry Card v2 shadow source",
   "type": "object",
   "additionalProperties": false,
   "required": [

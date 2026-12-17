@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://qec-atlas.local/schemas/corpus.schema.json",
-  "title": "QEC Atlas Corpus v2 entry record",
+  "title": "QEC-Bank Corpus v2 entry record",
   "type": "object",
   "required": [
     "schema",
