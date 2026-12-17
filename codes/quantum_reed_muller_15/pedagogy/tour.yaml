@@ -1,0 +1,58 @@
+version: 1
+title: "Quantum Reed–Muller: from four-bit labels to a transversal phase"
+subtitle: "Read the punctured Boolean evaluation table, its CSS complement, and the convention behind logical T."
+lattices:
+  main: {entry: quantum_reed_muller_15, label: "punctured RM(1,4) stabilizer incidence"}
+item_notes:
+  main:
+    incidence:
+      "0":
+        label: "Most-significant coordinate check"
+        explanation: "This X row selects labels 1000 through 1111."
+      "3":
+        label: "Least-significant coordinate check"
+        explanation: "This X row selects precisely the odd four-bit labels."
+      "4":
+        label: "First orthogonal-complement Z check"
+        explanation: "Its four labels have zero parity under every coordinate function and under the all-one row."
+steps:
+  - title: "Puncture the four-dimensional Boolean cube"
+    narrative: "The node labels run through every nonzero four-bit string; 0000 is the punctured coordinate. The circular placement is only an incidence layout—the algebra lives in the labels, not in planar distance."
+    state: {lattice: main, mode: incidence, filter: X}
+    origin: {kind: verified, method: "constructor.EVALUATION_POINTS"}
+    refs: [steane1996quantumrm]
+  - title: "Evaluate one coordinate function"
+    narrative: "The first X stabilizer is the most-significant bit evaluated on all fifteen labels, so it touches exactly 1000 through 1111. The other three X rows repeat this rule for the remaining bit positions."
+    state: {lattice: main, mode: incidence, filter: X, highlight: 0}
+    origin: {kind: verified, method: "constructor.X_CHECKS[0]"}
+    refs: [steane1996quantumrm]
+  - title: "Read a second row directly from the labels"
+    narrative: "The least-significant evaluation row touches exactly the odd binary labels. Predict its support from the node text before selecting another X row; this turns the incidence diagram back into the Reed–Muller table."
+    state: {lattice: main, mode: incidence, filter: X, highlight: 3}
+    origin: {kind: verified, method: "constructor.X_CHECKS[3]"}
+    refs: [steane1996quantumrm]
+  - title: "Build Z checks by orthogonality"
+    narrative: "Adjoin the all-one logical-X row to the four evaluation rows and take the binary nullspace. The highlighted weight-four Z row is one basis vector of that ten-dimensional complement, so commutation is built into its construction."
+    state: {lattice: main, mode: incidence, filter: Z, highlight: 4}
+    origin: {kind: verified, method: "qeclib.gf2.nullspace(vstack([X_CHECKS, LOGICAL_X]))"}
+    refs: [steane1996quantumrm]
+  - title: "Find the protected quotient"
+    narrative: "The four X rows and ten Z rows have total rank fourteen, leaving one encoded qubit. The labels 0001, 0010, and 0011 sum to zero, so Z on those three qubits commutes with every X check but has odd overlap with the all-one logical X; exact enumeration confirms weight three is minimal."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "qeclib.gf2.rank + qeclib.distance.exact_distance"}
+    refs: [steane1996quantumrm]
+  - title: "Use triple overlaps, not CSS commutation, for T"
+    narrative: "Add the odd all-one row above the four even X rows. Every pair and every triple overlaps evenly, so the matrix is triorthogonal. This is stronger than the pairwise condition that made the CSS checks commute."
+    state: {lattice: main, mode: incidence, filter: X, highlight: 0}
+    origin: {kind: verified, method: "qeclib.triortho.transversal_t_candidate"}
+    refs: [bravyihaah2012magic]
+  - title: "Fix the dagger from the logical basis"
+    narrative: "In the declared basis, every logical-zero word has weight 0 modulo 8 and every all-one-complement word has weight 7 modulo 8. Physical T on all qubits therefore acts as logical T-dagger; the card states the inverse physical layer when naming logical T."
+    state: {lattice: main, mode: incidence, filter: X}
+    origin: {kind: verified, method: "exact X-stabilizer and logical-coset weight enumeration"}
+    refs: [bravyihaah2012magic, bravyi2005magic]
+  - title: "Interrogate the evaluation table"
+    narrative: "Leave the tour in free exploration. Choose any X check and recover its support from one bit position; choose any Z check and verify even overlap with all four X rows. The exercise distinguishes a derived stabilizer fact from the cited protocol claims about switching and distillation."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "constructor-derived-scene-v2"}
+    refs: [steane1996quantumrm, anderson2014conversion]

@@ -1,0 +1,1670 @@
+{
+  "assertions": [
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Label the qubits by the fifteen nonzero four-bit strings. Evaluating each coordinate bit across those labels gives four independent weight-eight X checks. Appending the all-one evaluation selects the logical coset; the binary orthogonal complement then gives the ten Z checks.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "rung": "R2",
+        "type": "punctured-boolean-evaluation"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:0@e607608eb37a7ce5d773bf9faf60fb6ebdd8caff2444edf69ef65373848952cc",
+      "field": "views",
+      "id": "atlas-assertion:quantum_reed_muller_15:views:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/views/0",
+      "source_sha256": "e607608eb37a7ce5d773bf9faf60fb6ebdd8caff2444edf69ef65373848952cc",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:views:0@sha256:e607608eb37a7ce5d773bf9faf60fb6ebdd8caff2444edf69ef65373848952cc"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The four X rows and ten Z rows form fourteen independent commuting symplectic generators. Their centralizer modulo their span leaves the all-one X representative paired with a weight-three Z representative; exact CSS enumeration finds no lighter nontrivial logical operator.",
+        "origin": {
+          "converter": "qeclib.gf2.nullspace + qeclib.distance.exact_distance",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "rung": "R1",
+        "type": "symplectic-quotient"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:1@de12bfa7f9a159e58a22e49d19a1dfeb0f837e32af55db6fe1e11648cf9fbd84",
+      "field": "views",
+      "id": "atlas-assertion:quantum_reed_muller_15:views:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/views/1",
+      "source_sha256": "de12bfa7f9a159e58a22e49d19a1dfeb0f837e32af55db6fe1e11648cf9fbd84",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:views:1@sha256:de12bfa7f9a159e58a22e49d19a1dfeb0f837e32af55db6fe1e11648cf9fbd84"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Put the odd all-one logical row above the four even X-check rows. Every pair and every triple has even overlap. The check-row coset has weight zero modulo eight, while its all-one complement has weight seven modulo eight; this fixes both transversality and the logical T-versus-T-dagger convention.",
+        "origin": {
+          "converter": "qeclib.triortho.transversal_t_candidate + coset-weight enumeration",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "bravyihaah2012magic",
+          "bravyi2005magic"
+        ],
+        "rung": "R5",
+        "type": "triorthogonal"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:2@98bff734dc13925418a2343a5e32c9fe4e009c3d0649aeda36b44797fcdaf2f0",
+      "field": "views",
+      "id": "atlas-assertion:quantum_reed_muller_15:views:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/views/2",
+      "source_sha256": "98bff734dc13925418a2343a5e32c9fe4e009c3d0649aeda36b44797fcdaf2f0",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:views:2@sha256:98bff734dc13925418a2343a5e32c9fe4e009c3d0649aeda36b44797fcdaf2f0"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The same incidence data can be drawn as a tetrahedral three-dimensional color-code patch. Cells and faces make the check supports geometric; this is a dictionary for the Reed–Muller evaluation table, not a second stabilizer code with merely coincident parameters.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kubica2015universal"
+        },
+        "refs": [
+          "kubica2015universal"
+        ],
+        "rung": "R2",
+        "type": "tetrahedral-color-code"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:3@fe3df28fe60e086b7274dd5c6551e339cfec2f95719188b7b360aead592af5e5",
+      "field": "views",
+      "id": "atlas-assertion:quantum_reed_muller_15:views:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/views/3",
+      "source_sha256": "fe3df28fe60e086b7274dd5c6551e339cfec2f95719188b7b360aead592af5e5",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:views:3@sha256:fe3df28fe60e086b7274dd5c6551e339cfec2f95719188b7b360aead592af5e5"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "A common doubled-color-code subsystem exposes the Steane and fifteen-qubit blocks as different gauge choices. Measuring the checks that distinguish those choices turns code switching into a syndrome-conditioned operation rather than an unexplained change of stabilizer tables.",
+        "origin": {
+          "kind": "curated",
+          "ref": "bravyi2015doubled"
+        },
+        "refs": [
+          "bravyi2015doubled",
+          "anderson2014conversion"
+        ],
+        "rung": "R5",
+        "type": "gauge-fixed-double"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:4@eeca141ff6ed4f582b16fcc41ad1258a897b0afe1f8c50b1cf8c9d5eb9c01dee",
+      "field": "views",
+      "id": "atlas-assertion:quantum_reed_muller_15:views:4",
+      "index": 4,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/views/4",
+      "source_sha256": "eeca141ff6ed4f582b16fcc41ad1258a897b0afe1f8c50b1cf8c9d5eb9c01dee",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:views:4@sha256:eeca141ff6ed4f582b16fcc41ad1258a897b0afe1f8c50b1cf8c9d5eb9c01dee"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Regard the one-to-fifteen encoding isometry as a tensor with one logical leg and fifteen physical legs. Operator pushing recovers the same stabilizer and logical cosets, while contracting multiple copies creates a new code whose global parameters must be recomputed rather than inherited from this block.",
+        "origin": {
+          "kind": "curated",
+          "ref": "cao2022quantumlego"
+        },
+        "refs": [
+          "cao2022quantumlego"
+        ],
+        "rung": "R5",
+        "type": "tensor-network-encoder"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:5@52666306fc0738f351d8c7ac75b5a50a789c04cd48d995c84f6be7a1651e25fc",
+      "field": "views",
+      "id": "atlas-assertion:quantum_reed_muller_15:views:5",
+      "index": 5,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/views/5",
+      "source_sha256": "52666306fc0738f351d8c7ac75b5a50a789c04cd48d995c84f6be7a1651e25fc",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:views:5@sha256:52666306fc0738f351d8c7ac75b5a50a789c04cd48d995c84f6be7a1651e25fc"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The binary symplectic table records Pauli supports but discards the eighth-root phases accumulated by a transversal T-type layer. XP stabilizer notation retains those phases, making it a complementary language for diagonal logical action rather than a different origin for the code.",
+        "origin": {
+          "kind": "curated",
+          "ref": "webster2022xp"
+        },
+        "refs": [
+          "webster2022xp"
+        ],
+        "rung": "R5",
+        "type": "phase-sensitive-xp"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:6@51e3b51d97ed11d1eab00a780bebc51354f2e9a1026ee236b682ae13acb4b9e3",
+      "field": "views",
+      "id": "atlas-assertion:quantum_reed_muller_15:views:6",
+      "index": 6,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/views/6",
+      "source_sha256": "51e3b51d97ed11d1eab00a780bebc51354f2e9a1026ee236b682ae13acb4b9e3",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:views:6@sha256:51e3b51d97ed11d1eab00a780bebc51354f2e9a1026ee236b682ae13acb4b9e3"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "small-code",
+        "origin": {
+          "kind": "curated",
+          "ref": "steane1996quantumrm"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:categories:0@7c98bbd45a9f718ba498668975cc242921284f80af94ee9adad26b2852a6ddbd",
+      "field": "categories",
+      "id": "atlas-assertion:quantum_reed_muller_15:categories:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/categories/0",
+      "source_sha256": "7c98bbd45a9f718ba498668975cc242921284f80af94ee9adad26b2852a6ddbd",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:categories:0@sha256:7c98bbd45a9f718ba498668975cc242921284f80af94ee9adad26b2852a6ddbd"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:categories:1@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "field": "categories",
+      "id": "atlas-assertion:quantum_reed_muller_15:categories:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/categories/1",
+      "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:categories:1@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "lookup-table",
+        "noise": "memoryless Pauli errors with one perfect X/Z syndrome",
+        "notes": "For this fixed distance-three block, a finite coset table maps the perfect syndrome to a minimum-weight correction and corrects every single-qubit Pauli error. The block has no intrinsic asymptotic threshold: as of 2026-08-02, threshold claims require a concatenated protocol or a growing Reed–Muller family.",
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "status": "standard"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:0@7e6f9e80da51b913a2dc96b91601a57b23723e0e064865d67491ed5d14aaaf1a",
+      "field": "decoders",
+      "id": "atlas-assertion:quantum_reed_muller_15:decoders:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/0",
+      "source_sha256": "7e6f9e80da51b913a2dc96b91601a57b23723e0e064865d67491ed5d14aaaf1a",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:0@sha256:7e6f9e80da51b913a2dc96b91601a57b23723e0e064865d67491ed5d14aaaf1a"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "lookup-table",
+        "noise": "single circuit faults during flagged logical-state preparation",
+        "notes": "The decision rule consumes flag bits and preparation-check outcomes in addition to the final block syndrome. Those side-information bits keep correlated data faults propagated by a small preparation circuit distinguishable from ordinary single-qubit faults.",
+        "refs": [
+          "chamberland2019flagmagic"
+        ],
+        "status": "research-grade"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:1@245353c34ab4f245af6cb6fa68b53e75b3170ad77da3d3d58631e2b632f5c003",
+      "field": "decoders",
+      "id": "atlas-assertion:quantum_reed_muller_15:decoders:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/1",
+      "source_sha256": "245353c34ab4f245af6cb6fa68b53e75b3170ad77da3d3d58631e2b632f5c003",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:1@sha256:245353c34ab4f245af6cb6fa68b53e75b3170ad77da3d3d58631e2b632f5c003"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "bp-osd",
+        "noise": "code-capacity Pauli noise with perfect syndrome on quantum Reed–Muller blocks",
+        "notes": "The cited comparison uses BP-OSD as a baseline and improves belief propagation by decoding symmetry-permuted versions of the syndrome. These code-capacity results do not transfer to flagged preparation or code-switching circuits without a separate circuit-level benchmark.",
+        "refs": [
+          "koutsioumpas2025autdec"
+        ],
+        "status": "research-grade"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:2@7b2881e32e9d3d006bf889f3f84a9ae5c8fcd164bc133ad72868fee0cfbb1693",
+      "field": "decoders",
+      "id": "atlas-assertion:quantum_reed_muller_15:decoders:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/2",
+      "source_sha256": "7b2881e32e9d3d006bf889f3f84a9ae5c8fcd164bc133ad72868fee0cfbb1693",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:2@sha256:7b2881e32e9d3d006bf889f3f84a9ae5c8fcd164bc133ad72868fee0cfbb1693"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "lookup-table",
+        "noise": "circuit faults during syndrome-conditioned Steane/Reed–Muller code conversion, including the measured conversion-check history",
+        "notes": "The decision rule uses the conversion syndromes to choose a Pauli-frame update for the target block. This is not the same table as perfect memory decoding: the measured checks and dangerous propagated faults depend on the conversion circuit, and device-level comparisons must retain preparation, verification, repetition, and postselection rules.",
+        "refs": [
+          "anderson2014conversion",
+          "butt2024switching"
+        ],
+        "status": "research-grade"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:3@966179d8cff4f80e80029bca4011505d46acf07747452a750bec265e3cbb9d21",
+      "field": "decoders",
+      "id": "atlas-assertion:quantum_reed_muller_15:decoders:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/3",
+      "source_sha256": "966179d8cff4f80e80029bca4011505d46acf07747452a750bec265e3cbb9d21",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:3@sha256:966179d8cff4f80e80029bca4011505d46acf07747452a750bec265e3cbb9d21"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one parallel physical-T-dagger layer in the constructor's explicit logical basis",
+        "gate": "T (logical; physical T-dagger on every qubit)",
+        "level": "non-Clifford (Clifford hierarchy level 3)",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bravyihaah2012magic"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:0@b047fb66c8168cf0fa82d93ce1dbbbdea328db5aef29be22bf8db51470216278",
+      "field": "operations",
+      "id": "atlas-assertion:quantum_reed_muller_15:operations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/operations/0",
+      "source_sha256": "b047fb66c8168cf0fa82d93ce1dbbbdea328db5aef29be22bf8db51470216278",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:operations:0@sha256:b047fb66c8168cf0fa82d93ce1dbbbdea328db5aef29be22bf8db51470216278"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one pairwise physical-CNOT layer between aligned blocks; routing is additional",
+        "gate": "CNOT",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "paetznick2013universal"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:1@b7a8f7b99b46cec7b281666f6823e919743c3b28d8d8529ba3dae68b62325449",
+      "field": "operations",
+      "id": "atlas-assertion:quantum_reed_muller_15:operations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/operations/1",
+      "source_sha256": "b7a8f7b99b46cec7b281666f6823e919743c3b28d8d8529ba3dae68b62325449",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:operations:1@sha256:b7a8f7b99b46cec7b281666f6823e919743c3b28d8d8529ba3dae68b62325449"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "convert to Steane, apply its transversal H, and convert back; syndrome extraction and conditional correction are part of both conversions",
+        "gate": "H",
+        "level": "Clifford",
+        "mechanism": "switching",
+        "origin": {
+          "kind": "claimed",
+          "ref": "anderson2014conversion"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:2@14a5e4b36c4bfe64a03880fa89696da9ced2b9890bfb4d6838c6e5531195121b",
+      "field": "operations",
+      "id": "atlas-assertion:quantum_reed_muller_15:operations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/operations/2",
+      "source_sha256": "14a5e4b36c4bfe64a03880fa89696da9ced2b9890bfb4d6838c6e5531195121b",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:operations:2@sha256:14a5e4b36c4bfe64a03880fa89696da9ced2b9890bfb4d6838c6e5531195121b"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "fifteen noisy inputs, one Reed–Muller parity check, decoding, and acceptance-conditioned output; circuit overhead depends on the factory realization",
+        "gate": "15-to-1 T-state distillation",
+        "level": "non-Clifford resource protocol",
+        "mechanism": "measurement-based",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bravyi2005magic"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:3@7d921a3fa83c44b5d7cdcaec252f1ba3fcab2e5b6dd3131f454fdc22fee54d3f",
+      "field": "operations",
+      "id": "atlas-assertion:quantum_reed_muller_15:operations:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/operations/3",
+      "source_sha256": "7d921a3fa83c44b5d7cdcaec252f1ba3fcab2e5b6dd3131f454fdc22fee54d3f",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:operations:3@sha256:7d921a3fa83c44b5d7cdcaec252f1ba3fcab2e5b6dd3131f454fdc22fee54d3f"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "A fifteen-qubit logical resource was prepared, switched into a Steane block, and the accepted logical magic state was certified. The result demonstrates preparation and code switching, not increasing-distance Reed–Muller memory scaling.",
+        "platform": "trapped-ion Reed–Muller-to-Steane switching experiment",
+        "refs": [
+          "daguerre2025magic"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:realizations:0@09550b26649be4de485d15b41e69d828122207cac5bbc2c1279b5fd980d2a51d",
+      "field": "realizations",
+      "id": "atlas-assertion:quantum_reed_muller_15:realizations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/realizations/0",
+      "source_sha256": "09550b26649be4de485d15b41e69d828122207cac5bbc2c1279b5fd980d2a51d",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:realizations:0@sha256:09550b26649be4de485d15b41e69d828122207cac5bbc2c1279b5fd980d2a51d"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Three-dimensional fifteen-qubit blocks were used as teleportation and arbitrary-angle-synthesis resources inside a larger fault-tolerant architecture that also uses other codes and qubit reuse. This is an operation-level demonstration of the fixed block, not a memory threshold for a Reed–Muller family.",
+        "platform": "reconfigurable neutral-atom logical architecture",
+        "refs": [
+          "bluvstein2025architecture"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:realizations:1@ca317719669de370e45c165bdff08572e053455fbfb349a706389a9316072a47",
+      "field": "realizations",
+      "id": "atlas-assertion:quantum_reed_muller_15:realizations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/realizations/1",
+      "source_sha256": "ca317719669de370e45c165bdff08572e053455fbfb349a706389a9316072a47",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:realizations:1@sha256:ca317719669de370e45c165bdff08572e053455fbfb349a706389a9316072a47"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "Syndrome-conditioned gauge fixing moves a logical state between the Steane block, where Clifford operations are transversal, and this block, where the non-Clifford phase is transversal.",
+        "refs": [
+          "paetznick2013universal",
+          "anderson2014conversion",
+          "bravyi2015doubled"
+        ],
+        "target": "steane",
+        "type": "switchable_with"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:relations:0@467eaf358dfbbbae14a7e5d9d918c7b82085ffaac69cbd7e240c90f1a3f72020",
+      "field": "relations",
+      "id": "atlas-assertion:quantum_reed_muller_15:relations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/relations/0",
+      "source_sha256": "467eaf358dfbbbae14a7e5d9d918c7b82085ffaac69cbd7e240c90f1a3f72020",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:relations:0@sha256:467eaf358dfbbbae14a7e5d9d918c7b82085ffaac69cbd7e240c90f1a3f72020"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "This fixed block is the punctured four-variable member obtained from binary Reed–Muller evaluation spaces; the target family entry is not yet present, so the relation intentionally remains pending.",
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "target": "quantum_reed_muller",
+        "type": "special_case_of"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:relations:1@ed2797d9b03123e9cdb4e78f3492e638c0b95d91d4c96159c0ead3b7ee286090",
+      "field": "relations",
+      "id": "atlas-assertion:quantum_reed_muller_15:relations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/relations/1",
+      "source_sha256": "ed2797d9b03123e9cdb4e78f3492e638c0b95d91d4c96159c0ead3b7ee286090",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:relations:1@sha256:ed2797d9b03123e9cdb4e78f3492e638c0b95d91d4c96159c0ead3b7ee286090"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_1_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "The punctured evaluation construction has a tetrahedral 3D color-code realization. The geometry and Boolean table describe the same encoded block, while larger 3D color codes are not generated by simply enlarging this tetrahedron.",
+        "refs": [
+          "kubica2015universal"
+        ],
+        "target": "color_code_3d",
+        "type": "special_case_of"
+      },
+      "evidence_id": "atlas-evidence:quantum_reed_muller_15:relations:2@693d02a3536735b75893a12f7492107878a9615abe66d73c79ad944abb8d9c5f",
+      "field": "relations",
+      "id": "atlas-assertion:quantum_reed_muller_15:relations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_reed_muller_15/card.yaml#/relations/2",
+      "source_sha256": "693d02a3536735b75893a12f7492107878a9615abe66d73c79ad944abb8d9c5f",
+      "version_id": "atlas-assertion:quantum_reed_muller_15:relations:2@sha256:693d02a3536735b75893a12f7492107878a9615abe66d73c79ad944abb8d9c5f"
+    }
+  ],
+  "compatibility_projection": {
+    "status": "exact",
+    "value": "code"
+  },
+  "completion_scopes": [
+    {
+      "authority": "existing Atlas completion evidence",
+      "entity_id": "eczoo-entity:stab_15_1_3#object",
+      "status": "preserved",
+      "tier": "T3"
+    }
+  ],
+  "decision_class": "exact-clean",
+  "entities": [
+    {
+      "collection_semantics": [],
+      "form": "object",
+      "id": "eczoo-entity:stab_15_1_3#object",
+      "lineage": {
+        "action": "carried-forward",
+        "previous_version_ids": [
+          "eczoo-entity:stab_15_1_3#object@qec-atlas-eczoo-ontology-v1"
+        ],
+        "superseded_by_entity_ids": [],
+        "supersedes_entity_ids": []
+      },
+      "ontology_version": "qec-atlas-eczoo-ontology-v2",
+      "projection": {
+        "status": "exact",
+        "value": "code"
+      },
+      "provenance": {
+        "authority": "T206+C1-C7",
+        "evidence_locators": [
+          "atlas:atlas/quantum_reed_muller_15/card.yaml#/identity",
+          "atlas:atlas/quantum_reed_muller_15/card.yaml#/eczoo/zoo_id",
+          "t205:docs/lit/quantum_reed_muller_15/quantum_reed_muller_15-foundations.md",
+          "t206:codes/quantum/qubits/small_distance/small/15/stab_15_1_3.yml",
+          "owner:docs/design-references/2026-08-29-t207-atlas-eczoo-crosswalk-v1-owner-decision.md"
+        ]
+      },
+      "scope_boundary": "Carried forward from the accepted T206 denotation.",
+      "source_node_ids": [
+        "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:stab_15_1_3"
+      ],
+      "status": "active",
+      "subject_role": "code",
+      "version_id": "eczoo-entity:stab_15_1_3#object@qec-atlas-eczoo-ontology-v2"
+    }
+  ],
+  "formalization": {
+    "constructor_relation": "exact-representation",
+    "coverage": "exact",
+    "domain": "singleton",
+    "formal_ir_v2": {
+      "bridge": "exact-v1-finite-payload-envelope-v1",
+      "expected_payload_comparison": "byte-and-semantic-identical",
+      "replay_required": true,
+      "schema": "qec-atlas-formal-ir-v2",
+      "target_path": "computed/formal_ir/atlas-formal-ir-v2.jsonl"
+    },
+    "id": "atlas-formalization:quantum_reed_muller_15",
+    "instance_role": "representative",
+    "instances": [
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "dc4cdfb6a6ba2f168d430d92ee27d5de0f9616807b370fed8371fb42687abf5c",
+          "payload_sha256": "0561af3831179311609a3e49abc502d120e34a5b05f036860956c087b51073ee",
+          "semantic_hash": "e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6"
+        },
+        "id": "atlas-instance:quantum_reed_muller_15:n15",
+        "label": "n15",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6:small-exact-distance-enumeration:db7b9cfcb6892f31568d6d09af29de1d50b6462407f0b45d169e68bbc4278f78@1",
+            "certificate:e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6:structural-validity:de95ce62bcd1dd10d98b805776ab2eac54dafe3de8ba67b79112a2af2383eccc@1"
+          ],
+          "instance_record_sha256": "309e1af5415e59c26dc649dd8f93dda27a95d286f88cccefb297cd7f4f1b9c19",
+          "lean_report_sha256": "fd4670ce226b9aa1a109bdae8c27cafc9f5e07463ff42ab9d8807a07eb9a2519",
+          "semantic_hash": "e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "c4a2f77652b5768d3d3a8ed200085f652209c291eeb6d26ae4408c1e0ce79d28",
+        "v2_envelope_id": "formal-ir-v2:quantum_reed_muller_15:n15"
+      }
+    ],
+    "lean": {
+      "checker": "qec-atlas-lean-complete-v1",
+      "checker_semantics": "unchanged",
+      "envelope_only_change": true,
+      "expected_instances": 1,
+      "replay_required": true,
+      "target_path": "computed/lean_proofs/complete-v2/certificate-set.json"
+    },
+    "scope_status": "clean",
+    "target_entity_id": "eczoo-entity:stab_15_1_3#object"
+  },
+  "hold": {
+    "clean_coverage": true,
+    "ids": [],
+    "migration_blocking": false,
+    "state": "none"
+  },
+  "id": "quantum_reed_muller_15",
+  "identities": {
+    "assertion_ids": [
+      "atlas-assertion:quantum_reed_muller_15:views:0",
+      "atlas-assertion:quantum_reed_muller_15:views:1",
+      "atlas-assertion:quantum_reed_muller_15:views:2",
+      "atlas-assertion:quantum_reed_muller_15:views:3",
+      "atlas-assertion:quantum_reed_muller_15:views:4",
+      "atlas-assertion:quantum_reed_muller_15:views:5",
+      "atlas-assertion:quantum_reed_muller_15:views:6",
+      "atlas-assertion:quantum_reed_muller_15:categories:0",
+      "atlas-assertion:quantum_reed_muller_15:categories:1",
+      "atlas-assertion:quantum_reed_muller_15:decoders:0",
+      "atlas-assertion:quantum_reed_muller_15:decoders:1",
+      "atlas-assertion:quantum_reed_muller_15:decoders:2",
+      "atlas-assertion:quantum_reed_muller_15:decoders:3",
+      "atlas-assertion:quantum_reed_muller_15:operations:0",
+      "atlas-assertion:quantum_reed_muller_15:operations:1",
+      "atlas-assertion:quantum_reed_muller_15:operations:2",
+      "atlas-assertion:quantum_reed_muller_15:operations:3",
+      "atlas-assertion:quantum_reed_muller_15:realizations:0",
+      "atlas-assertion:quantum_reed_muller_15:realizations:1",
+      "atlas-assertion:quantum_reed_muller_15:relations:0",
+      "atlas-assertion:quantum_reed_muller_15:relations:1",
+      "atlas-assertion:quantum_reed_muller_15:relations:2"
+    ],
+    "entity_ids": [
+      "eczoo-entity:stab_15_1_3#object"
+    ],
+    "evidence_ids": [
+      "atlas-evidence:quantum_reed_muller_15:views:0@e607608eb37a7ce5d773bf9faf60fb6ebdd8caff2444edf69ef65373848952cc",
+      "atlas-evidence:quantum_reed_muller_15:views:1@de12bfa7f9a159e58a22e49d19a1dfeb0f837e32af55db6fe1e11648cf9fbd84",
+      "atlas-evidence:quantum_reed_muller_15:views:2@98bff734dc13925418a2343a5e32c9fe4e009c3d0649aeda36b44797fcdaf2f0",
+      "atlas-evidence:quantum_reed_muller_15:views:3@fe3df28fe60e086b7274dd5c6551e339cfec2f95719188b7b360aead592af5e5",
+      "atlas-evidence:quantum_reed_muller_15:views:4@eeca141ff6ed4f582b16fcc41ad1258a897b0afe1f8c50b1cf8c9d5eb9c01dee",
+      "atlas-evidence:quantum_reed_muller_15:views:5@52666306fc0738f351d8c7ac75b5a50a789c04cd48d995c84f6be7a1651e25fc",
+      "atlas-evidence:quantum_reed_muller_15:views:6@51e3b51d97ed11d1eab00a780bebc51354f2e9a1026ee236b682ae13acb4b9e3",
+      "atlas-evidence:quantum_reed_muller_15:categories:0@7c98bbd45a9f718ba498668975cc242921284f80af94ee9adad26b2852a6ddbd",
+      "atlas-evidence:quantum_reed_muller_15:categories:1@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "atlas-evidence:quantum_reed_muller_15:decoders:0@7e6f9e80da51b913a2dc96b91601a57b23723e0e064865d67491ed5d14aaaf1a",
+      "atlas-evidence:quantum_reed_muller_15:decoders:1@245353c34ab4f245af6cb6fa68b53e75b3170ad77da3d3d58631e2b632f5c003",
+      "atlas-evidence:quantum_reed_muller_15:decoders:2@7b2881e32e9d3d006bf889f3f84a9ae5c8fcd164bc133ad72868fee0cfbb1693",
+      "atlas-evidence:quantum_reed_muller_15:decoders:3@966179d8cff4f80e80029bca4011505d46acf07747452a750bec265e3cbb9d21",
+      "atlas-evidence:quantum_reed_muller_15:operations:0@b047fb66c8168cf0fa82d93ce1dbbbdea328db5aef29be22bf8db51470216278",
+      "atlas-evidence:quantum_reed_muller_15:operations:1@b7a8f7b99b46cec7b281666f6823e919743c3b28d8d8529ba3dae68b62325449",
+      "atlas-evidence:quantum_reed_muller_15:operations:2@14a5e4b36c4bfe64a03880fa89696da9ced2b9890bfb4d6838c6e5531195121b",
+      "atlas-evidence:quantum_reed_muller_15:operations:3@7d921a3fa83c44b5d7cdcaec252f1ba3fcab2e5b6dd3131f454fdc22fee54d3f",
+      "atlas-evidence:quantum_reed_muller_15:realizations:0@09550b26649be4de485d15b41e69d828122207cac5bbc2c1279b5fd980d2a51d",
+      "atlas-evidence:quantum_reed_muller_15:realizations:1@ca317719669de370e45c165bdff08572e053455fbfb349a706389a9316072a47",
+      "atlas-evidence:quantum_reed_muller_15:relations:0@467eaf358dfbbbae14a7e5d9d918c7b82085ffaac69cbd7e240c90f1a3f72020",
+      "atlas-evidence:quantum_reed_muller_15:relations:1@ed2797d9b03123e9cdb4e78f3492e638c0b95d91d4c96159c0ead3b7ee286090",
+      "atlas-evidence:quantum_reed_muller_15:relations:2@693d02a3536735b75893a12f7492107878a9615abe66d73c79ad944abb8d9c5f"
+    ],
+    "formalization_id": "atlas-formalization:quantum_reed_muller_15",
+    "instance_ids": [
+      "atlas-instance:quantum_reed_muller_15:n15"
+    ],
+    "page_id": "atlas-page:quantum_reed_muller_15",
+    "source_node_ids": [
+      "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:stab_15_1_3"
+    ]
+  },
+  "instances": [
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "dc4cdfb6a6ba2f168d430d92ee27d5de0f9616807b370fed8371fb42687abf5c",
+        "payload_sha256": "0561af3831179311609a3e49abc502d120e34a5b05f036860956c087b51073ee",
+        "semantic_hash": "e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6"
+      },
+      "id": "atlas-instance:quantum_reed_muller_15:n15",
+      "label": "n15",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6:small-exact-distance-enumeration:db7b9cfcb6892f31568d6d09af29de1d50b6462407f0b45d169e68bbc4278f78@1",
+          "certificate:e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6:structural-validity:de95ce62bcd1dd10d98b805776ab2eac54dafe3de8ba67b79112a2af2383eccc@1"
+        ],
+        "instance_record_sha256": "309e1af5415e59c26dc649dd8f93dda27a95d286f88cccefb297cd7f4f1b9c19",
+        "lean_report_sha256": "fd4670ce226b9aa1a109bdae8c27cafc9f5e07463ff42ab9d8807a07eb9a2519",
+        "semantic_hash": "e9455617b3bd1c8be1529a95896fc881b853579cb375596ff9b384463c9616e6"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "c4a2f77652b5768d3d3a8ed200085f652209c291eeb6d26ae4408c1e0ce79d28",
+      "v2_envelope_id": "formal-ir-v2:quantum_reed_muller_15:n15"
+    }
+  ],
+  "legacy_card": {
+    "categories": [
+      {
+        "id": "small-code",
+        "origin": {
+          "kind": "curated",
+          "ref": "steane1996quantumrm"
+        }
+      },
+      {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      }
+    ],
+    "decoders": [
+      {
+        "id": "lookup-table",
+        "noise": "memoryless Pauli errors with one perfect X/Z syndrome",
+        "notes": "For this fixed distance-three block, a finite coset table maps the perfect syndrome to a minimum-weight correction and corrects every single-qubit Pauli error. The block has no intrinsic asymptotic threshold: as of 2026-08-02, threshold claims require a concatenated protocol or a growing Reed–Muller family.",
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "status": "standard"
+      },
+      {
+        "id": "lookup-table",
+        "noise": "single circuit faults during flagged logical-state preparation",
+        "notes": "The decision rule consumes flag bits and preparation-check outcomes in addition to the final block syndrome. Those side-information bits keep correlated data faults propagated by a small preparation circuit distinguishable from ordinary single-qubit faults.",
+        "refs": [
+          "chamberland2019flagmagic"
+        ],
+        "status": "research-grade"
+      },
+      {
+        "id": "bp-osd",
+        "noise": "code-capacity Pauli noise with perfect syndrome on quantum Reed–Muller blocks",
+        "notes": "The cited comparison uses BP-OSD as a baseline and improves belief propagation by decoding symmetry-permuted versions of the syndrome. These code-capacity results do not transfer to flagged preparation or code-switching circuits without a separate circuit-level benchmark.",
+        "refs": [
+          "koutsioumpas2025autdec"
+        ],
+        "status": "research-grade"
+      },
+      {
+        "id": "lookup-table",
+        "noise": "circuit faults during syndrome-conditioned Steane/Reed–Muller code conversion, including the measured conversion-check history",
+        "notes": "The decision rule uses the conversion syndromes to choose a Pauli-frame update for the target block. This is not the same table as perfect memory decoding: the measured checks and dangerous propagated faults depend on the conversion circuit, and device-level comparisons must retain preparation, verification, repetition, and postselection rules.",
+        "refs": [
+          "anderson2014conversion",
+          "butt2024switching"
+        ],
+        "status": "research-grade"
+      }
+    ],
+    "description": "A fixed CSS block built by evaluating the four binary coordinate functions on every nonzero point of F_2^4. Those evaluation rows are the X checks; their orthogonal complement after adjoining the all-one logical row supplies the Z checks. The resulting protected qubit corrects one arbitrary single-qubit error and admits a transversal non-Clifford phase, making this block both the switching partner of the Steane code and the algebraic core of 15-to-1 magic-state distillation.",
+    "eczoo": {
+      "classification": "exact-family",
+      "source": {
+        "blob_url": "https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/small_distance/small/15/stab_15_1_3.yml",
+        "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+        "page_url": "https://errorcorrectionzoo.org/c/stab_15_1_3",
+        "path": "codes/quantum/qubits/small_distance/small/15/stab_15_1_3.yml",
+        "repository_url": "https://github.com/errorcorrectionzoo/eczoo_data",
+        "retrieved_on": "2026-08-05",
+        "sha256": "eab3872943f59ea375b530fd6a56e4b046b5b8c504993a10e4400ecd352e4fe6"
+      },
+      "status": "mapped",
+      "zoo_id": "stab_15_1_3"
+    },
+    "fit": {
+      "platforms": [
+        "trapped-ion-all-to-all",
+        "neutral-atom-reconfigurable"
+      ],
+      "tasks": [
+        "logical-operations",
+        "code-switching",
+        "magic-state-distillation"
+      ]
+    },
+    "id": "quantum_reed_muller_15",
+    "identity": {
+      "aliases": [
+        "15-qubit Reed–Muller code",
+        "tetrahedral 3D color code",
+        "15-to-1 Reed–Muller code"
+      ],
+      "canonical_name": "Quantum Reed–Muller code",
+      "variant": "fifteen-qubit punctured RM(1,4) block"
+    },
+    "kind": "family",
+    "operations": [
+      {
+        "cost": "one parallel physical-T-dagger layer in the constructor's explicit logical basis",
+        "gate": "T (logical; physical T-dagger on every qubit)",
+        "level": "non-Clifford (Clifford hierarchy level 3)",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bravyihaah2012magic"
+        }
+      },
+      {
+        "cost": "one pairwise physical-CNOT layer between aligned blocks; routing is additional",
+        "gate": "CNOT",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "paetznick2013universal"
+        }
+      },
+      {
+        "cost": "convert to Steane, apply its transversal H, and convert back; syndrome extraction and conditional correction are part of both conversions",
+        "gate": "H",
+        "level": "Clifford",
+        "mechanism": "switching",
+        "origin": {
+          "kind": "claimed",
+          "ref": "anderson2014conversion"
+        }
+      },
+      {
+        "cost": "fifteen noisy inputs, one Reed–Muller parity check, decoding, and acceptance-conditioned output; circuit overhead depends on the factory realization",
+        "gate": "15-to-1 T-state distillation",
+        "level": "non-Clifford resource protocol",
+        "mechanism": "measurement-based",
+        "origin": {
+          "kind": "claimed",
+          "ref": "bravyi2005magic"
+        }
+      }
+    ],
+    "params": {},
+    "presentation": {
+      "guided_tour": {
+        "status": "available"
+      },
+      "orienting_view": {
+        "kind": "stabilizer-incidence",
+        "status": "available"
+      }
+    },
+    "realizations": [
+      {
+        "description": "A fifteen-qubit logical resource was prepared, switched into a Steane block, and the accepted logical magic state was certified. The result demonstrates preparation and code switching, not increasing-distance Reed–Muller memory scaling.",
+        "platform": "trapped-ion Reed–Muller-to-Steane switching experiment",
+        "refs": [
+          "daguerre2025magic"
+        ],
+        "status": "demonstrated"
+      },
+      {
+        "description": "Three-dimensional fifteen-qubit blocks were used as teleportation and arbitrary-angle-synthesis resources inside a larger fault-tolerant architecture that also uses other codes and qubit reuse. This is an operation-level demonstration of the fixed block, not a memory threshold for a Reed–Muller family.",
+        "platform": "reconfigurable neutral-atom logical architecture",
+        "refs": [
+          "bluvstein2025architecture"
+        ],
+        "status": "demonstrated"
+      }
+    ],
+    "refs": [
+      "steane1996quantumrm",
+      "bravyi2005magic",
+      "bravyihaah2012magic",
+      "kubica2015universal",
+      "bravyi2015doubled",
+      "anderson2014conversion",
+      "paetznick2013universal",
+      "chamberland2019flagmagic",
+      "koutsioumpas2025autdec",
+      "daguerre2025magic",
+      "bluvstein2025architecture",
+      "nezami2022classification",
+      "vasmer2022morphing",
+      "jochymoconnor2014concatenated",
+      "cao2022quantumlego",
+      "webster2022xp",
+      "zen2025circuit",
+      "butt2024switching"
+    ],
+    "relations": [
+      {
+        "how": "Syndrome-conditioned gauge fixing moves a logical state between the Steane block, where Clifford operations are transversal, and this block, where the non-Clifford phase is transversal.",
+        "refs": [
+          "paetznick2013universal",
+          "anderson2014conversion",
+          "bravyi2015doubled"
+        ],
+        "target": "steane",
+        "type": "switchable_with"
+      },
+      {
+        "how": "This fixed block is the punctured four-variable member obtained from binary Reed–Muller evaluation spaces; the target family entry is not yet present, so the relation intentionally remains pending.",
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "target": "quantum_reed_muller",
+        "type": "special_case_of"
+      },
+      {
+        "how": "The punctured evaluation construction has a tetrahedral 3D color-code realization. The geometry and Boolean table describe the same encoded block, while larger 3D color codes are not generated by simply enlarging this tetrahedron.",
+        "refs": [
+          "kubica2015universal"
+        ],
+        "target": "color_code_3d",
+        "type": "special_case_of"
+      }
+    ],
+    "tier": "T3",
+    "views": [
+      {
+        "description": "Label the qubits by the fifteen nonzero four-bit strings. Evaluating each coordinate bit across those labels gives four independent weight-eight X checks. Appending the all-one evaluation selects the logical coset; the binary orthogonal complement then gives the ten Z checks.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "rung": "R2",
+        "type": "punctured-boolean-evaluation"
+      },
+      {
+        "description": "The four X rows and ten Z rows form fourteen independent commuting symplectic generators. Their centralizer modulo their span leaves the all-one X representative paired with a weight-three Z representative; exact CSS enumeration finds no lighter nontrivial logical operator.",
+        "origin": {
+          "converter": "qeclib.gf2.nullspace + qeclib.distance.exact_distance",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "steane1996quantumrm"
+        ],
+        "rung": "R1",
+        "type": "symplectic-quotient"
+      },
+      {
+        "description": "Put the odd all-one logical row above the four even X-check rows. Every pair and every triple has even overlap. The check-row coset has weight zero modulo eight, while its all-one complement has weight seven modulo eight; this fixes both transversality and the logical T-versus-T-dagger convention.",
+        "origin": {
+          "converter": "qeclib.triortho.transversal_t_candidate + coset-weight enumeration",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "bravyihaah2012magic",
+          "bravyi2005magic"
+        ],
+        "rung": "R5",
+        "type": "triorthogonal"
+      },
+      {
+        "description": "The same incidence data can be drawn as a tetrahedral three-dimensional color-code patch. Cells and faces make the check supports geometric; this is a dictionary for the Reed–Muller evaluation table, not a second stabilizer code with merely coincident parameters.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kubica2015universal"
+        },
+        "refs": [
+          "kubica2015universal"
+        ],
+        "rung": "R2",
+        "type": "tetrahedral-color-code"
+      },
+      {
+        "description": "A common doubled-color-code subsystem exposes the Steane and fifteen-qubit blocks as different gauge choices. Measuring the checks that distinguish those choices turns code switching into a syndrome-conditioned operation rather than an unexplained change of stabilizer tables.",
+        "origin": {
+          "kind": "curated",
+          "ref": "bravyi2015doubled"
+        },
+        "refs": [
+          "bravyi2015doubled",
+          "anderson2014conversion"
+        ],
+        "rung": "R5",
+        "type": "gauge-fixed-double"
+      },
+      {
+        "description": "Regard the one-to-fifteen encoding isometry as a tensor with one logical leg and fifteen physical legs. Operator pushing recovers the same stabilizer and logical cosets, while contracting multiple copies creates a new code whose global parameters must be recomputed rather than inherited from this block.",
+        "origin": {
+          "kind": "curated",
+          "ref": "cao2022quantumlego"
+        },
+        "refs": [
+          "cao2022quantumlego"
+        ],
+        "rung": "R5",
+        "type": "tensor-network-encoder"
+      },
+      {
+        "description": "The binary symplectic table records Pauli supports but discards the eighth-root phases accumulated by a transversal T-type layer. XP stabilizer notation retains those phases, making it a complementary language for diagonal logical action rather than a different origin for the code.",
+        "origin": {
+          "kind": "curated",
+          "ref": "webster2022xp"
+        },
+        "refs": [
+          "webster2022xp"
+        ],
+        "rung": "R5",
+        "type": "phase-sensitive-xp"
+      }
+    ],
+    "visual_instance": "n15"
+  },
+  "page": {
+    "assertion_subject_entity_id": "eczoo-entity:stab_15_1_3#object",
+    "completion_scopes": [
+      {
+        "authority": "existing Atlas completion evidence",
+        "entity_id": "eczoo-entity:stab_15_1_3#object",
+        "status": "preserved",
+        "tier": "T3"
+      }
+    ],
+    "composition": "exact-clean",
+    "id": "atlas-page:quantum_reed_muller_15",
+    "presented_entity_ids": [
+      "eczoo-entity:stab_15_1_3#object"
+    ],
+    "primary_entity_id": "eczoo-entity:stab_15_1_3#object",
+    "redirects": [],
+    "route": "/entries/quantum_reed_muller_15.html",
+    "route_action": "preserve-stable-route",
+    "route_continuity": "same-route-no-redirect",
+    "source_path": "atlas/quantum_reed_muller_15"
+  },
+  "parent_content": null,
+  "projection": {
+    "method": "embedded-utf8-source-v1",
+    "source_sha256": "f75595f94cb84bd39195163279dbd38eb360d31dca694099446f79199eb971bc",
+    "status": "exact"
+  },
+  "schema": "qec-atlas-entry-card-v2",
+  "scoped_facets": {
+    "categories": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "small-code",
+          "origin": {
+            "kind": "curated",
+            "ref": "steane1996quantumrm"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:categories:0@7c98bbd45a9f718ba498668975cc242921284f80af94ee9adad26b2852a6ddbd",
+        "field": "categories",
+        "id": "atlas-assertion:quantum_reed_muller_15:categories:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/categories/0",
+        "source_sha256": "7c98bbd45a9f718ba498668975cc242921284f80af94ee9adad26b2852a6ddbd",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:categories:0@sha256:7c98bbd45a9f718ba498668975cc242921284f80af94ee9adad26b2852a6ddbd"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "css",
+          "origin": {
+            "kind": "verified"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:categories:1@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "field": "categories",
+        "id": "atlas-assertion:quantum_reed_muller_15:categories:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/categories/1",
+        "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:categories:1@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+      }
+    ],
+    "decoders": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "lookup-table",
+          "noise": "memoryless Pauli errors with one perfect X/Z syndrome",
+          "notes": "For this fixed distance-three block, a finite coset table maps the perfect syndrome to a minimum-weight correction and corrects every single-qubit Pauli error. The block has no intrinsic asymptotic threshold: as of 2026-08-02, threshold claims require a concatenated protocol or a growing Reed–Muller family.",
+          "refs": [
+            "steane1996quantumrm"
+          ],
+          "status": "standard"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:0@7e6f9e80da51b913a2dc96b91601a57b23723e0e064865d67491ed5d14aaaf1a",
+        "field": "decoders",
+        "id": "atlas-assertion:quantum_reed_muller_15:decoders:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/0",
+        "source_sha256": "7e6f9e80da51b913a2dc96b91601a57b23723e0e064865d67491ed5d14aaaf1a",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:0@sha256:7e6f9e80da51b913a2dc96b91601a57b23723e0e064865d67491ed5d14aaaf1a"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "lookup-table",
+          "noise": "single circuit faults during flagged logical-state preparation",
+          "notes": "The decision rule consumes flag bits and preparation-check outcomes in addition to the final block syndrome. Those side-information bits keep correlated data faults propagated by a small preparation circuit distinguishable from ordinary single-qubit faults.",
+          "refs": [
+            "chamberland2019flagmagic"
+          ],
+          "status": "research-grade"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:1@245353c34ab4f245af6cb6fa68b53e75b3170ad77da3d3d58631e2b632f5c003",
+        "field": "decoders",
+        "id": "atlas-assertion:quantum_reed_muller_15:decoders:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/1",
+        "source_sha256": "245353c34ab4f245af6cb6fa68b53e75b3170ad77da3d3d58631e2b632f5c003",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:1@sha256:245353c34ab4f245af6cb6fa68b53e75b3170ad77da3d3d58631e2b632f5c003"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "bp-osd",
+          "noise": "code-capacity Pauli noise with perfect syndrome on quantum Reed–Muller blocks",
+          "notes": "The cited comparison uses BP-OSD as a baseline and improves belief propagation by decoding symmetry-permuted versions of the syndrome. These code-capacity results do not transfer to flagged preparation or code-switching circuits without a separate circuit-level benchmark.",
+          "refs": [
+            "koutsioumpas2025autdec"
+          ],
+          "status": "research-grade"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:2@7b2881e32e9d3d006bf889f3f84a9ae5c8fcd164bc133ad72868fee0cfbb1693",
+        "field": "decoders",
+        "id": "atlas-assertion:quantum_reed_muller_15:decoders:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/2",
+        "source_sha256": "7b2881e32e9d3d006bf889f3f84a9ae5c8fcd164bc133ad72868fee0cfbb1693",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:2@sha256:7b2881e32e9d3d006bf889f3f84a9ae5c8fcd164bc133ad72868fee0cfbb1693"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "lookup-table",
+          "noise": "circuit faults during syndrome-conditioned Steane/Reed–Muller code conversion, including the measured conversion-check history",
+          "notes": "The decision rule uses the conversion syndromes to choose a Pauli-frame update for the target block. This is not the same table as perfect memory decoding: the measured checks and dangerous propagated faults depend on the conversion circuit, and device-level comparisons must retain preparation, verification, repetition, and postselection rules.",
+          "refs": [
+            "anderson2014conversion",
+            "butt2024switching"
+          ],
+          "status": "research-grade"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:decoders:3@966179d8cff4f80e80029bca4011505d46acf07747452a750bec265e3cbb9d21",
+        "field": "decoders",
+        "id": "atlas-assertion:quantum_reed_muller_15:decoders:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/decoders/3",
+        "source_sha256": "966179d8cff4f80e80029bca4011505d46acf07747452a750bec265e3cbb9d21",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:decoders:3@sha256:966179d8cff4f80e80029bca4011505d46acf07747452a750bec265e3cbb9d21"
+      }
+    ],
+    "operations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one parallel physical-T-dagger layer in the constructor's explicit logical basis",
+          "gate": "T (logical; physical T-dagger on every qubit)",
+          "level": "non-Clifford (Clifford hierarchy level 3)",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "claimed",
+            "ref": "bravyihaah2012magic"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:0@b047fb66c8168cf0fa82d93ce1dbbbdea328db5aef29be22bf8db51470216278",
+        "field": "operations",
+        "id": "atlas-assertion:quantum_reed_muller_15:operations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/operations/0",
+        "source_sha256": "b047fb66c8168cf0fa82d93ce1dbbbdea328db5aef29be22bf8db51470216278",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:operations:0@sha256:b047fb66c8168cf0fa82d93ce1dbbbdea328db5aef29be22bf8db51470216278"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one pairwise physical-CNOT layer between aligned blocks; routing is additional",
+          "gate": "CNOT",
+          "level": "Clifford",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "claimed",
+            "ref": "paetznick2013universal"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:1@b7a8f7b99b46cec7b281666f6823e919743c3b28d8d8529ba3dae68b62325449",
+        "field": "operations",
+        "id": "atlas-assertion:quantum_reed_muller_15:operations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/operations/1",
+        "source_sha256": "b7a8f7b99b46cec7b281666f6823e919743c3b28d8d8529ba3dae68b62325449",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:operations:1@sha256:b7a8f7b99b46cec7b281666f6823e919743c3b28d8d8529ba3dae68b62325449"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "convert to Steane, apply its transversal H, and convert back; syndrome extraction and conditional correction are part of both conversions",
+          "gate": "H",
+          "level": "Clifford",
+          "mechanism": "switching",
+          "origin": {
+            "kind": "claimed",
+            "ref": "anderson2014conversion"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:2@14a5e4b36c4bfe64a03880fa89696da9ced2b9890bfb4d6838c6e5531195121b",
+        "field": "operations",
+        "id": "atlas-assertion:quantum_reed_muller_15:operations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/operations/2",
+        "source_sha256": "14a5e4b36c4bfe64a03880fa89696da9ced2b9890bfb4d6838c6e5531195121b",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:operations:2@sha256:14a5e4b36c4bfe64a03880fa89696da9ced2b9890bfb4d6838c6e5531195121b"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "fifteen noisy inputs, one Reed–Muller parity check, decoding, and acceptance-conditioned output; circuit overhead depends on the factory realization",
+          "gate": "15-to-1 T-state distillation",
+          "level": "non-Clifford resource protocol",
+          "mechanism": "measurement-based",
+          "origin": {
+            "kind": "claimed",
+            "ref": "bravyi2005magic"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:operations:3@7d921a3fa83c44b5d7cdcaec252f1ba3fcab2e5b6dd3131f454fdc22fee54d3f",
+        "field": "operations",
+        "id": "atlas-assertion:quantum_reed_muller_15:operations:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/operations/3",
+        "source_sha256": "7d921a3fa83c44b5d7cdcaec252f1ba3fcab2e5b6dd3131f454fdc22fee54d3f",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:operations:3@sha256:7d921a3fa83c44b5d7cdcaec252f1ba3fcab2e5b6dd3131f454fdc22fee54d3f"
+      }
+    ],
+    "realizations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "A fifteen-qubit logical resource was prepared, switched into a Steane block, and the accepted logical magic state was certified. The result demonstrates preparation and code switching, not increasing-distance Reed–Muller memory scaling.",
+          "platform": "trapped-ion Reed–Muller-to-Steane switching experiment",
+          "refs": [
+            "daguerre2025magic"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:realizations:0@09550b26649be4de485d15b41e69d828122207cac5bbc2c1279b5fd980d2a51d",
+        "field": "realizations",
+        "id": "atlas-assertion:quantum_reed_muller_15:realizations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/realizations/0",
+        "source_sha256": "09550b26649be4de485d15b41e69d828122207cac5bbc2c1279b5fd980d2a51d",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:realizations:0@sha256:09550b26649be4de485d15b41e69d828122207cac5bbc2c1279b5fd980d2a51d"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Three-dimensional fifteen-qubit blocks were used as teleportation and arbitrary-angle-synthesis resources inside a larger fault-tolerant architecture that also uses other codes and qubit reuse. This is an operation-level demonstration of the fixed block, not a memory threshold for a Reed–Muller family.",
+          "platform": "reconfigurable neutral-atom logical architecture",
+          "refs": [
+            "bluvstein2025architecture"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:realizations:1@ca317719669de370e45c165bdff08572e053455fbfb349a706389a9316072a47",
+        "field": "realizations",
+        "id": "atlas-assertion:quantum_reed_muller_15:realizations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/realizations/1",
+        "source_sha256": "ca317719669de370e45c165bdff08572e053455fbfb349a706389a9316072a47",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:realizations:1@sha256:ca317719669de370e45c165bdff08572e053455fbfb349a706389a9316072a47"
+      }
+    ],
+    "relations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "Syndrome-conditioned gauge fixing moves a logical state between the Steane block, where Clifford operations are transversal, and this block, where the non-Clifford phase is transversal.",
+          "refs": [
+            "paetznick2013universal",
+            "anderson2014conversion",
+            "bravyi2015doubled"
+          ],
+          "target": "steane",
+          "type": "switchable_with"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:relations:0@467eaf358dfbbbae14a7e5d9d918c7b82085ffaac69cbd7e240c90f1a3f72020",
+        "field": "relations",
+        "id": "atlas-assertion:quantum_reed_muller_15:relations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/relations/0",
+        "source_sha256": "467eaf358dfbbbae14a7e5d9d918c7b82085ffaac69cbd7e240c90f1a3f72020",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:relations:0@sha256:467eaf358dfbbbae14a7e5d9d918c7b82085ffaac69cbd7e240c90f1a3f72020"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "This fixed block is the punctured four-variable member obtained from binary Reed–Muller evaluation spaces; the target family entry is not yet present, so the relation intentionally remains pending.",
+          "refs": [
+            "steane1996quantumrm"
+          ],
+          "target": "quantum_reed_muller",
+          "type": "special_case_of"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:relations:1@ed2797d9b03123e9cdb4e78f3492e638c0b95d91d4c96159c0ead3b7ee286090",
+        "field": "relations",
+        "id": "atlas-assertion:quantum_reed_muller_15:relations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/relations/1",
+        "source_sha256": "ed2797d9b03123e9cdb4e78f3492e638c0b95d91d4c96159c0ead3b7ee286090",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:relations:1@sha256:ed2797d9b03123e9cdb4e78f3492e638c0b95d91d4c96159c0ead3b7ee286090"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "The punctured evaluation construction has a tetrahedral 3D color-code realization. The geometry and Boolean table describe the same encoded block, while larger 3D color codes are not generated by simply enlarging this tetrahedron.",
+          "refs": [
+            "kubica2015universal"
+          ],
+          "target": "color_code_3d",
+          "type": "special_case_of"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:relations:2@693d02a3536735b75893a12f7492107878a9615abe66d73c79ad944abb8d9c5f",
+        "field": "relations",
+        "id": "atlas-assertion:quantum_reed_muller_15:relations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/relations/2",
+        "source_sha256": "693d02a3536735b75893a12f7492107878a9615abe66d73c79ad944abb8d9c5f",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:relations:2@sha256:693d02a3536735b75893a12f7492107878a9615abe66d73c79ad944abb8d9c5f"
+      }
+    ],
+    "views": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Label the qubits by the fifteen nonzero four-bit strings. Evaluating each coordinate bit across those labels gives four independent weight-eight X checks. Appending the all-one evaluation selects the logical coset; the binary orthogonal complement then gives the ten Z checks.",
+          "origin": {
+            "kind": "canonical"
+          },
+          "refs": [
+            "steane1996quantumrm"
+          ],
+          "rung": "R2",
+          "type": "punctured-boolean-evaluation"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:0@e607608eb37a7ce5d773bf9faf60fb6ebdd8caff2444edf69ef65373848952cc",
+        "field": "views",
+        "id": "atlas-assertion:quantum_reed_muller_15:views:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/views/0",
+        "source_sha256": "e607608eb37a7ce5d773bf9faf60fb6ebdd8caff2444edf69ef65373848952cc",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:views:0@sha256:e607608eb37a7ce5d773bf9faf60fb6ebdd8caff2444edf69ef65373848952cc"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The four X rows and ten Z rows form fourteen independent commuting symplectic generators. Their centralizer modulo their span leaves the all-one X representative paired with a weight-three Z representative; exact CSS enumeration finds no lighter nontrivial logical operator.",
+          "origin": {
+            "converter": "qeclib.gf2.nullspace + qeclib.distance.exact_distance",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "steane1996quantumrm"
+          ],
+          "rung": "R1",
+          "type": "symplectic-quotient"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:1@de12bfa7f9a159e58a22e49d19a1dfeb0f837e32af55db6fe1e11648cf9fbd84",
+        "field": "views",
+        "id": "atlas-assertion:quantum_reed_muller_15:views:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/views/1",
+        "source_sha256": "de12bfa7f9a159e58a22e49d19a1dfeb0f837e32af55db6fe1e11648cf9fbd84",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:views:1@sha256:de12bfa7f9a159e58a22e49d19a1dfeb0f837e32af55db6fe1e11648cf9fbd84"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Put the odd all-one logical row above the four even X-check rows. Every pair and every triple has even overlap. The check-row coset has weight zero modulo eight, while its all-one complement has weight seven modulo eight; this fixes both transversality and the logical T-versus-T-dagger convention.",
+          "origin": {
+            "converter": "qeclib.triortho.transversal_t_candidate + coset-weight enumeration",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "bravyihaah2012magic",
+            "bravyi2005magic"
+          ],
+          "rung": "R5",
+          "type": "triorthogonal"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:2@98bff734dc13925418a2343a5e32c9fe4e009c3d0649aeda36b44797fcdaf2f0",
+        "field": "views",
+        "id": "atlas-assertion:quantum_reed_muller_15:views:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/views/2",
+        "source_sha256": "98bff734dc13925418a2343a5e32c9fe4e009c3d0649aeda36b44797fcdaf2f0",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:views:2@sha256:98bff734dc13925418a2343a5e32c9fe4e009c3d0649aeda36b44797fcdaf2f0"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The same incidence data can be drawn as a tetrahedral three-dimensional color-code patch. Cells and faces make the check supports geometric; this is a dictionary for the Reed–Muller evaluation table, not a second stabilizer code with merely coincident parameters.",
+          "origin": {
+            "kind": "curated",
+            "ref": "kubica2015universal"
+          },
+          "refs": [
+            "kubica2015universal"
+          ],
+          "rung": "R2",
+          "type": "tetrahedral-color-code"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:3@fe3df28fe60e086b7274dd5c6551e339cfec2f95719188b7b360aead592af5e5",
+        "field": "views",
+        "id": "atlas-assertion:quantum_reed_muller_15:views:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/views/3",
+        "source_sha256": "fe3df28fe60e086b7274dd5c6551e339cfec2f95719188b7b360aead592af5e5",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:views:3@sha256:fe3df28fe60e086b7274dd5c6551e339cfec2f95719188b7b360aead592af5e5"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "A common doubled-color-code subsystem exposes the Steane and fifteen-qubit blocks as different gauge choices. Measuring the checks that distinguish those choices turns code switching into a syndrome-conditioned operation rather than an unexplained change of stabilizer tables.",
+          "origin": {
+            "kind": "curated",
+            "ref": "bravyi2015doubled"
+          },
+          "refs": [
+            "bravyi2015doubled",
+            "anderson2014conversion"
+          ],
+          "rung": "R5",
+          "type": "gauge-fixed-double"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:4@eeca141ff6ed4f582b16fcc41ad1258a897b0afe1f8c50b1cf8c9d5eb9c01dee",
+        "field": "views",
+        "id": "atlas-assertion:quantum_reed_muller_15:views:4",
+        "index": 4,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/views/4",
+        "source_sha256": "eeca141ff6ed4f582b16fcc41ad1258a897b0afe1f8c50b1cf8c9d5eb9c01dee",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:views:4@sha256:eeca141ff6ed4f582b16fcc41ad1258a897b0afe1f8c50b1cf8c9d5eb9c01dee"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Regard the one-to-fifteen encoding isometry as a tensor with one logical leg and fifteen physical legs. Operator pushing recovers the same stabilizer and logical cosets, while contracting multiple copies creates a new code whose global parameters must be recomputed rather than inherited from this block.",
+          "origin": {
+            "kind": "curated",
+            "ref": "cao2022quantumlego"
+          },
+          "refs": [
+            "cao2022quantumlego"
+          ],
+          "rung": "R5",
+          "type": "tensor-network-encoder"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:5@52666306fc0738f351d8c7ac75b5a50a789c04cd48d995c84f6be7a1651e25fc",
+        "field": "views",
+        "id": "atlas-assertion:quantum_reed_muller_15:views:5",
+        "index": 5,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/views/5",
+        "source_sha256": "52666306fc0738f351d8c7ac75b5a50a789c04cd48d995c84f6be7a1651e25fc",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:views:5@sha256:52666306fc0738f351d8c7ac75b5a50a789c04cd48d995c84f6be7a1651e25fc"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_1_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The binary symplectic table records Pauli supports but discards the eighth-root phases accumulated by a transversal T-type layer. XP stabilizer notation retains those phases, making it a complementary language for diagonal logical action rather than a different origin for the code.",
+          "origin": {
+            "kind": "curated",
+            "ref": "webster2022xp"
+          },
+          "refs": [
+            "webster2022xp"
+          ],
+          "rung": "R5",
+          "type": "phase-sensitive-xp"
+        },
+        "evidence_id": "atlas-evidence:quantum_reed_muller_15:views:6@51e3b51d97ed11d1eab00a780bebc51354f2e9a1026ee236b682ae13acb4b9e3",
+        "field": "views",
+        "id": "atlas-assertion:quantum_reed_muller_15:views:6",
+        "index": 6,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_reed_muller_15/card.yaml#/views/6",
+        "source_sha256": "51e3b51d97ed11d1eab00a780bebc51354f2e9a1026ee236b682ae13acb4b9e3",
+        "version_id": "atlas-assertion:quantum_reed_muller_15:views:6@sha256:51e3b51d97ed11d1eab00a780bebc51354f2e9a1026ee236b682ae13acb4b9e3"
+      }
+    ]
+  },
+  "source": {
+    "collection": "atlas",
+    "encoding": "utf-8",
+    "entry_id": "quantum_reed_muller_15",
+    "path": "atlas/quantum_reed_muller_15/card.yaml",
+    "sha256": "f75595f94cb84bd39195163279dbd38eb360d31dca694099446f79199eb971bc",
+    "text": "id: quantum_reed_muller_15\nkind: family\nidentity:\n  canonical_name: \"Quantum Reed–Muller code\"\n  variant: \"fifteen-qubit punctured RM(1,4) block\"\n  aliases:\n    - \"15-qubit Reed–Muller code\"\n    - \"tetrahedral 3D color code\"\n    - \"15-to-1 Reed–Muller code\"\npresentation:\n  orienting_view: {status: available, kind: stabilizer-incidence}\n  guided_tour: {status: available}\neczoo:\n  status: mapped\n  zoo_id: stab_15_1_3\n  classification: exact-family\n  source:\n    repository_url: https://github.com/errorcorrectionzoo/eczoo_data\n    commit: b2437d9e2dc09284e04c66ef72ee81b7ed7bd129\n    retrieved_on: \"2026-08-05\"\n    path: codes/quantum/qubits/small_distance/small/15/stab_15_1_3.yml\n    sha256: eab3872943f59ea375b530fd6a56e4b046b5b8c504993a10e4400ecd352e4fe6\n    page_url: https://errorcorrectionzoo.org/c/stab_15_1_3\n    blob_url: https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/small_distance/small/15/stab_15_1_3.yml\ndescription: >-\n  A fixed CSS block built by evaluating the four binary coordinate functions\n  on every nonzero point of F_2^4. Those evaluation rows are the X checks;\n  their orthogonal complement after adjoining the all-one logical row supplies\n  the Z checks. The resulting protected qubit corrects one arbitrary\n  single-qubit error and admits a transversal non-Clifford phase, making this\n  block both the switching partner of the Steane code and the algebraic core\n  of 15-to-1 magic-state distillation.\nviews:\n  - rung: R2\n    type: punctured-boolean-evaluation\n    description: >-\n      Label the qubits by the fifteen nonzero four-bit strings. Evaluating each\n      coordinate bit across those labels gives four independent weight-eight\n      X checks. Appending the all-one evaluation selects the logical coset;\n      the binary orthogonal complement then gives the ten Z checks.\n    origin: {kind: canonical}\n    refs: [steane1996quantumrm]\n  - rung: R1\n    type: symplectic-quotient\n    description: >-\n      The four X rows and ten Z rows form fourteen independent commuting\n      symplectic generators. Their centralizer modulo their span leaves the\n      all-one X representative paired with a weight-three Z representative;\n      exact CSS enumeration finds no lighter nontrivial logical operator.\n    origin:\n      kind: derived\n      converter: \"qeclib.gf2.nullspace + qeclib.distance.exact_distance\"\n      version: \"v1\"\n    refs: [steane1996quantumrm]\n  - rung: R5\n    type: triorthogonal\n    description: >-\n      Put the odd all-one logical row above the four even X-check rows. Every\n      pair and every triple has even overlap. The check-row coset has weight\n      zero modulo eight, while its all-one complement has weight seven modulo\n      eight; this fixes both transversality and the logical T-versus-T-dagger\n      convention.\n    origin:\n      kind: derived\n      converter: \"qeclib.triortho.transversal_t_candidate + coset-weight enumeration\"\n      version: \"v1\"\n    refs: [bravyihaah2012magic, bravyi2005magic]\n  - rung: R2\n    type: tetrahedral-color-code\n    description: >-\n      The same incidence data can be drawn as a tetrahedral three-dimensional\n      color-code patch. Cells and faces make the check supports geometric;\n      this is a dictionary for the Reed–Muller evaluation table, not a second\n      stabilizer code with merely coincident parameters.\n    origin: {kind: curated, ref: kubica2015universal}\n    refs: [kubica2015universal]\n  - rung: R5\n    type: gauge-fixed-double\n    description: >-\n      A common doubled-color-code subsystem exposes the Steane and\n      fifteen-qubit blocks as different gauge choices. Measuring the checks\n      that distinguish those choices turns code switching into a\n      syndrome-conditioned operation rather than an unexplained change of\n      stabilizer tables.\n    origin: {kind: curated, ref: bravyi2015doubled}\n    refs: [bravyi2015doubled, anderson2014conversion]\n  - rung: R5\n    type: tensor-network-encoder\n    description: >-\n      Regard the one-to-fifteen encoding isometry as a tensor with one logical\n      leg and fifteen physical legs. Operator pushing recovers the same\n      stabilizer and logical cosets, while contracting multiple copies creates\n      a new code whose global parameters must be recomputed rather than\n      inherited from this block.\n    origin: {kind: curated, ref: cao2022quantumlego}\n    refs: [cao2022quantumlego]\n  - rung: R5\n    type: phase-sensitive-xp\n    description: >-\n      The binary symplectic table records Pauli supports but discards the\n      eighth-root phases accumulated by a transversal T-type layer. XP\n      stabilizer notation retains those phases, making it a complementary\n      language for diagonal logical action rather than a different origin for\n      the code.\n    origin: {kind: curated, ref: webster2022xp}\n    refs: [webster2022xp]\ncategories:\n  - {id: small-code, origin: {kind: curated, ref: steane1996quantumrm}}\n  - {id: css, origin: {kind: verified}}\nrefs:\n  - steane1996quantumrm\n  - bravyi2005magic\n  - bravyihaah2012magic\n  - kubica2015universal\n  - bravyi2015doubled\n  - anderson2014conversion\n  - paetznick2013universal\n  - chamberland2019flagmagic\n  - koutsioumpas2025autdec\n  - daguerre2025magic\n  - bluvstein2025architecture\n  - nezami2022classification\n  - vasmer2022morphing\n  - jochymoconnor2014concatenated\n  - cao2022quantumlego\n  - webster2022xp\n  - zen2025circuit\n  - butt2024switching\nparams: {}\nvisual_instance: n15\ntier: T3\nfit:\n  platforms:\n    - trapped-ion-all-to-all\n    - neutral-atom-reconfigurable\n  tasks:\n    - logical-operations\n    - code-switching\n    - magic-state-distillation\ndecoders:\n  - id: lookup-table\n    status: standard\n    noise: \"memoryless Pauli errors with one perfect X/Z syndrome\"\n    notes: >-\n      For this fixed distance-three block, a finite coset table maps the\n      perfect syndrome to a minimum-weight correction and corrects every\n      single-qubit Pauli error. The block has no intrinsic asymptotic\n      threshold: as of 2026-08-02, threshold claims require a concatenated\n      protocol or a growing Reed–Muller family.\n    refs: [steane1996quantumrm]\n  - id: lookup-table\n    status: research-grade\n    noise: \"single circuit faults during flagged logical-state preparation\"\n    notes: >-\n      The decision rule consumes flag bits and preparation-check outcomes in\n      addition to the final block syndrome. Those side-information bits keep\n      correlated data faults propagated by a small preparation circuit\n      distinguishable from ordinary single-qubit faults.\n    refs: [chamberland2019flagmagic]\n  - id: bp-osd\n    status: research-grade\n    noise: \"code-capacity Pauli noise with perfect syndrome on quantum Reed–Muller blocks\"\n    notes: >-\n      The cited comparison uses BP-OSD as a baseline and improves belief\n      propagation by decoding symmetry-permuted versions of the syndrome.\n      These code-capacity results do not transfer to flagged preparation or\n      code-switching circuits without a separate circuit-level benchmark.\n    refs: [koutsioumpas2025autdec]\n  - id: lookup-table\n    status: research-grade\n    noise: >-\n      circuit faults during syndrome-conditioned Steane/Reed–Muller code\n      conversion, including the measured conversion-check history\n    notes: >-\n      The decision rule uses the conversion syndromes to choose a Pauli-frame\n      update for the target block. This is not the same table as perfect\n      memory decoding: the measured checks and dangerous propagated faults\n      depend on the conversion circuit, and device-level comparisons must\n      retain preparation, verification, repetition, and postselection rules.\n    refs: [anderson2014conversion, butt2024switching]\nrealizations:\n  - platform: \"trapped-ion Reed–Muller-to-Steane switching experiment\"\n    status: demonstrated\n    description: >-\n      A fifteen-qubit logical resource was prepared, switched into a Steane\n      block, and the accepted logical magic state was certified. The result\n      demonstrates preparation and code switching, not increasing-distance\n      Reed–Muller memory scaling.\n    refs: [daguerre2025magic]\n  - platform: \"reconfigurable neutral-atom logical architecture\"\n    status: demonstrated\n    description: >-\n      Three-dimensional fifteen-qubit blocks were used as teleportation and\n      arbitrary-angle-synthesis resources inside a larger fault-tolerant\n      architecture that also uses other codes and qubit reuse. This is an\n      operation-level demonstration of the fixed block, not a memory\n      threshold for a Reed–Muller family.\n    refs: [bluvstein2025architecture]\nrelations:\n  - type: switchable_with\n    target: steane\n    how: >-\n      Syndrome-conditioned gauge fixing moves a logical state between the\n      Steane block, where Clifford operations are transversal, and this block,\n      where the non-Clifford phase is transversal.\n    refs: [paetznick2013universal, anderson2014conversion, bravyi2015doubled]\n  - type: special_case_of\n    target: quantum_reed_muller\n    how: >-\n      This fixed block is the punctured four-variable member obtained from\n      binary Reed–Muller evaluation spaces; the target family entry is not yet\n      present, so the relation intentionally remains pending.\n    refs: [steane1996quantumrm]\n  - type: special_case_of\n    target: color_code_3d\n    how: >-\n      The punctured evaluation construction has a tetrahedral 3D color-code\n      realization. The geometry and Boolean table describe the same encoded\n      block, while larger 3D color codes are not generated by simply enlarging\n      this tetrahedron.\n    refs: [kubica2015universal]\noperations:\n  - gate: \"T (logical; physical T-dagger on every qubit)\"\n    mechanism: transversal\n    level: \"non-Clifford (Clifford hierarchy level 3)\"\n    cost: \"one parallel physical-T-dagger layer in the constructor's explicit logical basis\"\n    origin: {kind: claimed, ref: bravyihaah2012magic}\n  - gate: \"CNOT\"\n    mechanism: transversal\n    level: \"Clifford\"\n    cost: \"one pairwise physical-CNOT layer between aligned blocks; routing is additional\"\n    origin: {kind: claimed, ref: paetznick2013universal}\n  - gate: \"H\"\n    mechanism: switching\n    level: \"Clifford\"\n    cost: \"convert to Steane, apply its transversal H, and convert back; syndrome extraction and conditional correction are part of both conversions\"\n    origin: {kind: claimed, ref: anderson2014conversion}\n  - gate: \"15-to-1 T-state distillation\"\n    mechanism: measurement-based\n    level: \"non-Clifford resource protocol\"\n    cost: \"fifteen noisy inputs, one Reed–Muller parity check, decoding, and acceptance-conditioned output; circuit overhead depends on the factory realization\"\n    origin: {kind: claimed, ref: bravyi2005magic}\n",
+    "version": "qec-atlas-card-v1"
+  },
+  "source_binding": {
+    "binding_state": "clean",
+    "legacy_source": {
+      "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+      "continuity": "same-path-same-bytes",
+      "path": "codes/quantum/qubits/small_distance/small/15/stab_15_1_3.yml",
+      "sha256": "eab3872943f59ea375b530fd6a56e4b046b5b8c504993a10e4400ecd352e4fe6",
+      "zoo_id": "stab_15_1_3"
+    },
+    "source_commit": "5c11f03d77895fe46564fe792288304fe4b6a998",
+    "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:stab_15_1_3",
+    "source_path": "codes/quantum/qubits/small_distance/small/15/stab_15_1_3.yml",
+    "source_sha256": "eab3872943f59ea375b530fd6a56e4b046b5b8c504993a10e4400ecd352e4fe6",
+    "t206_entity_ids": [
+      "eczoo-entity:stab_15_1_3#object"
+    ],
+    "target_denotation_entity_ids": [
+      "eczoo-entity:stab_15_1_3#object"
+    ],
+    "target_disposition": "atomic"
+  },
+  "target_version": "entry-ontology-v2"
+}
