@@ -1,0 +1,42 @@
+# Code-specific pedagogy over the shared lattice explorer; no Steane JavaScript.
+version: 1
+title: "Steane: from seven syndrome addresses to transversal Cliffords"
+subtitle: "Inspect one Hamming matrix as checks, a color-code triangle, and a gate test."
+lattices:
+  main: {entry: steane, instance: n7, label: "Steane [[7,1,3]] triangle"}
+steps:
+  - title: "Begin with the complete block"
+    narrative: "Seven data qubits carry six checks: three X faces and the same three supports again as Z faces. The coordinates and supports come directly from constructor.py."
+    state: {lattice: main, filter: all}
+    origin: {kind: verified, method: "steane.build() lattice/checkmatrix export"}
+    refs: [steane1996error, bombin2006topological]
+  - title: "Read the first Hamming row as a face"
+    narrative: "The highlighted X check acts on qubits 3, 4, 5, and 6. It is the first row 0001111 of the Hamming parity matrix, not a hand-drawn plaquette."
+    state: {lattice: main, filter: X, highlight: 0}
+    origin: {kind: verified, method: "constructor HAMMING_PARITY_CHECK row 0"}
+    refs: [steane1996multiple]
+  - title: "Pairwise overlap pays commutation"
+    narrative: "The second X face overlaps the first on qubits 5 and 6. Every face pair has even overlap, which is the geometric form of H H-transpose = 0."
+    state: {lattice: main, filter: X, highlight: 1}
+    origin: {kind: verified, method: "binary row-overlap check in reproduce.py"}
+    refs: [calderbank1996good, bombin2006topological]
+  - title: "The third face exposes the finer invariant"
+    narrative: "All three X faces meet at center qubit 6. Pair overlaps are even, but the triple overlap is one; this passes CSS commutation and fails the triorthogonality test needed by a bare transversal T."
+    state: {lattice: main, filter: X, highlight: 2}
+    origin: {kind: verified, method: "qeclib.triortho.transversal_t_candidate"}
+    refs: [zeng2007transversality]
+  - title: "Exchange X and Z without changing the code"
+    narrative: "The first Z face has exactly the first X face's support. Bitwise Hadamard swaps these paired checks, so the stabilizer group and the logical qubit remain in the same code."
+    state: {lattice: main, filter: Z, highlight: 3}
+    origin: {kind: verified, method: "HX == HZ and Pauli H conjugation"}
+    refs: [shor1996fault]
+  - title: "Turn membership into a syndrome address"
+    narrative: "Choose any data qubit and note which X faces contain it. That three-bit membership column is unique among all seven qubits; for example, qubit 4 belongs to rows 0 and 2 and therefore has syndrome 101."
+    state: {lattice: main, filter: X, highlight: 0}
+    origin: {kind: verified, method: "Hamming-column enumeration in reproduce.py"}
+    refs: [steane1996multiple, gottesman1997stabilizer]
+  - title: "Interrogate the resource boundary"
+    narrative: "Return to all checks and hover every support. The same equality that gives transversal Cliffords does not grow distance and does not supply T; ask which extra resource—flags, switching, injection, or concatenation—the protocol uses."
+    state: {lattice: main, filter: all}
+    origin: {kind: curated, ref: anderson2014conversion}
+    refs: [anderson2014conversion, chao2018twoextra]
