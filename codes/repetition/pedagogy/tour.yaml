@@ -1,0 +1,77 @@
+version: 1
+title: "Quantum repetition code: see the protected sector and the missing one"
+subtitle: "Follow parity endpoints, compare the two logical weights, then exchange bit- and phase-flip conventions."
+lattices:
+  bit:
+    {entry: repetition, instance: bit_L5, label: "five-qubit bit-flip chain"}
+  phase:
+    {entry: repetition, instance: phase_L5, label: "five-qubit phase-flip chain"}
+item_notes:
+  bit:
+    lattice:
+      "0":
+        label: "First ZZ parity"
+        explanation: "Z_0 Z_1 reports whether the first two computational-basis bits agree."
+      "1":
+        label: "Left endpoint detector for X_2"
+        explanation: "An X fault on q2 flips this parity and the next one, producing two adjacent syndrome endpoints."
+    logical:
+      "0":
+        label: "Protected logical X"
+        explanation: "X on all five data qubits crosses every ZZ check twice and spans the chain."
+      "1":
+        label: "Unprotected logical Z"
+        explanation: "Z on q0 commutes with every ZZ check but anticommutes with the logical-X string."
+  phase:
+    lattice:
+      "0":
+        label: "First XX parity"
+        explanation: "Global Hadamard conjugation turns the first ZZ check into X_0 X_1."
+    logical:
+      "0":
+        label: "Protected logical Z"
+        explanation: "Z on all five sites is the Hadamard image of the bit-flip convention's logical-X string."
+      "1":
+        label: "Unprotected logical X"
+        explanation: "X on q0 is now the weight-one conjugate logical."
+steps:
+  - title: "Start from adjacent parity, not from a cat state"
+    narrative: "The four blue segments are the actual ZZ stabilizer generators of the five-qubit open chain. Their common +1 eigenspace contains two cat-like basis states, but the code is the whole stabilized subspace together with this syndrome grammar."
+    state: {lattice: bit, mode: lattice, filter: Z, highlight: 0}
+    origin: {kind: verified, method: "constructor.build(L=5, basis='bit-flip')"}
+    refs: [gottesman1997stabilizer, chen2021repetitive]
+  - title: "Turn one bit flip into two endpoints"
+    narrative: "A hypothetical X on q2 anticommutes with checks q1-q2 and q2-q3, while every other parity is unchanged. The highlighted q1-q2 check is the left endpoint; the next check is the right endpoint. A boundary fault would leave only one visible endpoint."
+    state: {lattice: bit, mode: lattice, filter: Z, highlight: 1}
+    origin: {kind: verified, method: "rep_parity(5) syndrome of the unit vector e2"}
+    refs: [gottesman1997stabilizer, chen2021repetitive]
+  - title: "Read the protected logical string"
+    narrative: "Switch to logical mode. X on every site overlaps each ZZ check twice, so it commutes with the stabilizer and exchanges the two cat-like basis states. Its support grows with the chain because any shorter X string leaves an endpoint syndrome."
+    state: {lattice: bit, mode: logical, filter: X, highlight: 0}
+    origin: {kind: verified, method: "constructor.logical_supports(5, 'bit-flip')[0]"}
+    refs: [gottesman1997stabilizer]
+  - title: "Do not hide the weight-one conjugate"
+    narrative: "Z on q0 also commutes with every ZZ check, is not a stabilizer, and crosses the logical-X string once. It is therefore a weight-one logical Z. This single operator is why the ordinary Pauli distance is one even though bit-flip suppression improves with chain length."
+    state: {lattice: bit, mode: logical, filter: Z, highlight: 1}
+    origin: {kind: verified, method: "constructor logical-pair symplectic check + exact_distance"}
+    refs: [gottesman1997stabilizer]
+  - title: "Exchange the protected sector with Hadamard"
+    narrative: "The phase-flip convention uses the same open-chain incidence matrix as XX checks. Applying H to every data qubit exchanges each ZZ generator with XX; no new family or geometry has appeared, but the useful hardware noise bias has changed."
+    state: {lattice: phase, mode: lattice, filter: X, highlight: 0}
+    origin: {kind: verified, method: "H X H = Z and H Z H = X for every parity row"}
+    refs: [chen2021repetitive, vanriggelen2022phaseflip]
+  - title: "The long logical changes Pauli label"
+    narrative: "In phase-flip convention, the chain-spanning protected operator is logical Z. It is the exact Hadamard image of the previous logical-X string, so all endpoint and majority-inference statements transfer after exchanging X and Z."
+    state: {lattice: phase, mode: logical, filter: Z, highlight: 0}
+    origin: {kind: verified, method: "constructor.logical_supports(5, 'phase-flip')[0]"}
+    refs: [gottesman1997stabilizer, chen2021repetitive]
+  - title: "The missing sector changes label too"
+    narrative: "The weight-one logical is now X on q0. A repetition experiment must therefore name which Pauli component it suppresses; saying only “distance five” would erase the ordinary distance-one failure channel."
+    state: {lattice: phase, mode: logical, filter: X, highlight: 1}
+    origin: {kind: verified, method: "constructor.logical_supports(5, 'phase-flip')[1]"}
+    refs: [gottesman1997stabilizer, chen2021repetitive]
+  - title: "Interrogate the boundary and the decoder model"
+    narrative: "Return to the bit-flip checks and choose an interior or boundary site. Predict which parity outcomes change, then ask whether the available data are one final readout or a noisy history of rounds. The first admits majority inference; the second needs a spacetime decoder whose circuit and noise model are part of the claim."
+    state: {lattice: bit, mode: lattice, filter: Z}
+    origin: {kind: curated, ref: kelly2015preservation}
+    refs: [kelly2015preservation, chen2021repetitive, cao2025exactrepetition]

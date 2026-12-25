@@ -1,0 +1,1577 @@
+{
+  "assertions": [
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The open-chain incidence matrix has one row for each neighboring pair. Reading it as Z checks diagnoses bit flips; reading it as X checks diagnoses phase flips. The constructor uses the same binary matrix in both cases, so the basis label changes the protected sector without changing the chain geometry.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "gottesman1997stabilizer",
+          "chen2021repetitive"
+        ],
+        "rung": "R1",
+        "type": "parity-chain-stabilizer"
+      },
+      "evidence_id": "atlas-evidence:repetition:views:0@83b9d4de80e715a95df349eb98f3f8b2ee8824fde4090b7a86ba3c20b67948c4",
+      "field": "views",
+      "id": "atlas-assertion:repetition:views:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/views/0",
+      "source_sha256": "83b9d4de80e715a95df349eb98f3f8b2ee8824fde4090b7a86ba3c20b67948c4",
+      "version_id": "atlas-assertion:repetition:views:0@sha256:83b9d4de80e715a95df349eb98f3f8b2ee8824fde4090b7a86ba3c20b67948c4"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "In the bit-flip convention, X on every site commutes with all parities and is not a stabilizer, while Z on any one site is its conjugate logical. Their roles exchange in the phase-flip convention. This normalizer calculation exposes both the growing protected-sector distance and the weight-one logical that fixes the full quantum distance.",
+        "origin": {
+          "converter": "constructor.logical_supports + symplectic normalizer checks",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "gottesman1997stabilizer"
+        ],
+        "rung": "R1",
+        "type": "normalizer-asymmetry"
+      },
+      "evidence_id": "atlas-evidence:repetition:views:1@f5f7e713767ea53b3bd8914e22e4b79712b570284d5b74b0d206cc5ea8f0ddbc",
+      "field": "views",
+      "id": "atlas-assertion:repetition:views:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/views/1",
+      "source_sha256": "f5f7e713767ea53b3bd8914e22e4b79712b570284d5b74b0d206cc5ea8f0ddbc",
+      "version_id": "atlas-assertion:repetition:views:1@sha256:f5f7e713767ea53b3bd8914e22e4b79712b570284d5b74b0d206cc5ea8f0ddbc"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "A connected string of protected-sector flips changes only the parities at its endpoints. Interior flips cancel from the syndrome because every interior check sees two changed qubits. Decoding therefore reconstructs a chain with the observed boundary, not the unknowable microscopic error itself.",
+        "origin": {
+          "converter": "open-chain parity incidence over F_2",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "chen2021repetitive"
+        ],
+        "rung": "R2",
+        "type": "domain-wall-boundary"
+      },
+      "evidence_id": "atlas-evidence:repetition:views:2@8a9cabd8d1995db3422e9e5607a1833e4a53c99d5c69a62b0770c400e19d23f4",
+      "field": "views",
+      "id": "atlas-assertion:repetition:views:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/views/2",
+      "source_sha256": "8a9cabd8d1995db3422e9e5607a1833e4a53c99d5c69a62b0770c400e19d23f4",
+      "version_id": "atlas-assertion:repetition:views:2@sha256:8a9cabd8d1995db3422e9e5607a1833e4a53c99d5c69a62b0770c400e19d23f4"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Repeating the parity measurements adds a time direction. Differences between neighboring syndrome rounds become detection events, and a data fault and a measurement fault occupy differently oriented edges of a planar spacetime graph. Majority vote on the final data is therefore not a decoder for the circuit-level history.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kelly2015preservation"
+        },
+        "refs": [
+          "kelly2015preservation",
+          "chen2021repetitive",
+          "cao2025exactrepetition"
+        ],
+        "rung": "R3",
+        "type": "spacetime-detection-graph"
+      },
+      "evidence_id": "atlas-evidence:repetition:views:3@529ff2141ce82f9c4aeddd33d51ece3776674ae02cb00388100c2f48a4364cec",
+      "field": "views",
+      "id": "atlas-assertion:repetition:views:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/views/3",
+      "source_sha256": "529ff2141ce82f9c4aeddd33d51ece3776674ae02cb00388100c2f48a4364cec",
+      "version_id": "atlas-assertion:repetition:views:3@sha256:529ff2141ce82f9c4aeddd33d51ece3776674ae02cb00388100c2f48a4364cec"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Under a specified stochastic noise model, candidate error histories can be written as spin configurations and logical decoding compares their partition functions. This statistical-mechanical dictionary belongs to the decoder and noise model; it is not a second stabilizer family.",
+        "origin": {
+          "kind": "curated",
+          "ref": "cao2025exactrepetition"
+        },
+        "refs": [
+          "cao2025exactrepetition",
+          "chen2025nishimori"
+        ],
+        "rung": "R5",
+        "type": "ising-inference"
+      },
+      "evidence_id": "atlas-evidence:repetition:views:4@f283f42157d76d1ef4c31138a4949d3d05be3154d52547db442d1e59456b89ed",
+      "field": "views",
+      "id": "atlas-assertion:repetition:views:4",
+      "index": 4,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/views/4",
+      "source_sha256": "f283f42157d76d1ef4c31138a4949d3d05be3154d52547db442d1e59456b89ed",
+      "version_id": "atlas-assertion:repetition:views:4@sha256:f283f42157d76d1ef4c31138a4949d3d05be3154d52547db442d1e59456b89ed"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      },
+      "evidence_id": "atlas-evidence:repetition:categories:0@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "field": "categories",
+      "id": "atlas-assertion:repetition:categories:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/categories/0",
+      "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "version_id": "atlas-assertion:repetition:categories:0@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "textbook",
+        "origin": {
+          "kind": "curated",
+          "ref": "gottesman1997stabilizer"
+        }
+      },
+      "evidence_id": "atlas-evidence:repetition:categories:1@91410dc566dba7573646037208931f873510135ae66ed7ce01a3c10273ff7697",
+      "field": "categories",
+      "id": "atlas-assertion:repetition:categories:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/categories/1",
+      "source_sha256": "91410dc566dba7573646037208931f873510135ae66ed7ce01a3c10273ff7697",
+      "version_id": "atlas-assertion:repetition:categories:1@sha256:91410dc566dba7573646037208931f873510135ae66ed7ce01a3c10273ff7697"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "lookup-table",
+        "noise": "finite one-shot chain with independent protected-sector data flips, perfect final data readout, and no measurement faults",
+        "notes": "Maximum likelihood reduces to majority inference for the symmetric independent model. Calling the rule “majority vote” is not enough to extend it to repeated noisy syndrome extraction: that setting has a different observation object and fault equivalence.",
+        "refs": [
+          "gottesman1997stabilizer",
+          "chen2021repetitive"
+        ],
+        "status": "standard"
+      },
+      "evidence_id": "atlas-evidence:repetition:decoders:0@32a0fb2b4f3fd51d93b990409ae59ba3f0d8b0b5dbfa832b4900cd0c4a1d7b97",
+      "field": "decoders",
+      "id": "atlas-assertion:repetition:decoders:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/decoders/0",
+      "source_sha256": "32a0fb2b4f3fd51d93b990409ae59ba3f0d8b0b5dbfa832b4900cd0c4a1d7b97",
+      "version_id": "atlas-assertion:repetition:decoders:0@sha256:32a0fb2b4f3fd51d93b990409ae59ba3f0d8b0b5dbfa832b4900cd0c4a1d7b97"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "mwpm",
+        "noise": "repeated projective parity rounds with stochastic data and measurement faults represented by a calibrated planar spacetime detection graph",
+        "notes": "Matching pairs detection events using edge weights derived from the admitted circuit model. Leakage, long-range correlations, and ambiguous multi-fault mechanisms require graph augmentation or a different decoder; no threshold is transferred to an unspecified circuit here.",
+        "refs": [
+          "kelly2015preservation",
+          "chen2021repetitive"
+        ],
+        "status": "standard"
+      },
+      "evidence_id": "atlas-evidence:repetition:decoders:1@ac8265923045a8d4fdf7baafe9df41c1c230f48bcac4b88506487343eabb63d1",
+      "field": "decoders",
+      "id": "atlas-assertion:repetition:decoders:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/decoders/1",
+      "source_sha256": "ac8265923045a8d4fdf7baafe9df41c1c230f48bcac4b88506487343eabb63d1",
+      "version_id": "atlas-assertion:repetition:decoders:1@sha256:ac8265923045a8d4fdf7baafe9df41c1c230f48bcac4b88506487343eabb63d1"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "tensor-network-mld",
+        "noise": "planar circuit-level repetition model whose logical sectors admit exact partition-function evaluation",
+        "notes": "Exact maximum-likelihood decoding retains circuit correlations that an independently weighted matching graph can discard. Its exactness is scoped to the planar model and boundary conditions in the cited work, not to arbitrary leakage or correlated hardware noise.",
+        "refs": [
+          "cao2025exactrepetition"
+        ],
+        "status": "research-grade"
+      },
+      "evidence_id": "atlas-evidence:repetition:decoders:2@f6ecce517074406ffe979b71c7d7a9ce8d39ca4afddff0c23246b39503b29262",
+      "field": "decoders",
+      "id": "atlas-assertion:repetition:decoders:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/decoders/2",
+      "source_sha256": "f6ecce517074406ffe979b71c7d7a9ce8d39ca4afddff0c23246b39503b29262",
+      "version_id": "atlas-assertion:repetition:decoders:2@sha256:f6ecce517074406ffe979b71c7d7a9ce8d39ca4afddff0c23246b39503b29262"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one parallel physical-Pauli layer on all L data qubits; X in the bit-flip convention and Z in the phase-flip convention",
+        "gate": "protected logical Pauli string",
+        "level": "Pauli",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "verified",
+          "method": "constructor.logical_supports and symplectic normalizer checks"
+        }
+      },
+      "evidence_id": "atlas-evidence:repetition:operations:0@28f7416a70c80916cfbd7ae3945483b5fb3215ed398371c360c8525be543f7c1",
+      "field": "operations",
+      "id": "atlas-assertion:repetition:operations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/operations/0",
+      "source_sha256": "28f7416a70c80916cfbd7ae3945483b5fb3215ed398371c360c8525be543f7c1",
+      "version_id": "atlas-assertion:repetition:operations:0@sha256:28f7416a70c80916cfbd7ae3945483b5fb3215ed398371c360c8525be543f7c1"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one pairwise physical-CNOT layer between corresponding sites; routing, syndrome extraction, and correlated recovery remain additional",
+        "gate": "CNOT between aligned blocks in the same basis convention",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "verified",
+          "method": "binary conjugation of both blocks' parity checks and logical pair"
+        }
+      },
+      "evidence_id": "atlas-evidence:repetition:operations:1@8171b1eddac456824b3e025105003f63a1de076a95cd33433e10646253ba9852",
+      "field": "operations",
+      "id": "atlas-assertion:repetition:operations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/operations/1",
+      "source_sha256": "8171b1eddac456824b3e025105003f63a1de076a95cd33433e10646253ba9852",
+      "version_id": "atlas-assertion:repetition:operations:1@sha256:8171b1eddac456824b3e025105003f63a1de076a95cd33433e10646253ba9852"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one physical-H layer on every data qubit, exchanging neighboring ZZ and XX checks together with the protected and unprotected Pauli sectors",
+        "gate": "global Hadamard basis exchange",
+        "level": "Clifford basis change",
+        "mechanism": "switching",
+        "origin": {
+          "kind": "verified",
+          "method": "H X H = Z and H Z H = X on every constructor stabilizer"
+        }
+      },
+      "evidence_id": "atlas-evidence:repetition:operations:2@db4711912fc57336067865cb400b6445e1a8f04f8f5a5a1d462a5b344a297080",
+      "field": "operations",
+      "id": "atlas-assertion:repetition:operations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/operations/2",
+      "source_sha256": "db4711912fc57336067865cb400b6445e1a8f04f8f5a5a1d462a5b344a297080",
+      "version_id": "atlas-assertion:repetition:operations:2@sha256:db4711912fc57336067865cb400b6445e1a8f04f8f5a5a1d462a5b344a297080"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "a surface-code-derived coupling region, merge/split syndrome rounds, ancilla measurements, correlated decoding, and feed-forward",
+        "gate": "joint logical parity between split repetition blocks",
+        "level": "measurement-based Clifford operation",
+        "mechanism": "surgery",
+        "origin": {
+          "kind": "claimed",
+          "ref": "besedin2025repetition"
+        }
+      },
+      "evidence_id": "atlas-evidence:repetition:operations:3@3757fc530b722a0df93bf92a4ebc51e783ec43293e0f012a242a81c431e42711",
+      "field": "operations",
+      "id": "atlas-assertion:repetition:operations:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/operations/3",
+      "source_sha256": "3757fc530b722a0df93bf92a4ebc51e783ec43293e0f012a242a81c431e42711",
+      "version_id": "atlas-assertion:repetition:operations:3@sha256:3757fc530b722a0df93bf92a4ebc51e783ec43293e0f012a242a81c431e42711"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Repeated stabilizer measurements were decoded from complete syndrome histories, and later increasing-chain experiments separately tested bit-flip and phase-flip suppression. These are one-sector, protocol- and decoder-specific results rather than arbitrary-state quantum memories.",
+        "platform": "superconducting linear parity-check arrays",
+        "refs": [
+          "kelly2015preservation",
+          "chen2021repetitive"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:repetition:realizations:0@aad036445cd9b3427cc30cc518b364e735073f7674c47ea3789b6a46add03d0b",
+      "field": "realizations",
+      "id": "atlas-assertion:repetition:realizations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/realizations/0",
+      "source_sha256": "aad036445cd9b3427cc30cc518b364e735073f7674c47ea3789b6a46add03d0b",
+      "version_id": "atlas-assertion:repetition:realizations:0@sha256:aad036445cd9b3427cc30cc518b364e735073f7674c47ea3789b6a46add03d0b"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Repeated correction cycles were implemented on a small ion register. The demonstration establishes closed protocol repetition at fixed size; it does not by itself supply a growing-family threshold.",
+        "platform": "trapped-ion repeated-correction register",
+        "refs": [
+          "schindler2011repetitive"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:repetition:realizations:1@a292ecc2ccc90cf3f09937f81b1c8f0054af30f0d3a18a4a83782280bd86d592",
+      "field": "realizations",
+      "id": "atlas-assertion:repetition:realizations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/realizations/1",
+      "source_sha256": "a292ecc2ccc90cf3f09937f81b1c8f0054af30f0d3a18a4a83782280bd86d592",
+      "version_id": "atlas-assertion:repetition:realizations:1@sha256:a292ecc2ccc90cf3f09937f81b1c8f0054af30f0d3a18a4a83782280bd86d592"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Small spin-qubit blocks demonstrated bit-flip correction and a phase-flip-code implementation. Their control, readout, and noise-bias assumptions remain part of the realization claim.",
+        "platform": "semiconductor spin-qubit registers",
+        "refs": [
+          "takeda2022silicon",
+          "vanriggelen2022phaseflip"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:repetition:realizations:2@9fe7e42615a1e6979d05952e63d7b4fa9932eeee3939c9bffc72d3df479687df",
+      "field": "realizations",
+      "id": "atlas-assertion:repetition:realizations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/realizations/2",
+      "source_sha256": "9fe7e42615a1e6979d05952e63d7b4fa9932eeee3939c9bffc72d3df479687df",
+      "version_id": "atlas-assertion:repetition:realizations:2@sha256:9fe7e42615a1e6979d05952e63d7b4fa9932eeee3939c9bffc72d3df479687df"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "A surface-code patch was split into two distance-three repetition blocks and used for a joint logical operation. This demonstrates the merge/split protocol and its decoding stack, not an operation native to an isolated chain with no ancillary geometry.",
+        "platform": "split surface-code superconducting layout",
+        "refs": [
+          "besedin2025repetition"
+        ],
+        "status": "demonstrated"
+      },
+      "evidence_id": "atlas-evidence:repetition:realizations:3@d59f83c6ac41307552521564a1e0566e0be6d7e7c532f52ced0676cf20014d2d",
+      "field": "realizations",
+      "id": "atlas-assertion:repetition:realizations:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/realizations/3",
+      "source_sha256": "d59f83c6ac41307552521564a1e0566e0be6d7e7c532f52ced0676cf20014d2d",
+      "version_id": "atlas-assertion:repetition:realizations:3@sha256:d59f83c6ac41307552521564a1e0566e0be6d7e7c532f52ced0676cf20014d2d"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:quantum_repetition#collection",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "Code deformation can split a suitable surface-code patch into two repetition blocks and later use their shared layout for joint parity processing. The finite boundary geometry, syndrome rounds, and decoder are part of the switch; an isolated chain is not identical to a surface code.",
+        "refs": [
+          "besedin2025repetition"
+        ],
+        "target": "surface",
+        "type": "switchable_with"
+      },
+      "evidence_id": "atlas-evidence:repetition:relations:0@fcb1af858e6f230247b06e4dc37c7d1c9e94340153cd264bd0a6f4fab1f0b99d",
+      "field": "relations",
+      "id": "atlas-assertion:repetition:relations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "repetition/card.yaml#/relations/0",
+      "source_sha256": "fcb1af858e6f230247b06e4dc37c7d1c9e94340153cd264bd0a6f4fab1f0b99d",
+      "version_id": "atlas-assertion:repetition:relations:0@sha256:fcb1af858e6f230247b06e4dc37c7d1c9e94340153cd264bd0a6f4fab1f0b99d"
+    }
+  ],
+  "compatibility_projection": {
+    "status": "exact",
+    "value": "class"
+  },
+  "completion_scopes": [
+    {
+      "authority": "existing Atlas completion evidence",
+      "entity_id": "eczoo-entity:quantum_repetition#collection",
+      "status": "preserved",
+      "tier": "T2"
+    }
+  ],
+  "decision_class": "exact-clean",
+  "entities": [
+    {
+      "collection_semantics": [
+        "property-class"
+      ],
+      "form": "collection",
+      "id": "eczoo-entity:quantum_repetition#collection",
+      "lineage": {
+        "action": "carried-forward",
+        "previous_version_ids": [
+          "eczoo-entity:quantum_repetition#collection@qec-atlas-eczoo-ontology-v1"
+        ],
+        "superseded_by_entity_ids": [],
+        "supersedes_entity_ids": []
+      },
+      "ontology_version": "qec-atlas-eczoo-ontology-v2",
+      "projection": {
+        "status": "exact",
+        "value": "class"
+      },
+      "provenance": {
+        "authority": "T206+C1-C7",
+        "evidence_locators": [
+          "atlas:atlas/repetition/card.yaml#/identity",
+          "atlas:atlas/repetition/card.yaml#/eczoo/zoo_id",
+          "t205:docs/lit/repetition/repetition-eczoo-intake.md",
+          "t206:codes/quantum/qubits/small_distance/quantum_repetition.yml",
+          "owner:docs/design-references/2026-08-29-t207-atlas-eczoo-crosswalk-v1-owner-decision.md"
+        ]
+      },
+      "scope_boundary": "Carried forward from the accepted T206 denotation.",
+      "source_node_ids": [
+        "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:quantum_repetition"
+      ],
+      "status": "active",
+      "subject_role": "code",
+      "version_id": "eczoo-entity:quantum_repetition#collection@qec-atlas-eczoo-ontology-v2"
+    }
+  ],
+  "formalization": {
+    "constructor_relation": "parameterized-generator",
+    "coverage": "exact",
+    "domain": "parameterized",
+    "formal_ir_v2": {
+      "bridge": "exact-v1-finite-payload-envelope-v1",
+      "expected_payload_comparison": "byte-and-semantic-identical",
+      "replay_required": true,
+      "schema": "qec-atlas-formal-ir-v2",
+      "target_path": "computed/formal_ir/atlas-formal-ir-v2.jsonl"
+    },
+    "id": "atlas-formalization:repetition",
+    "instance_role": "member",
+    "instances": [
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "7815b9646a05951c4ce967d2cfa95839c534b36393ba34e36aa93f9d3011b7ec",
+          "payload_sha256": "3b4c260414dd040c67cb7fea594d51686dd172a8867b9b029e68a2744797e591",
+          "semantic_hash": "7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f"
+        },
+        "id": "atlas-instance:repetition:bit_L3",
+        "label": "bit_L3",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f:small-exact-distance-enumeration:b488ebe3f5b6ea19a59bfb8643623202c5a653365178e44123491b02037c665f@1",
+            "certificate:7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f:structural-validity:5a7ec50a08374b41d833ca318a48b91e704ca9f8185b925a229946a1d346cca8@1"
+          ],
+          "instance_record_sha256": "0ef7042079ded58cbe1dd4d5ba09c7110ecc84946434231b42a3879697664d00",
+          "lean_report_sha256": "314fcf9d5fb4fe04936a82942f2e71acb2ddac5c5e75602338d932484299be92",
+          "semantic_hash": "7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "7bf3439454150d0ec83b50f6371e091ea1352c3612f08e805cc4309c66a47bc4",
+        "v2_envelope_id": "formal-ir-v2:repetition:bit_L3"
+      },
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "7815b9646a05951c4ce967d2cfa95839c534b36393ba34e36aa93f9d3011b7ec",
+          "payload_sha256": "291131ef5455f7c6120f3f1ca18b50d23a895184f2ad4ad2895e6e4706f20179",
+          "semantic_hash": "b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261"
+        },
+        "id": "atlas-instance:repetition:bit_L5",
+        "label": "bit_L5",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261:small-exact-distance-enumeration:b488ebe3f5b6ea19a59bfb8643623202c5a653365178e44123491b02037c665f@1",
+            "certificate:b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261:structural-validity:a0028d6a2d4aae90eb14c93baeeb99c1968a8b34993effb2caad2cb235c93d2d@1"
+          ],
+          "instance_record_sha256": "bd8587b74dcf8c955ca6bba00ef4aecc38697140691b835d6bdd992df5d60833",
+          "lean_report_sha256": "a6c17daafc3f8fabed7c38091cf6e152112311afdc0286c12a437b24be22704b",
+          "semantic_hash": "b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "8ae0527fbd8431f3f0ee96b729bee9914dd7c301aa4f661019b881340caee1a5",
+        "v2_envelope_id": "formal-ir-v2:repetition:bit_L5"
+      },
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "7815b9646a05951c4ce967d2cfa95839c534b36393ba34e36aa93f9d3011b7ec",
+          "payload_sha256": "2cccba03606c983662cca134a7f1e30e60832a51aa7219538b4923b05706ac35",
+          "semantic_hash": "4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9"
+        },
+        "id": "atlas-instance:repetition:phase_L5",
+        "label": "phase_L5",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9:small-exact-distance-enumeration:b488ebe3f5b6ea19a59bfb8643623202c5a653365178e44123491b02037c665f@1",
+            "certificate:4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9:structural-validity:f8d5e2bae693f848d19b26ae571eb46f5f91b51260e8d0d2c1a089cb72996a20@1"
+          ],
+          "instance_record_sha256": "eb9da52b1efcc3155fd02c2d62c742400bbdc6b3c9a366350618c53948003535",
+          "lean_report_sha256": "b8eaa49744c7c0e2983b267658d269cdd74ae198cd6af5da446daccccb940a65",
+          "semantic_hash": "4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "9845adc87c53ffb3cf9c045b2cc0c1fa4beae8da7ae88c7c52616982336f55dc",
+        "v2_envelope_id": "formal-ir-v2:repetition:phase_L5"
+      }
+    ],
+    "lean": {
+      "checker": "qec-atlas-lean-complete-v1",
+      "checker_semantics": "unchanged",
+      "envelope_only_change": true,
+      "expected_instances": 3,
+      "replay_required": true,
+      "target_path": "computed/lean_proofs/complete-v2/certificate-set.json"
+    },
+    "scope_status": "clean",
+    "target_entity_id": "eczoo-entity:quantum_repetition#collection"
+  },
+  "hold": {
+    "clean_coverage": true,
+    "ids": [],
+    "migration_blocking": false,
+    "state": "none"
+  },
+  "id": "repetition",
+  "identities": {
+    "assertion_ids": [
+      "atlas-assertion:repetition:views:0",
+      "atlas-assertion:repetition:views:1",
+      "atlas-assertion:repetition:views:2",
+      "atlas-assertion:repetition:views:3",
+      "atlas-assertion:repetition:views:4",
+      "atlas-assertion:repetition:categories:0",
+      "atlas-assertion:repetition:categories:1",
+      "atlas-assertion:repetition:decoders:0",
+      "atlas-assertion:repetition:decoders:1",
+      "atlas-assertion:repetition:decoders:2",
+      "atlas-assertion:repetition:operations:0",
+      "atlas-assertion:repetition:operations:1",
+      "atlas-assertion:repetition:operations:2",
+      "atlas-assertion:repetition:operations:3",
+      "atlas-assertion:repetition:realizations:0",
+      "atlas-assertion:repetition:realizations:1",
+      "atlas-assertion:repetition:realizations:2",
+      "atlas-assertion:repetition:realizations:3",
+      "atlas-assertion:repetition:relations:0"
+    ],
+    "entity_ids": [
+      "eczoo-entity:quantum_repetition#collection"
+    ],
+    "evidence_ids": [
+      "atlas-evidence:repetition:views:0@83b9d4de80e715a95df349eb98f3f8b2ee8824fde4090b7a86ba3c20b67948c4",
+      "atlas-evidence:repetition:views:1@f5f7e713767ea53b3bd8914e22e4b79712b570284d5b74b0d206cc5ea8f0ddbc",
+      "atlas-evidence:repetition:views:2@8a9cabd8d1995db3422e9e5607a1833e4a53c99d5c69a62b0770c400e19d23f4",
+      "atlas-evidence:repetition:views:3@529ff2141ce82f9c4aeddd33d51ece3776674ae02cb00388100c2f48a4364cec",
+      "atlas-evidence:repetition:views:4@f283f42157d76d1ef4c31138a4949d3d05be3154d52547db442d1e59456b89ed",
+      "atlas-evidence:repetition:categories:0@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "atlas-evidence:repetition:categories:1@91410dc566dba7573646037208931f873510135ae66ed7ce01a3c10273ff7697",
+      "atlas-evidence:repetition:decoders:0@32a0fb2b4f3fd51d93b990409ae59ba3f0d8b0b5dbfa832b4900cd0c4a1d7b97",
+      "atlas-evidence:repetition:decoders:1@ac8265923045a8d4fdf7baafe9df41c1c230f48bcac4b88506487343eabb63d1",
+      "atlas-evidence:repetition:decoders:2@f6ecce517074406ffe979b71c7d7a9ce8d39ca4afddff0c23246b39503b29262",
+      "atlas-evidence:repetition:operations:0@28f7416a70c80916cfbd7ae3945483b5fb3215ed398371c360c8525be543f7c1",
+      "atlas-evidence:repetition:operations:1@8171b1eddac456824b3e025105003f63a1de076a95cd33433e10646253ba9852",
+      "atlas-evidence:repetition:operations:2@db4711912fc57336067865cb400b6445e1a8f04f8f5a5a1d462a5b344a297080",
+      "atlas-evidence:repetition:operations:3@3757fc530b722a0df93bf92a4ebc51e783ec43293e0f012a242a81c431e42711",
+      "atlas-evidence:repetition:realizations:0@aad036445cd9b3427cc30cc518b364e735073f7674c47ea3789b6a46add03d0b",
+      "atlas-evidence:repetition:realizations:1@a292ecc2ccc90cf3f09937f81b1c8f0054af30f0d3a18a4a83782280bd86d592",
+      "atlas-evidence:repetition:realizations:2@9fe7e42615a1e6979d05952e63d7b4fa9932eeee3939c9bffc72d3df479687df",
+      "atlas-evidence:repetition:realizations:3@d59f83c6ac41307552521564a1e0566e0be6d7e7c532f52ced0676cf20014d2d",
+      "atlas-evidence:repetition:relations:0@fcb1af858e6f230247b06e4dc37c7d1c9e94340153cd264bd0a6f4fab1f0b99d"
+    ],
+    "formalization_id": "atlas-formalization:repetition",
+    "instance_ids": [
+      "atlas-instance:repetition:bit_L3",
+      "atlas-instance:repetition:bit_L5",
+      "atlas-instance:repetition:phase_L5"
+    ],
+    "page_id": "atlas-page:repetition",
+    "source_node_ids": [
+      "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:quantum_repetition"
+    ]
+  },
+  "instances": [
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "7815b9646a05951c4ce967d2cfa95839c534b36393ba34e36aa93f9d3011b7ec",
+        "payload_sha256": "3b4c260414dd040c67cb7fea594d51686dd172a8867b9b029e68a2744797e591",
+        "semantic_hash": "7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f"
+      },
+      "id": "atlas-instance:repetition:bit_L3",
+      "label": "bit_L3",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f:small-exact-distance-enumeration:b488ebe3f5b6ea19a59bfb8643623202c5a653365178e44123491b02037c665f@1",
+          "certificate:7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f:structural-validity:5a7ec50a08374b41d833ca318a48b91e704ca9f8185b925a229946a1d346cca8@1"
+        ],
+        "instance_record_sha256": "0ef7042079ded58cbe1dd4d5ba09c7110ecc84946434231b42a3879697664d00",
+        "lean_report_sha256": "314fcf9d5fb4fe04936a82942f2e71acb2ddac5c5e75602338d932484299be92",
+        "semantic_hash": "7fc2a9544ba3e46c4468f8fe80c26a393b0c3d057be9470fdb925206789a472f"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "7bf3439454150d0ec83b50f6371e091ea1352c3612f08e805cc4309c66a47bc4",
+      "v2_envelope_id": "formal-ir-v2:repetition:bit_L3"
+    },
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "7815b9646a05951c4ce967d2cfa95839c534b36393ba34e36aa93f9d3011b7ec",
+        "payload_sha256": "291131ef5455f7c6120f3f1ca18b50d23a895184f2ad4ad2895e6e4706f20179",
+        "semantic_hash": "b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261"
+      },
+      "id": "atlas-instance:repetition:bit_L5",
+      "label": "bit_L5",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261:small-exact-distance-enumeration:b488ebe3f5b6ea19a59bfb8643623202c5a653365178e44123491b02037c665f@1",
+          "certificate:b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261:structural-validity:a0028d6a2d4aae90eb14c93baeeb99c1968a8b34993effb2caad2cb235c93d2d@1"
+        ],
+        "instance_record_sha256": "bd8587b74dcf8c955ca6bba00ef4aecc38697140691b835d6bdd992df5d60833",
+        "lean_report_sha256": "a6c17daafc3f8fabed7c38091cf6e152112311afdc0286c12a437b24be22704b",
+        "semantic_hash": "b58694165b26398f9e98d3d1902bbc14eb1f6c9dd75666e78dd67f65802a6261"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "8ae0527fbd8431f3f0ee96b729bee9914dd7c301aa4f661019b881340caee1a5",
+      "v2_envelope_id": "formal-ir-v2:repetition:bit_L5"
+    },
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "7815b9646a05951c4ce967d2cfa95839c534b36393ba34e36aa93f9d3011b7ec",
+        "payload_sha256": "2cccba03606c983662cca134a7f1e30e60832a51aa7219538b4923b05706ac35",
+        "semantic_hash": "4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9"
+      },
+      "id": "atlas-instance:repetition:phase_L5",
+      "label": "phase_L5",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9:small-exact-distance-enumeration:b488ebe3f5b6ea19a59bfb8643623202c5a653365178e44123491b02037c665f@1",
+          "certificate:4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9:structural-validity:f8d5e2bae693f848d19b26ae571eb46f5f91b51260e8d0d2c1a089cb72996a20@1"
+        ],
+        "instance_record_sha256": "eb9da52b1efcc3155fd02c2d62c742400bbdc6b3c9a366350618c53948003535",
+        "lean_report_sha256": "b8eaa49744c7c0e2983b267658d269cdd74ae198cd6af5da446daccccb940a65",
+        "semantic_hash": "4319b4a92a2b167ee5d94f6473c77b1ed8f78a6ecfa38ded57adb96ab6aa8ea9"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "9845adc87c53ffb3cf9c045b2cc0c1fa4beae8da7ae88c7c52616982336f55dc",
+      "v2_envelope_id": "formal-ir-v2:repetition:phase_L5"
+    }
+  ],
+  "legacy_card": {
+    "categories": [
+      {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      },
+      {
+        "id": "textbook",
+        "origin": {
+          "kind": "curated",
+          "ref": "gottesman1997stabilizer"
+        }
+      }
+    ],
+    "decoders": [
+      {
+        "id": "lookup-table",
+        "noise": "finite one-shot chain with independent protected-sector data flips, perfect final data readout, and no measurement faults",
+        "notes": "Maximum likelihood reduces to majority inference for the symmetric independent model. Calling the rule “majority vote” is not enough to extend it to repeated noisy syndrome extraction: that setting has a different observation object and fault equivalence.",
+        "refs": [
+          "gottesman1997stabilizer",
+          "chen2021repetitive"
+        ],
+        "status": "standard"
+      },
+      {
+        "id": "mwpm",
+        "noise": "repeated projective parity rounds with stochastic data and measurement faults represented by a calibrated planar spacetime detection graph",
+        "notes": "Matching pairs detection events using edge weights derived from the admitted circuit model. Leakage, long-range correlations, and ambiguous multi-fault mechanisms require graph augmentation or a different decoder; no threshold is transferred to an unspecified circuit here.",
+        "refs": [
+          "kelly2015preservation",
+          "chen2021repetitive"
+        ],
+        "status": "standard"
+      },
+      {
+        "id": "tensor-network-mld",
+        "noise": "planar circuit-level repetition model whose logical sectors admit exact partition-function evaluation",
+        "notes": "Exact maximum-likelihood decoding retains circuit correlations that an independently weighted matching graph can discard. Its exactness is scoped to the planar model and boundary conditions in the cited work, not to arbitrary leakage or correlated hardware noise.",
+        "refs": [
+          "cao2025exactrepetition"
+        ],
+        "status": "research-grade"
+      }
+    ],
+    "description": "A one-dimensional CSS stabilizer family whose adjacent-pair checks constrain an open chain to a two-dimensional, cat-like code space. In the bit-flip convention, Z_i Z_{i+1} checks turn X errors into domain-wall endpoints; global Hadamard conjugation exchanges X and Z to give the phase-flip convention. The protected logical string spans the chain, but its conjugate has a one-qubit representative, so the ordinary Pauli distance is one: this is a controlled memory for one biased Pauli sector, not protection against arbitrary Pauli noise.",
+    "eczoo": {
+      "classification": "exact-family",
+      "source": {
+        "blob_url": "https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/small_distance/quantum_repetition.yml",
+        "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+        "page_url": "https://errorcorrectionzoo.org/c/quantum_repetition",
+        "path": "codes/quantum/qubits/small_distance/quantum_repetition.yml",
+        "repository_url": "https://github.com/errorcorrectionzoo/eczoo_data",
+        "retrieved_on": "2026-08-05",
+        "sha256": "a260fd01656c9ec8cde90998cbea083a340350d8d6b032a49acfb53b1ef3901d"
+      },
+      "status": "mapped",
+      "zoo_id": "quantum_repetition"
+    },
+    "fit": {
+      "platforms": [
+        "superconducting-linear-array",
+        "trapped-ion-small-register",
+        "semiconductor-spin-array"
+      ],
+      "tasks": [
+        "biased-noise-memory",
+        "syndrome-extraction-benchmark",
+        "decoder-calibration",
+        "logical-parity-operations"
+      ]
+    },
+    "id": "repetition",
+    "identity": {
+      "aliases": [
+        "bit-flip code",
+        "phase-flip code",
+        "quantum parity chain"
+      ],
+      "canonical_name": "Quantum repetition code",
+      "variant": "finite open chain; bit-flip and phase-flip basis conventions"
+    },
+    "kind": "family",
+    "operations": [
+      {
+        "cost": "one parallel physical-Pauli layer on all L data qubits; X in the bit-flip convention and Z in the phase-flip convention",
+        "gate": "protected logical Pauli string",
+        "level": "Pauli",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "verified",
+          "method": "constructor.logical_supports and symplectic normalizer checks"
+        }
+      },
+      {
+        "cost": "one pairwise physical-CNOT layer between corresponding sites; routing, syndrome extraction, and correlated recovery remain additional",
+        "gate": "CNOT between aligned blocks in the same basis convention",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "verified",
+          "method": "binary conjugation of both blocks' parity checks and logical pair"
+        }
+      },
+      {
+        "cost": "one physical-H layer on every data qubit, exchanging neighboring ZZ and XX checks together with the protected and unprotected Pauli sectors",
+        "gate": "global Hadamard basis exchange",
+        "level": "Clifford basis change",
+        "mechanism": "switching",
+        "origin": {
+          "kind": "verified",
+          "method": "H X H = Z and H Z H = X on every constructor stabilizer"
+        }
+      },
+      {
+        "cost": "a surface-code-derived coupling region, merge/split syndrome rounds, ancilla measurements, correlated decoding, and feed-forward",
+        "gate": "joint logical parity between split repetition blocks",
+        "level": "measurement-based Clifford operation",
+        "mechanism": "surgery",
+        "origin": {
+          "kind": "claimed",
+          "ref": "besedin2025repetition"
+        }
+      }
+    ],
+    "params": {
+      "L": "Number of data qubits in the finite open chain; integer L >= 2.",
+      "basis": "Protected-sector convention: 'bit-flip' uses neighboring ZZ checks and 'phase-flip' uses neighboring XX checks."
+    },
+    "presentation": {
+      "guided_tour": {
+        "status": "available"
+      },
+      "orienting_view": {
+        "kind": "lattice",
+        "status": "available"
+      }
+    },
+    "realizations": [
+      {
+        "description": "Repeated stabilizer measurements were decoded from complete syndrome histories, and later increasing-chain experiments separately tested bit-flip and phase-flip suppression. These are one-sector, protocol- and decoder-specific results rather than arbitrary-state quantum memories.",
+        "platform": "superconducting linear parity-check arrays",
+        "refs": [
+          "kelly2015preservation",
+          "chen2021repetitive"
+        ],
+        "status": "demonstrated"
+      },
+      {
+        "description": "Repeated correction cycles were implemented on a small ion register. The demonstration establishes closed protocol repetition at fixed size; it does not by itself supply a growing-family threshold.",
+        "platform": "trapped-ion repeated-correction register",
+        "refs": [
+          "schindler2011repetitive"
+        ],
+        "status": "demonstrated"
+      },
+      {
+        "description": "Small spin-qubit blocks demonstrated bit-flip correction and a phase-flip-code implementation. Their control, readout, and noise-bias assumptions remain part of the realization claim.",
+        "platform": "semiconductor spin-qubit registers",
+        "refs": [
+          "takeda2022silicon",
+          "vanriggelen2022phaseflip"
+        ],
+        "status": "demonstrated"
+      },
+      {
+        "description": "A surface-code patch was split into two distance-three repetition blocks and used for a joint logical operation. This demonstrates the merge/split protocol and its decoding stack, not an operation native to an isolated chain with no ancillary geometry.",
+        "platform": "split surface-code superconducting layout",
+        "refs": [
+          "besedin2025repetition"
+        ],
+        "status": "demonstrated"
+      }
+    ],
+    "refs": [
+      "shor1995scheme",
+      "gottesman1997stabilizer",
+      "kelly2015preservation",
+      "schindler2011repetitive",
+      "chen2021repetitive",
+      "takeda2022silicon",
+      "vanriggelen2022phaseflip",
+      "cao2025exactrepetition",
+      "besedin2025repetition",
+      "chen2025nishimori"
+    ],
+    "relations": [
+      {
+        "how": "Code deformation can split a suitable surface-code patch into two repetition blocks and later use their shared layout for joint parity processing. The finite boundary geometry, syndrome rounds, and decoder are part of the switch; an isolated chain is not identical to a surface code.",
+        "refs": [
+          "besedin2025repetition"
+        ],
+        "target": "surface",
+        "type": "switchable_with"
+      }
+    ],
+    "tier": "T2",
+    "views": [
+      {
+        "description": "The open-chain incidence matrix has one row for each neighboring pair. Reading it as Z checks diagnoses bit flips; reading it as X checks diagnoses phase flips. The constructor uses the same binary matrix in both cases, so the basis label changes the protected sector without changing the chain geometry.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "gottesman1997stabilizer",
+          "chen2021repetitive"
+        ],
+        "rung": "R1",
+        "type": "parity-chain-stabilizer"
+      },
+      {
+        "description": "In the bit-flip convention, X on every site commutes with all parities and is not a stabilizer, while Z on any one site is its conjugate logical. Their roles exchange in the phase-flip convention. This normalizer calculation exposes both the growing protected-sector distance and the weight-one logical that fixes the full quantum distance.",
+        "origin": {
+          "converter": "constructor.logical_supports + symplectic normalizer checks",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "gottesman1997stabilizer"
+        ],
+        "rung": "R1",
+        "type": "normalizer-asymmetry"
+      },
+      {
+        "description": "A connected string of protected-sector flips changes only the parities at its endpoints. Interior flips cancel from the syndrome because every interior check sees two changed qubits. Decoding therefore reconstructs a chain with the observed boundary, not the unknowable microscopic error itself.",
+        "origin": {
+          "converter": "open-chain parity incidence over F_2",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "chen2021repetitive"
+        ],
+        "rung": "R2",
+        "type": "domain-wall-boundary"
+      },
+      {
+        "description": "Repeating the parity measurements adds a time direction. Differences between neighboring syndrome rounds become detection events, and a data fault and a measurement fault occupy differently oriented edges of a planar spacetime graph. Majority vote on the final data is therefore not a decoder for the circuit-level history.",
+        "origin": {
+          "kind": "curated",
+          "ref": "kelly2015preservation"
+        },
+        "refs": [
+          "kelly2015preservation",
+          "chen2021repetitive",
+          "cao2025exactrepetition"
+        ],
+        "rung": "R3",
+        "type": "spacetime-detection-graph"
+      },
+      {
+        "description": "Under a specified stochastic noise model, candidate error histories can be written as spin configurations and logical decoding compares their partition functions. This statistical-mechanical dictionary belongs to the decoder and noise model; it is not a second stabilizer family.",
+        "origin": {
+          "kind": "curated",
+          "ref": "cao2025exactrepetition"
+        },
+        "refs": [
+          "cao2025exactrepetition",
+          "chen2025nishimori"
+        ],
+        "rung": "R5",
+        "type": "ising-inference"
+      }
+    ],
+    "visual_instance": "bit_L5"
+  },
+  "page": {
+    "assertion_subject_entity_id": "eczoo-entity:quantum_repetition#collection",
+    "completion_scopes": [
+      {
+        "authority": "existing Atlas completion evidence",
+        "entity_id": "eczoo-entity:quantum_repetition#collection",
+        "status": "preserved",
+        "tier": "T2"
+      }
+    ],
+    "composition": "exact-clean",
+    "id": "atlas-page:repetition",
+    "presented_entity_ids": [
+      "eczoo-entity:quantum_repetition#collection"
+    ],
+    "primary_entity_id": "eczoo-entity:quantum_repetition#collection",
+    "redirects": [],
+    "route": "/entries/repetition.html",
+    "route_action": "preserve-stable-route",
+    "route_continuity": "same-route-no-redirect",
+    "source_path": "atlas/repetition"
+  },
+  "parent_content": null,
+  "projection": {
+    "method": "embedded-utf8-source-v1",
+    "source_sha256": "d87e55ea617e374085f5f37bd51ebe2aa429febc1ba05b58fc5a736a225a84e5",
+    "status": "exact"
+  },
+  "schema": "qec-atlas-entry-card-v2",
+  "scoped_facets": {
+    "categories": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "css",
+          "origin": {
+            "kind": "verified"
+          }
+        },
+        "evidence_id": "atlas-evidence:repetition:categories:0@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "field": "categories",
+        "id": "atlas-assertion:repetition:categories:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/categories/0",
+        "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "version_id": "atlas-assertion:repetition:categories:0@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "textbook",
+          "origin": {
+            "kind": "curated",
+            "ref": "gottesman1997stabilizer"
+          }
+        },
+        "evidence_id": "atlas-evidence:repetition:categories:1@91410dc566dba7573646037208931f873510135ae66ed7ce01a3c10273ff7697",
+        "field": "categories",
+        "id": "atlas-assertion:repetition:categories:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/categories/1",
+        "source_sha256": "91410dc566dba7573646037208931f873510135ae66ed7ce01a3c10273ff7697",
+        "version_id": "atlas-assertion:repetition:categories:1@sha256:91410dc566dba7573646037208931f873510135ae66ed7ce01a3c10273ff7697"
+      }
+    ],
+    "decoders": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "lookup-table",
+          "noise": "finite one-shot chain with independent protected-sector data flips, perfect final data readout, and no measurement faults",
+          "notes": "Maximum likelihood reduces to majority inference for the symmetric independent model. Calling the rule “majority vote” is not enough to extend it to repeated noisy syndrome extraction: that setting has a different observation object and fault equivalence.",
+          "refs": [
+            "gottesman1997stabilizer",
+            "chen2021repetitive"
+          ],
+          "status": "standard"
+        },
+        "evidence_id": "atlas-evidence:repetition:decoders:0@32a0fb2b4f3fd51d93b990409ae59ba3f0d8b0b5dbfa832b4900cd0c4a1d7b97",
+        "field": "decoders",
+        "id": "atlas-assertion:repetition:decoders:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/decoders/0",
+        "source_sha256": "32a0fb2b4f3fd51d93b990409ae59ba3f0d8b0b5dbfa832b4900cd0c4a1d7b97",
+        "version_id": "atlas-assertion:repetition:decoders:0@sha256:32a0fb2b4f3fd51d93b990409ae59ba3f0d8b0b5dbfa832b4900cd0c4a1d7b97"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "mwpm",
+          "noise": "repeated projective parity rounds with stochastic data and measurement faults represented by a calibrated planar spacetime detection graph",
+          "notes": "Matching pairs detection events using edge weights derived from the admitted circuit model. Leakage, long-range correlations, and ambiguous multi-fault mechanisms require graph augmentation or a different decoder; no threshold is transferred to an unspecified circuit here.",
+          "refs": [
+            "kelly2015preservation",
+            "chen2021repetitive"
+          ],
+          "status": "standard"
+        },
+        "evidence_id": "atlas-evidence:repetition:decoders:1@ac8265923045a8d4fdf7baafe9df41c1c230f48bcac4b88506487343eabb63d1",
+        "field": "decoders",
+        "id": "atlas-assertion:repetition:decoders:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/decoders/1",
+        "source_sha256": "ac8265923045a8d4fdf7baafe9df41c1c230f48bcac4b88506487343eabb63d1",
+        "version_id": "atlas-assertion:repetition:decoders:1@sha256:ac8265923045a8d4fdf7baafe9df41c1c230f48bcac4b88506487343eabb63d1"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "tensor-network-mld",
+          "noise": "planar circuit-level repetition model whose logical sectors admit exact partition-function evaluation",
+          "notes": "Exact maximum-likelihood decoding retains circuit correlations that an independently weighted matching graph can discard. Its exactness is scoped to the planar model and boundary conditions in the cited work, not to arbitrary leakage or correlated hardware noise.",
+          "refs": [
+            "cao2025exactrepetition"
+          ],
+          "status": "research-grade"
+        },
+        "evidence_id": "atlas-evidence:repetition:decoders:2@f6ecce517074406ffe979b71c7d7a9ce8d39ca4afddff0c23246b39503b29262",
+        "field": "decoders",
+        "id": "atlas-assertion:repetition:decoders:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/decoders/2",
+        "source_sha256": "f6ecce517074406ffe979b71c7d7a9ce8d39ca4afddff0c23246b39503b29262",
+        "version_id": "atlas-assertion:repetition:decoders:2@sha256:f6ecce517074406ffe979b71c7d7a9ce8d39ca4afddff0c23246b39503b29262"
+      }
+    ],
+    "operations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one parallel physical-Pauli layer on all L data qubits; X in the bit-flip convention and Z in the phase-flip convention",
+          "gate": "protected logical Pauli string",
+          "level": "Pauli",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "verified",
+            "method": "constructor.logical_supports and symplectic normalizer checks"
+          }
+        },
+        "evidence_id": "atlas-evidence:repetition:operations:0@28f7416a70c80916cfbd7ae3945483b5fb3215ed398371c360c8525be543f7c1",
+        "field": "operations",
+        "id": "atlas-assertion:repetition:operations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/operations/0",
+        "source_sha256": "28f7416a70c80916cfbd7ae3945483b5fb3215ed398371c360c8525be543f7c1",
+        "version_id": "atlas-assertion:repetition:operations:0@sha256:28f7416a70c80916cfbd7ae3945483b5fb3215ed398371c360c8525be543f7c1"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one pairwise physical-CNOT layer between corresponding sites; routing, syndrome extraction, and correlated recovery remain additional",
+          "gate": "CNOT between aligned blocks in the same basis convention",
+          "level": "Clifford",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "verified",
+            "method": "binary conjugation of both blocks' parity checks and logical pair"
+          }
+        },
+        "evidence_id": "atlas-evidence:repetition:operations:1@8171b1eddac456824b3e025105003f63a1de076a95cd33433e10646253ba9852",
+        "field": "operations",
+        "id": "atlas-assertion:repetition:operations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/operations/1",
+        "source_sha256": "8171b1eddac456824b3e025105003f63a1de076a95cd33433e10646253ba9852",
+        "version_id": "atlas-assertion:repetition:operations:1@sha256:8171b1eddac456824b3e025105003f63a1de076a95cd33433e10646253ba9852"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one physical-H layer on every data qubit, exchanging neighboring ZZ and XX checks together with the protected and unprotected Pauli sectors",
+          "gate": "global Hadamard basis exchange",
+          "level": "Clifford basis change",
+          "mechanism": "switching",
+          "origin": {
+            "kind": "verified",
+            "method": "H X H = Z and H Z H = X on every constructor stabilizer"
+          }
+        },
+        "evidence_id": "atlas-evidence:repetition:operations:2@db4711912fc57336067865cb400b6445e1a8f04f8f5a5a1d462a5b344a297080",
+        "field": "operations",
+        "id": "atlas-assertion:repetition:operations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/operations/2",
+        "source_sha256": "db4711912fc57336067865cb400b6445e1a8f04f8f5a5a1d462a5b344a297080",
+        "version_id": "atlas-assertion:repetition:operations:2@sha256:db4711912fc57336067865cb400b6445e1a8f04f8f5a5a1d462a5b344a297080"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "a surface-code-derived coupling region, merge/split syndrome rounds, ancilla measurements, correlated decoding, and feed-forward",
+          "gate": "joint logical parity between split repetition blocks",
+          "level": "measurement-based Clifford operation",
+          "mechanism": "surgery",
+          "origin": {
+            "kind": "claimed",
+            "ref": "besedin2025repetition"
+          }
+        },
+        "evidence_id": "atlas-evidence:repetition:operations:3@3757fc530b722a0df93bf92a4ebc51e783ec43293e0f012a242a81c431e42711",
+        "field": "operations",
+        "id": "atlas-assertion:repetition:operations:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/operations/3",
+        "source_sha256": "3757fc530b722a0df93bf92a4ebc51e783ec43293e0f012a242a81c431e42711",
+        "version_id": "atlas-assertion:repetition:operations:3@sha256:3757fc530b722a0df93bf92a4ebc51e783ec43293e0f012a242a81c431e42711"
+      }
+    ],
+    "realizations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Repeated stabilizer measurements were decoded from complete syndrome histories, and later increasing-chain experiments separately tested bit-flip and phase-flip suppression. These are one-sector, protocol- and decoder-specific results rather than arbitrary-state quantum memories.",
+          "platform": "superconducting linear parity-check arrays",
+          "refs": [
+            "kelly2015preservation",
+            "chen2021repetitive"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:repetition:realizations:0@aad036445cd9b3427cc30cc518b364e735073f7674c47ea3789b6a46add03d0b",
+        "field": "realizations",
+        "id": "atlas-assertion:repetition:realizations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/realizations/0",
+        "source_sha256": "aad036445cd9b3427cc30cc518b364e735073f7674c47ea3789b6a46add03d0b",
+        "version_id": "atlas-assertion:repetition:realizations:0@sha256:aad036445cd9b3427cc30cc518b364e735073f7674c47ea3789b6a46add03d0b"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Repeated correction cycles were implemented on a small ion register. The demonstration establishes closed protocol repetition at fixed size; it does not by itself supply a growing-family threshold.",
+          "platform": "trapped-ion repeated-correction register",
+          "refs": [
+            "schindler2011repetitive"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:repetition:realizations:1@a292ecc2ccc90cf3f09937f81b1c8f0054af30f0d3a18a4a83782280bd86d592",
+        "field": "realizations",
+        "id": "atlas-assertion:repetition:realizations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/realizations/1",
+        "source_sha256": "a292ecc2ccc90cf3f09937f81b1c8f0054af30f0d3a18a4a83782280bd86d592",
+        "version_id": "atlas-assertion:repetition:realizations:1@sha256:a292ecc2ccc90cf3f09937f81b1c8f0054af30f0d3a18a4a83782280bd86d592"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Small spin-qubit blocks demonstrated bit-flip correction and a phase-flip-code implementation. Their control, readout, and noise-bias assumptions remain part of the realization claim.",
+          "platform": "semiconductor spin-qubit registers",
+          "refs": [
+            "takeda2022silicon",
+            "vanriggelen2022phaseflip"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:repetition:realizations:2@9fe7e42615a1e6979d05952e63d7b4fa9932eeee3939c9bffc72d3df479687df",
+        "field": "realizations",
+        "id": "atlas-assertion:repetition:realizations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/realizations/2",
+        "source_sha256": "9fe7e42615a1e6979d05952e63d7b4fa9932eeee3939c9bffc72d3df479687df",
+        "version_id": "atlas-assertion:repetition:realizations:2@sha256:9fe7e42615a1e6979d05952e63d7b4fa9932eeee3939c9bffc72d3df479687df"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "A surface-code patch was split into two distance-three repetition blocks and used for a joint logical operation. This demonstrates the merge/split protocol and its decoding stack, not an operation native to an isolated chain with no ancillary geometry.",
+          "platform": "split surface-code superconducting layout",
+          "refs": [
+            "besedin2025repetition"
+          ],
+          "status": "demonstrated"
+        },
+        "evidence_id": "atlas-evidence:repetition:realizations:3@d59f83c6ac41307552521564a1e0566e0be6d7e7c532f52ced0676cf20014d2d",
+        "field": "realizations",
+        "id": "atlas-assertion:repetition:realizations:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/realizations/3",
+        "source_sha256": "d59f83c6ac41307552521564a1e0566e0be6d7e7c532f52ced0676cf20014d2d",
+        "version_id": "atlas-assertion:repetition:realizations:3@sha256:d59f83c6ac41307552521564a1e0566e0be6d7e7c532f52ced0676cf20014d2d"
+      }
+    ],
+    "relations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "Code deformation can split a suitable surface-code patch into two repetition blocks and later use their shared layout for joint parity processing. The finite boundary geometry, syndrome rounds, and decoder are part of the switch; an isolated chain is not identical to a surface code.",
+          "refs": [
+            "besedin2025repetition"
+          ],
+          "target": "surface",
+          "type": "switchable_with"
+        },
+        "evidence_id": "atlas-evidence:repetition:relations:0@fcb1af858e6f230247b06e4dc37c7d1c9e94340153cd264bd0a6f4fab1f0b99d",
+        "field": "relations",
+        "id": "atlas-assertion:repetition:relations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/relations/0",
+        "source_sha256": "fcb1af858e6f230247b06e4dc37c7d1c9e94340153cd264bd0a6f4fab1f0b99d",
+        "version_id": "atlas-assertion:repetition:relations:0@sha256:fcb1af858e6f230247b06e4dc37c7d1c9e94340153cd264bd0a6f4fab1f0b99d"
+      }
+    ],
+    "views": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The open-chain incidence matrix has one row for each neighboring pair. Reading it as Z checks diagnoses bit flips; reading it as X checks diagnoses phase flips. The constructor uses the same binary matrix in both cases, so the basis label changes the protected sector without changing the chain geometry.",
+          "origin": {
+            "kind": "canonical"
+          },
+          "refs": [
+            "gottesman1997stabilizer",
+            "chen2021repetitive"
+          ],
+          "rung": "R1",
+          "type": "parity-chain-stabilizer"
+        },
+        "evidence_id": "atlas-evidence:repetition:views:0@83b9d4de80e715a95df349eb98f3f8b2ee8824fde4090b7a86ba3c20b67948c4",
+        "field": "views",
+        "id": "atlas-assertion:repetition:views:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/views/0",
+        "source_sha256": "83b9d4de80e715a95df349eb98f3f8b2ee8824fde4090b7a86ba3c20b67948c4",
+        "version_id": "atlas-assertion:repetition:views:0@sha256:83b9d4de80e715a95df349eb98f3f8b2ee8824fde4090b7a86ba3c20b67948c4"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "In the bit-flip convention, X on every site commutes with all parities and is not a stabilizer, while Z on any one site is its conjugate logical. Their roles exchange in the phase-flip convention. This normalizer calculation exposes both the growing protected-sector distance and the weight-one logical that fixes the full quantum distance.",
+          "origin": {
+            "converter": "constructor.logical_supports + symplectic normalizer checks",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "gottesman1997stabilizer"
+          ],
+          "rung": "R1",
+          "type": "normalizer-asymmetry"
+        },
+        "evidence_id": "atlas-evidence:repetition:views:1@f5f7e713767ea53b3bd8914e22e4b79712b570284d5b74b0d206cc5ea8f0ddbc",
+        "field": "views",
+        "id": "atlas-assertion:repetition:views:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/views/1",
+        "source_sha256": "f5f7e713767ea53b3bd8914e22e4b79712b570284d5b74b0d206cc5ea8f0ddbc",
+        "version_id": "atlas-assertion:repetition:views:1@sha256:f5f7e713767ea53b3bd8914e22e4b79712b570284d5b74b0d206cc5ea8f0ddbc"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "A connected string of protected-sector flips changes only the parities at its endpoints. Interior flips cancel from the syndrome because every interior check sees two changed qubits. Decoding therefore reconstructs a chain with the observed boundary, not the unknowable microscopic error itself.",
+          "origin": {
+            "converter": "open-chain parity incidence over F_2",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "chen2021repetitive"
+          ],
+          "rung": "R2",
+          "type": "domain-wall-boundary"
+        },
+        "evidence_id": "atlas-evidence:repetition:views:2@8a9cabd8d1995db3422e9e5607a1833e4a53c99d5c69a62b0770c400e19d23f4",
+        "field": "views",
+        "id": "atlas-assertion:repetition:views:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/views/2",
+        "source_sha256": "8a9cabd8d1995db3422e9e5607a1833e4a53c99d5c69a62b0770c400e19d23f4",
+        "version_id": "atlas-assertion:repetition:views:2@sha256:8a9cabd8d1995db3422e9e5607a1833e4a53c99d5c69a62b0770c400e19d23f4"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Repeating the parity measurements adds a time direction. Differences between neighboring syndrome rounds become detection events, and a data fault and a measurement fault occupy differently oriented edges of a planar spacetime graph. Majority vote on the final data is therefore not a decoder for the circuit-level history.",
+          "origin": {
+            "kind": "curated",
+            "ref": "kelly2015preservation"
+          },
+          "refs": [
+            "kelly2015preservation",
+            "chen2021repetitive",
+            "cao2025exactrepetition"
+          ],
+          "rung": "R3",
+          "type": "spacetime-detection-graph"
+        },
+        "evidence_id": "atlas-evidence:repetition:views:3@529ff2141ce82f9c4aeddd33d51ece3776674ae02cb00388100c2f48a4364cec",
+        "field": "views",
+        "id": "atlas-assertion:repetition:views:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/views/3",
+        "source_sha256": "529ff2141ce82f9c4aeddd33d51ece3776674ae02cb00388100c2f48a4364cec",
+        "version_id": "atlas-assertion:repetition:views:3@sha256:529ff2141ce82f9c4aeddd33d51ece3776674ae02cb00388100c2f48a4364cec"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:quantum_repetition#collection",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Under a specified stochastic noise model, candidate error histories can be written as spin configurations and logical decoding compares their partition functions. This statistical-mechanical dictionary belongs to the decoder and noise model; it is not a second stabilizer family.",
+          "origin": {
+            "kind": "curated",
+            "ref": "cao2025exactrepetition"
+          },
+          "refs": [
+            "cao2025exactrepetition",
+            "chen2025nishimori"
+          ],
+          "rung": "R5",
+          "type": "ising-inference"
+        },
+        "evidence_id": "atlas-evidence:repetition:views:4@f283f42157d76d1ef4c31138a4949d3d05be3154d52547db442d1e59456b89ed",
+        "field": "views",
+        "id": "atlas-assertion:repetition:views:4",
+        "index": 4,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "repetition/card.yaml#/views/4",
+        "source_sha256": "f283f42157d76d1ef4c31138a4949d3d05be3154d52547db442d1e59456b89ed",
+        "version_id": "atlas-assertion:repetition:views:4@sha256:f283f42157d76d1ef4c31138a4949d3d05be3154d52547db442d1e59456b89ed"
+      }
+    ]
+  },
+  "source": {
+    "collection": "atlas",
+    "encoding": "utf-8",
+    "entry_id": "repetition",
+    "path": "atlas/repetition/card.yaml",
+    "sha256": "d87e55ea617e374085f5f37bd51ebe2aa429febc1ba05b58fc5a736a225a84e5",
+    "text": "id: repetition\nkind: family\nidentity:\n  canonical_name: \"Quantum repetition code\"\n  variant: \"finite open chain; bit-flip and phase-flip basis conventions\"\n  aliases:\n    - \"bit-flip code\"\n    - \"phase-flip code\"\n    - \"quantum parity chain\"\npresentation:\n  orienting_view: {status: available, kind: lattice}\n  guided_tour: {status: available}\neczoo:\n  status: mapped\n  zoo_id: quantum_repetition\n  classification: exact-family\n  source:\n    repository_url: https://github.com/errorcorrectionzoo/eczoo_data\n    commit: b2437d9e2dc09284e04c66ef72ee81b7ed7bd129\n    retrieved_on: \"2026-08-05\"\n    path: codes/quantum/qubits/small_distance/quantum_repetition.yml\n    sha256: a260fd01656c9ec8cde90998cbea083a340350d8d6b032a49acfb53b1ef3901d\n    page_url: https://errorcorrectionzoo.org/c/quantum_repetition\n    blob_url: https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/small_distance/quantum_repetition.yml\ndescription: >-\n  A one-dimensional CSS stabilizer family whose adjacent-pair checks constrain\n  an open chain to a two-dimensional, cat-like code space. In the bit-flip\n  convention, Z_i Z_{i+1} checks turn X errors into domain-wall endpoints;\n  global Hadamard conjugation exchanges X and Z to give the phase-flip\n  convention. The protected logical string spans the chain, but its conjugate\n  has a one-qubit representative, so the ordinary Pauli distance is one: this\n  is a controlled memory for one biased Pauli sector, not protection against\n  arbitrary Pauli noise.\nviews:\n  - rung: R1\n    type: parity-chain-stabilizer\n    description: >-\n      The open-chain incidence matrix has one row for each neighboring pair.\n      Reading it as Z checks diagnoses bit flips; reading it as X checks\n      diagnoses phase flips. The constructor uses the same binary matrix in\n      both cases, so the basis label changes the protected sector without\n      changing the chain geometry.\n    origin: {kind: canonical}\n    refs: [gottesman1997stabilizer, chen2021repetitive]\n  - rung: R1\n    type: normalizer-asymmetry\n    description: >-\n      In the bit-flip convention, X on every site commutes with all parities\n      and is not a stabilizer, while Z on any one site is its conjugate logical.\n      Their roles exchange in the phase-flip convention. This normalizer\n      calculation exposes both the growing protected-sector distance and the\n      weight-one logical that fixes the full quantum distance.\n    origin:\n      kind: derived\n      converter: \"constructor.logical_supports + symplectic normalizer checks\"\n      version: \"v1\"\n    refs: [gottesman1997stabilizer]\n  - rung: R2\n    type: domain-wall-boundary\n    description: >-\n      A connected string of protected-sector flips changes only the parities\n      at its endpoints. Interior flips cancel from the syndrome because every\n      interior check sees two changed qubits. Decoding therefore reconstructs\n      a chain with the observed boundary, not the unknowable microscopic error\n      itself.\n    origin:\n      kind: derived\n      converter: \"open-chain parity incidence over F_2\"\n      version: \"v1\"\n    refs: [chen2021repetitive]\n  - rung: R3\n    type: spacetime-detection-graph\n    description: >-\n      Repeating the parity measurements adds a time direction. Differences\n      between neighboring syndrome rounds become detection events, and a data\n      fault and a measurement fault occupy differently oriented edges of a\n      planar spacetime graph. Majority vote on the final data is therefore not\n      a decoder for the circuit-level history.\n    origin: {kind: curated, ref: kelly2015preservation}\n    refs: [kelly2015preservation, chen2021repetitive, cao2025exactrepetition]\n  - rung: R5\n    type: ising-inference\n    description: >-\n      Under a specified stochastic noise model, candidate error histories can\n      be written as spin configurations and logical decoding compares their\n      partition functions. This statistical-mechanical dictionary belongs to\n      the decoder and noise model; it is not a second stabilizer family.\n    origin: {kind: curated, ref: cao2025exactrepetition}\n    refs: [cao2025exactrepetition, chen2025nishimori]\ncategories:\n  - {id: css, origin: {kind: verified}}\n  - {id: textbook, origin: {kind: curated, ref: gottesman1997stabilizer}}\nrefs:\n  - shor1995scheme\n  - gottesman1997stabilizer\n  - kelly2015preservation\n  - schindler2011repetitive\n  - chen2021repetitive\n  - takeda2022silicon\n  - vanriggelen2022phaseflip\n  - cao2025exactrepetition\n  - besedin2025repetition\n  - chen2025nishimori\nparams:\n  L: \"Number of data qubits in the finite open chain; integer L >= 2.\"\n  basis: >-\n    Protected-sector convention: 'bit-flip' uses neighboring ZZ checks and\n    'phase-flip' uses neighboring XX checks.\nvisual_instance: bit_L5\ntier: T2\nfit:\n  platforms:\n    - superconducting-linear-array\n    - trapped-ion-small-register\n    - semiconductor-spin-array\n  tasks:\n    - biased-noise-memory\n    - syndrome-extraction-benchmark\n    - decoder-calibration\n    - logical-parity-operations\ndecoders:\n  - id: lookup-table\n    status: standard\n    noise: >-\n      finite one-shot chain with independent protected-sector data flips,\n      perfect final data readout, and no measurement faults\n    notes: >-\n      Maximum likelihood reduces to majority inference for the symmetric\n      independent model. Calling the rule “majority vote” is not enough to\n      extend it to repeated noisy syndrome extraction: that setting has a\n      different observation object and fault equivalence.\n    refs: [gottesman1997stabilizer, chen2021repetitive]\n  - id: mwpm\n    status: standard\n    noise: >-\n      repeated projective parity rounds with stochastic data and measurement\n      faults represented by a calibrated planar spacetime detection graph\n    notes: >-\n      Matching pairs detection events using edge weights derived from the\n      admitted circuit model. Leakage, long-range correlations, and ambiguous\n      multi-fault mechanisms require graph augmentation or a different\n      decoder; no threshold is transferred to an unspecified circuit here.\n    refs: [kelly2015preservation, chen2021repetitive]\n  - id: tensor-network-mld\n    status: research-grade\n    noise: >-\n      planar circuit-level repetition model whose logical sectors admit exact\n      partition-function evaluation\n    notes: >-\n      Exact maximum-likelihood decoding retains circuit correlations that an\n      independently weighted matching graph can discard. Its exactness is\n      scoped to the planar model and boundary conditions in the cited work,\n      not to arbitrary leakage or correlated hardware noise.\n    refs: [cao2025exactrepetition]\nrealizations:\n  - platform: \"superconducting linear parity-check arrays\"\n    status: demonstrated\n    description: >-\n      Repeated stabilizer measurements were decoded from complete syndrome\n      histories, and later increasing-chain experiments separately tested\n      bit-flip and phase-flip suppression. These are one-sector, protocol- and\n      decoder-specific results rather than arbitrary-state quantum memories.\n    refs: [kelly2015preservation, chen2021repetitive]\n  - platform: \"trapped-ion repeated-correction register\"\n    status: demonstrated\n    description: >-\n      Repeated correction cycles were implemented on a small ion register.\n      The demonstration establishes closed protocol repetition at fixed size;\n      it does not by itself supply a growing-family threshold.\n    refs: [schindler2011repetitive]\n  - platform: \"semiconductor spin-qubit registers\"\n    status: demonstrated\n    description: >-\n      Small spin-qubit blocks demonstrated bit-flip correction and a\n      phase-flip-code implementation. Their control, readout, and noise-bias\n      assumptions remain part of the realization claim.\n    refs: [takeda2022silicon, vanriggelen2022phaseflip]\n  - platform: \"split surface-code superconducting layout\"\n    status: demonstrated\n    description: >-\n      A surface-code patch was split into two distance-three repetition blocks\n      and used for a joint logical operation. This demonstrates the\n      merge/split protocol and its decoding stack, not an operation native to\n      an isolated chain with no ancillary geometry.\n    refs: [besedin2025repetition]\nrelations:\n  - type: switchable_with\n    target: surface\n    how: >-\n      Code deformation can split a suitable surface-code patch into two\n      repetition blocks and later use their shared layout for joint parity\n      processing. The finite boundary geometry, syndrome rounds, and decoder\n      are part of the switch; an isolated chain is not identical to a surface\n      code.\n    refs: [besedin2025repetition]\noperations:\n  - gate: \"protected logical Pauli string\"\n    mechanism: transversal\n    level: \"Pauli\"\n    cost: >-\n      one parallel physical-Pauli layer on all L data qubits; X in the\n      bit-flip convention and Z in the phase-flip convention\n    origin:\n      kind: verified\n      method: \"constructor.logical_supports and symplectic normalizer checks\"\n  - gate: \"CNOT between aligned blocks in the same basis convention\"\n    mechanism: transversal\n    level: \"Clifford\"\n    cost: >-\n      one pairwise physical-CNOT layer between corresponding sites; routing,\n      syndrome extraction, and correlated recovery remain additional\n    origin:\n      kind: verified\n      method: \"binary conjugation of both blocks' parity checks and logical pair\"\n  - gate: \"global Hadamard basis exchange\"\n    mechanism: switching\n    level: \"Clifford basis change\"\n    cost: >-\n      one physical-H layer on every data qubit, exchanging neighboring ZZ and\n      XX checks together with the protected and unprotected Pauli sectors\n    origin:\n      kind: verified\n      method: \"H X H = Z and H Z H = X on every constructor stabilizer\"\n  - gate: \"joint logical parity between split repetition blocks\"\n    mechanism: surgery\n    level: \"measurement-based Clifford operation\"\n    cost: >-\n      a surface-code-derived coupling region, merge/split syndrome rounds,\n      ancilla measurements, correlated decoding, and feed-forward\n    origin: {kind: claimed, ref: besedin2025repetition}\n",
+    "version": "qec-atlas-card-v1"
+  },
+  "source_binding": {
+    "binding_state": "clean",
+    "legacy_source": {
+      "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+      "continuity": "same-path-same-bytes",
+      "path": "codes/quantum/qubits/small_distance/quantum_repetition.yml",
+      "sha256": "a260fd01656c9ec8cde90998cbea083a340350d8d6b032a49acfb53b1ef3901d",
+      "zoo_id": "quantum_repetition"
+    },
+    "source_commit": "5c11f03d77895fe46564fe792288304fe4b6a998",
+    "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:quantum_repetition",
+    "source_path": "codes/quantum/qubits/small_distance/quantum_repetition.yml",
+    "source_sha256": "a260fd01656c9ec8cde90998cbea083a340350d8d6b032a49acfb53b1ef3901d",
+    "t206_entity_ids": [
+      "eczoo-entity:quantum_repetition#collection"
+    ],
+    "target_denotation_entity_ids": [
+      "eczoo-entity:quantum_repetition#collection"
+    ],
+    "target_disposition": "atomic"
+  },
+  "target_version": "entry-ontology-v2"
+}
