@@ -1,0 +1,29 @@
+- label: bit_L3
+  params: {L: 3, basis: bit-flip}
+  claims:
+    - {property: n, value: 3, origin: {kind: verified}}
+    - {property: k, value: 1, origin: {kind: verified}}
+    - {property: d, exact: 1, origin: {kind: verified}}
+    - {property: d_X, value: 3, origin: {kind: claimed, ref: gottesman1997stabilizer}}
+    - {property: d_Z, value: 1, origin: {kind: claimed, ref: gottesman1997stabilizer}}
+    - {property: css, value: true, origin: {kind: verified}}
+
+- label: bit_L5
+  params: {L: 5, basis: bit-flip}
+  claims:
+    - {property: n, value: 5, origin: {kind: verified}}
+    - {property: k, value: 1, origin: {kind: verified}}
+    - {property: d, exact: 1, origin: {kind: verified}}
+    - {property: d_X, value: 5, origin: {kind: claimed, ref: gottesman1997stabilizer}}
+    - {property: d_Z, value: 1, origin: {kind: claimed, ref: gottesman1997stabilizer}}
+    - {property: css, value: true, origin: {kind: verified}}
+
+- label: phase_L5
+  params: {L: 5, basis: phase-flip}
+  claims:
+    - {property: n, value: 5, origin: {kind: verified}}
+    - {property: k, value: 1, origin: {kind: verified}}
+    - {property: d, exact: 1, origin: {kind: verified}}
+    - {property: d_X, value: 1, origin: {kind: claimed, ref: gottesman1997stabilizer}}
+    - {property: d_Z, value: 5, origin: {kind: claimed, ref: gottesman1997stabilizer}}
+    - {property: css, value: true, origin: {kind: verified}}
