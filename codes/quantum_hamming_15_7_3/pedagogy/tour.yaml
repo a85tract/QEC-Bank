@@ -1,0 +1,61 @@
+version: 1
+title: "Quantum Hamming: syndromes as addresses, then gauge out six logicals"
+subtitle: "Read the nonzero four-bit columns, decode one Pauli error, and verify why the Reed–Muller block is a stricter code."
+lattices:
+  main: {entry: quantum_hamming_15_7_3, label: "[[15,7,3]] stabilizer incidence"}
+item_notes:
+  main:
+    incidence:
+      "0":
+        label: "Most-significant coordinate X check"
+        explanation: "This row touches labels 1000 through 1111."
+      "3":
+        label: "Least-significant coordinate X check"
+        explanation: "This row touches precisely the odd four-bit labels."
+      "4":
+        label: "Most-significant coordinate Z check"
+        explanation: "Its support matches X check 0, but its Pauli type is Z."
+      "7":
+        label: "Least-significant coordinate Z check"
+        explanation: "Its support matches X check 3 and supplies the X-error syndrome's low bit."
+steps:
+  - title: "Use every nonzero four-bit column"
+    narrative: "The fifteen nodes are 0001 through 1111; 0000 is omitted. The circular placement is only an incidence layout. The binary labels, not planar distance, define the code."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "constructor.NONZERO_VECTORS"}
+    refs: [steane1996simple]
+  - title: "Read an X check as one coordinate function"
+    narrative: "The first X stabilizer evaluates the most-significant bit on every label, so it touches exactly 1000 through 1111. The next three X rows evaluate the remaining bit positions."
+    state: {lattice: main, mode: incidence, filter: X, highlight: 0}
+    origin: {kind: verified, method: "constructor.HAMMING_CHECKS[0]"}
+    refs: [steane1996simple]
+  - title: "Duplicate the row space in the Z sector"
+    narrative: "The first Z check has the same support as the first X check. Every row has even weight and every pair of distinct rows overlaps evenly, so all eight CSS generators commute."
+    state: {lattice: main, mode: incidence, filter: Z, highlight: 4}
+    origin: {kind: verified, method: "CheckMatrix.from_css(HAMMING_CHECKS, HAMMING_CHECKS).validate"}
+    refs: [calderbank1996good, steane1996simple]
+  - title: "Turn a syndrome into an address"
+    narrative: "For a single X error, the four Z-check outcomes reproduce the column at that qubit. Since the columns are all nonzero and distinct, the syndrome names one location. Exchange X and Z for a phase error; a Y error appears in both sectors."
+    state: {lattice: main, mode: incidence, filter: Z, highlight: 7}
+    origin: {kind: verified, method: "unique nonzero columns of constructor.HAMMING_CHECKS"}
+    refs: [gottesman1997stabilizer]
+  - title: "Count the protected quotient"
+    narrative: "The four X rows and four Z rows are independent, so stabilizer rank eight on fifteen qubits leaves seven logical qubits. Exact CSS enumeration then finds weight three as the first nontrivial normalizer representative."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "qeclib.gf2.rank + qeclib.distance.exact_distance"}
+    refs: [steane1996simple, gottesman1997stabilizer]
+  - title: "Gauge out six logical degrees of freedom"
+    narrative: "Keep the same four X checks, but extend the four Hamming Z checks to the ten-dimensional space orthogonal to the coordinate rows and the all-one row. Exactly six independent Z constraints are added. The resulting fourteen-generator row space is the repository's [[15,1,3]] Reed–Muller block, not an alternative drawing of this code."
+    state: {lattice: main, mode: incidence, filter: Z}
+    origin: {kind: verified, method: "constructor.reed_muller_gauge_out_witness + target row-space comparison"}
+    refs: [steane1996simple, steane1996quantumrm]
+  - title: "Audit the word Hamming"
+    narrative: "The single-error sphere occupies 2^7(1+3·15)=5888 dimensions inside a 2^15=32768-dimensional physical space. The code therefore does not saturate the nondegenerate quantum Hamming bound; its name comes from the classical Hamming matrix."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "instance n/k/d + single-error sphere arithmetic"}
+    refs: [gottesman1997stabilizer]
+  - title: "Interrogate the lookup table"
+    narrative: "Leave the tour in free exploration. Pick a four-bit node label, predict which four X and four Z checks touch it, then verify the spokes. Finally ask which facts came from the constructor and which operation claims still require their cited protocol."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "constructor-derived-scene-v2"}
+    refs: [steane1996simple, grassl2013automorphisms]

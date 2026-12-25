@@ -1,0 +1,1185 @@
+{
+  "assertions": [
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Duplicating the four binary Hamming rows into X and Z sectors gives eight commuting symplectic generators. This executable matrix fixes qubit and syndrome ordering for rank, centralizer, and exact-distance calculations.",
+        "origin": {
+          "converter": "quantum_hamming_15_7_3.build -> CheckMatrix.from_css",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "steane1996simple",
+          "calderbank1996good"
+        ],
+        "rung": "R1",
+        "type": "symplectic-css-checks"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:0@21b708f905a15483cf227b25ca1758cc2a88b490dc80ad76295b7972b3b59bf9",
+      "field": "views",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:views:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/0",
+      "source_sha256": "21b708f905a15483cf227b25ca1758cc2a88b490dc80ad76295b7972b3b59bf9",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:0@sha256:21b708f905a15483cf227b25ca1758cc2a88b490dc80ad76295b7972b3b59bf9"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "Order the columns as 0001, 0010, ..., 1111. Every nonzero four-bit syndrome is therefore the address of exactly one physical qubit. The four coordinate rows are mutually orthogonal over F_2, so duplicating them as X and Z checks produces a commuting CSS presentation.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "steane1996simple",
+          "calderbank1996good"
+        ],
+        "rung": "R2",
+        "type": "hamming-column-css"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:1@b68c44042040153b5c3d9404b818648ff8ec58f5d24815f787995ccba00c07ab",
+      "field": "views",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:views:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/1",
+      "source_sha256": "b68c44042040153b5c3d9404b818648ff8ec58f5d24815f787995ccba00c07ab",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:1@sha256:b68c44042040153b5c3d9404b818648ff8ec58f5d24815f787995ccba00c07ab"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "A single X error anticommutes with the Z checks in the column named by its location, and a single Z error gives the same address in the X syndrome. A Y error activates both sectors. Thus the classical Hamming lookup rule survives intact, once for each Pauli component.",
+        "origin": {
+          "converter": "constructor.HAMMING_CHECKS column lookup",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "gottesman1997stabilizer"
+        ],
+        "rung": "R5",
+        "type": "syndrome-address"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:2@3d5c89be0fbca23ab52d180fd26a4b2d3db04dac9d26e4bfc4a0a02dfbd05828",
+      "field": "views",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:views:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/2",
+      "source_sha256": "3d5c89be0fbca23ab52d180fd26a4b2d3db04dac9d26e4bfc4a0a02dfbd05828",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:2@sha256:3d5c89be0fbca23ab52d180fd26a4b2d3db04dac9d26e4bfc4a0a02dfbd05828"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The [[15,7,3]] stabilizer is a strict subgroup of the repository's [[15,1,3]] quantum Reed–Muller stabilizer in the shared nonzero-vector qubit order. Their four X checks agree. The Hamming Z row space sits inside the Reed–Muller Z row space, whose six additional independent rows fix six Hamming logical Z values and leave one protected qubit.",
+        "origin": {
+          "converter": "constructor.reed_muller_gauge_out_witness + qeclib.gf2.rank",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "steane1996simple",
+          "steane1996quantumrm"
+        ],
+        "rung": "R1",
+        "type": "stabilizer-containment"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:3@c01e747b531e0734515719b9d06121b6fa359914b840b31b76223f148330419b",
+      "field": "views",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:views:3",
+      "index": 3,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/3",
+      "source_sha256": "c01e747b531e0734515719b9d06121b6fa359914b840b31b76223f148330419b",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:3@sha256:c01e747b531e0734515719b9d06121b6fa359914b840b31b76223f148330419b"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "GL(4,2) acts on the fifteen nonzero column labels. Each invertible linear relabeling preserves the Hamming row space, hence gives a physical coordinate permutation that preserves the stabilizer. Its logical action must still be reduced in the fourteen-dimensional logical symplectic quotient; it is not merely a relabeling of seven named logical qubits.",
+        "origin": {
+          "kind": "curated",
+          "ref": "grassl2013automorphisms"
+        },
+        "refs": [
+          "grassl2013automorphisms"
+        ],
+        "rung": "R5",
+        "type": "finite-geometry-automorphisms"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:4@99068fad6da9676637b6c2fc23bf29a2c1e342d94b9a548132cc0bb5f2797938",
+      "field": "views",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:views:4",
+      "index": 4,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/4",
+      "source_sha256": "99068fad6da9676637b6c2fc23bf29a2c1e342d94b9a548132cc0bb5f2797938",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:4@sha256:99068fad6da9676637b6c2fc23bf29a2c1e342d94b9a548132cc0bb5f2797938"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "description": "The word “Hamming” refers to the inherited classical parity-check construction, not saturation of the nondegenerate quantum Hamming bound. The constructor-derived n, k, and distance leave unused syndrome space after all single-qubit Pauli errors are counted.",
+        "origin": {
+          "converter": "instance claims + single-error sphere count",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "gottesman1997stabilizer"
+        ],
+        "rung": "R5",
+        "type": "hamming-bound-audit"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:5@22376067bb4b3168179abae849050b2d0b3f26891d3a9544a0e4a81900252974",
+      "field": "views",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:views:5",
+      "index": 5,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/5",
+      "source_sha256": "22376067bb4b3168179abae849050b2d0b3f26891d3a9544a0e4a81900252974",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:5@sha256:22376067bb4b3168179abae849050b2d0b3f26891d3a9544a0e4a81900252974"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "small-code",
+        "origin": {
+          "kind": "curated",
+          "ref": "steane1996simple"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:categories:0@2ca75d3a9f7372bb9b68660e5f9e039d07710e19a48f1a5c210453867cfd5f2a",
+      "field": "categories",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:categories:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/categories/0",
+      "source_sha256": "2ca75d3a9f7372bb9b68660e5f9e039d07710e19a48f1a5c210453867cfd5f2a",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:categories:0@sha256:2ca75d3a9f7372bb9b68660e5f9e039d07710e19a48f1a5c210453867cfd5f2a"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:categories:1@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "field": "categories",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:categories:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/categories/1",
+      "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:categories:1@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "id": "lookup-table",
+        "noise": "one fixed block under a single physical-qubit Pauli error with perfect X- and Z-stabilizer syndromes",
+        "notes": "Read each nonzero four-bit syndrome as one of the fifteen Hamming columns. The Z-check syndrome locates an X component, the X-check syndrome locates a Z component, and simultaneous addresses identify a Y error. This exact finite rule is not a threshold claim; noisy extraction and concatenation require a circuit- or hierarchy-specific decoder.",
+        "refs": [
+          "gottesman1997stabilizer",
+          "steane1996simple"
+        ],
+        "status": "standard"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:decoders:0@504739818ea2853fb199be18037f264400300765dc087306ed550c36838fd7da",
+      "field": "decoders",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:decoders:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/decoders/0",
+      "source_sha256": "504739818ea2853fb199be18037f264400300765dc087306ed550c36838fd7da",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:decoders:0@sha256:504739818ea2853fb199be18037f264400300765dc087306ed550c36838fd7da"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one layer of fifteen pairwise physical CNOTs; the pairing of the seven logical control-target pairs depends on the declared logical basis, and routing plus syndrome extraction are additional",
+        "gate": "CNOT between aligned blocks",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "gottesman1997stabilizer"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:operations:0@0e85126208ca2bb779ae14d7da5d1e9d4ca9fd07987374f65ab23dff3291bc48",
+      "field": "operations",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:operations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/operations/0",
+      "source_sha256": "0e85126208ca2bb779ae14d7da5d1e9d4ca9fd07987374f65ab23dff3291bc48",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:operations:0@sha256:0e85126208ca2bb779ae14d7da5d1e9d4ca9fd07987374f65ab23dff3291bc48"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "one physical permutation of the fifteen nonzero-vector coordinates; hardware routing is additional and the induced seven-qubit symplectic action must be tracked in a chosen logical basis",
+        "gate": "logical Clifford transformations induced by GL(4,2)",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "grassl2013automorphisms"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:operations:1@9e0f99ff369b6ea5796e4fa13d9e8a8e559e403c6359302b03f8d670b9fbda47",
+      "field": "operations",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:operations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/operations/1",
+      "source_sha256": "9e0f99ff369b6ea5796e4fa13d9e8a8e559e403c6359302b03f8d670b9fbda47",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:operations:1@sha256:9e0f99ff369b6ea5796e4fa13d9e8a8e559e403c6359302b03f8d670b9fbda47"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "cost": "measure six independent Z-type normalizer constraints and condition the Pauli frame on their outcomes; only the selected remaining logical qubit is preserved",
+        "gate": "gauge-out to the [[15,1,3]] quantum Reed–Muller block",
+        "level": "code conversion with logical-dimension reduction",
+        "mechanism": "gauge-fixing",
+        "origin": {
+          "kind": "verified"
+        }
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:operations:2@32a5ac79af8e6e59b92132690e13c3f3dbb06045d373d53b99c057f8b3c9ce65",
+      "field": "operations",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:operations:2",
+      "index": 2,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/operations/2",
+      "source_sha256": "32a5ac79af8e6e59b92132690e13c3f3dbb06045d373d53b99c057f8b3c9ce65",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:operations:2@sha256:32a5ac79af8e6e59b92132690e13c3f3dbb06045d373d53b99c057f8b3c9ce65"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "This fixed block is the four-coordinate member of the binary CSS quantum Hamming construction. The relation records that family specialization without replacing this EC-Zoo-mapped fixed-block identity by the variable-length family.",
+        "refs": [
+          "steane1996simple",
+          "calderbank1996good"
+        ],
+        "target": "quantum_hamming_css",
+        "type": "special_case_of"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:relations:0@89c479e1a5831db6c7c6fd642802ca908b0743d771b3c1ae71832c9a6a02fc90",
+      "field": "relations",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:relations:0",
+      "index": 0,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/relations/0",
+      "source_sha256": "89c479e1a5831db6c7c6fd642802ca908b0743d771b3c1ae71832c9a6a02fc90",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:relations:0@sha256:89c479e1a5831db6c7c6fd642802ca908b0743d771b3c1ae71832c9a6a02fc90"
+    },
+    {
+      "applies_to": {
+        "id": "eczoo-entity:stab_15_7_3#object",
+        "kind": "entity"
+      },
+      "content": {
+        "how": "In the shared ordering of the fifteen nonzero four-bit labels, retain the four Hamming X checks and enlarge the four-dimensional Hamming Z row space to the ten-dimensional orthogonal complement of the coordinate rows plus the all-one row. The six added commuting Z constraints fix six Hamming logical degrees of freedom, changing k from seven to one. The entry regression verifies both row-space containment and the target constructor, so the two blocks are related by gauge-out rather than identified as alternative presentations.",
+        "refs": [
+          "steane1996simple",
+          "steane1996quantumrm"
+        ],
+        "target": "quantum_reed_muller_15",
+        "type": "gauge_fixes_to"
+      },
+      "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:relations:1@e4c886979b42a602c066cd84e5bbc8dd193ae6c1bba6f8dd76c1a05e4d300ed8",
+      "field": "relations",
+      "id": "atlas-assertion:quantum_hamming_15_7_3:relations:1",
+      "index": 1,
+      "legacy_scope": "subject",
+      "migration_action": "materialize-explicit-scope",
+      "source_locator": "quantum_hamming_15_7_3/card.yaml#/relations/1",
+      "source_sha256": "e4c886979b42a602c066cd84e5bbc8dd193ae6c1bba6f8dd76c1a05e4d300ed8",
+      "version_id": "atlas-assertion:quantum_hamming_15_7_3:relations:1@sha256:e4c886979b42a602c066cd84e5bbc8dd193ae6c1bba6f8dd76c1a05e4d300ed8"
+    }
+  ],
+  "compatibility_projection": {
+    "status": "exact",
+    "value": "code"
+  },
+  "completion_scopes": [
+    {
+      "authority": "existing Atlas completion evidence",
+      "entity_id": "eczoo-entity:stab_15_7_3#object",
+      "status": "preserved",
+      "tier": "T2"
+    }
+  ],
+  "decision_class": "exact-clean",
+  "entities": [
+    {
+      "collection_semantics": [],
+      "form": "object",
+      "id": "eczoo-entity:stab_15_7_3#object",
+      "lineage": {
+        "action": "carried-forward",
+        "previous_version_ids": [
+          "eczoo-entity:stab_15_7_3#object@qec-atlas-eczoo-ontology-v1"
+        ],
+        "superseded_by_entity_ids": [],
+        "supersedes_entity_ids": []
+      },
+      "ontology_version": "qec-atlas-eczoo-ontology-v2",
+      "projection": {
+        "status": "exact",
+        "value": "code"
+      },
+      "provenance": {
+        "authority": "T206+C1-C7",
+        "evidence_locators": [
+          "atlas:atlas/quantum_hamming_15_7_3/card.yaml#/identity",
+          "atlas:atlas/quantum_hamming_15_7_3/card.yaml#/eczoo/zoo_id",
+          "t205:docs/lit/quantum_hamming_15_7_3/quantum_hamming_15_7_3-eczoo-intake.md",
+          "t206:codes/quantum/qubits/small_distance/small/15/stab_15_7_3.yml",
+          "owner:docs/design-references/2026-08-29-t207-atlas-eczoo-crosswalk-v1-owner-decision.md"
+        ]
+      },
+      "scope_boundary": "Carried forward from the accepted T206 denotation.",
+      "source_node_ids": [
+        "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:stab_15_7_3"
+      ],
+      "status": "active",
+      "subject_role": "code",
+      "version_id": "eczoo-entity:stab_15_7_3#object@qec-atlas-eczoo-ontology-v2"
+    }
+  ],
+  "formalization": {
+    "constructor_relation": "exact-representation",
+    "coverage": "exact",
+    "domain": "singleton",
+    "formal_ir_v2": {
+      "bridge": "exact-v1-finite-payload-envelope-v1",
+      "expected_payload_comparison": "byte-and-semantic-identical",
+      "replay_required": true,
+      "schema": "qec-atlas-formal-ir-v2",
+      "target_path": "computed/formal_ir/atlas-formal-ir-v2.jsonl"
+    },
+    "id": "atlas-formalization:quantum_hamming_15_7_3",
+    "instance_role": "representative",
+    "instances": [
+      {
+        "expected_comparison": "byte-and-semantic-identical",
+        "formal_ir_v1": {
+          "entry_record_sha256": "d20fe7ecc404d0d7d92ef70c64a84d8a99747f79e4a160563127a18b3808212f",
+          "payload_sha256": "2c815af934d5d41a1a568fe68dd867c3bbf79cb5031bf0a696353b778230e6ae",
+          "semantic_hash": "8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f"
+        },
+        "id": "atlas-instance:quantum_hamming_15_7_3:n15",
+        "label": "n15",
+        "lean_v1": {
+          "branch": "css-chain",
+          "certificate_ids": [
+            "certificate:8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f:small-exact-distance-enumeration:173c8abc7242a0ae71ecc82d27f80110f82a53cc11617852e1ec5c86d25d22dc@1",
+            "certificate:8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f:structural-validity:1cb1379fec9b24ecc1408aea1a131726ef97c5c56653972554c2dc55a88f6f12@1"
+          ],
+          "instance_record_sha256": "488b261b64a46559e1c26ff1b679701bf8662ef54c820e2485a253676c72ae25",
+          "lean_report_sha256": "89641dc0e0436a0d421ae32593d01df25f8a77b243cbf087fa699f6c94b44cfe",
+          "semantic_hash": "8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f"
+        },
+        "source_binding_status": "clean",
+        "source_sha256": "a169a70522d253a8f9e9ea8cbf37b0fd4c2fa7cdecf6e759dddeefb90f9996b1",
+        "v2_envelope_id": "formal-ir-v2:quantum_hamming_15_7_3:n15"
+      }
+    ],
+    "lean": {
+      "checker": "qec-atlas-lean-complete-v1",
+      "checker_semantics": "unchanged",
+      "envelope_only_change": true,
+      "expected_instances": 1,
+      "replay_required": true,
+      "target_path": "computed/lean_proofs/complete-v2/certificate-set.json"
+    },
+    "scope_status": "clean",
+    "target_entity_id": "eczoo-entity:stab_15_7_3#object"
+  },
+  "hold": {
+    "clean_coverage": true,
+    "ids": [],
+    "migration_blocking": false,
+    "state": "none"
+  },
+  "id": "quantum_hamming_15_7_3",
+  "identities": {
+    "assertion_ids": [
+      "atlas-assertion:quantum_hamming_15_7_3:views:0",
+      "atlas-assertion:quantum_hamming_15_7_3:views:1",
+      "atlas-assertion:quantum_hamming_15_7_3:views:2",
+      "atlas-assertion:quantum_hamming_15_7_3:views:3",
+      "atlas-assertion:quantum_hamming_15_7_3:views:4",
+      "atlas-assertion:quantum_hamming_15_7_3:views:5",
+      "atlas-assertion:quantum_hamming_15_7_3:categories:0",
+      "atlas-assertion:quantum_hamming_15_7_3:categories:1",
+      "atlas-assertion:quantum_hamming_15_7_3:decoders:0",
+      "atlas-assertion:quantum_hamming_15_7_3:operations:0",
+      "atlas-assertion:quantum_hamming_15_7_3:operations:1",
+      "atlas-assertion:quantum_hamming_15_7_3:operations:2",
+      "atlas-assertion:quantum_hamming_15_7_3:relations:0",
+      "atlas-assertion:quantum_hamming_15_7_3:relations:1"
+    ],
+    "entity_ids": [
+      "eczoo-entity:stab_15_7_3#object"
+    ],
+    "evidence_ids": [
+      "atlas-evidence:quantum_hamming_15_7_3:views:0@21b708f905a15483cf227b25ca1758cc2a88b490dc80ad76295b7972b3b59bf9",
+      "atlas-evidence:quantum_hamming_15_7_3:views:1@b68c44042040153b5c3d9404b818648ff8ec58f5d24815f787995ccba00c07ab",
+      "atlas-evidence:quantum_hamming_15_7_3:views:2@3d5c89be0fbca23ab52d180fd26a4b2d3db04dac9d26e4bfc4a0a02dfbd05828",
+      "atlas-evidence:quantum_hamming_15_7_3:views:3@c01e747b531e0734515719b9d06121b6fa359914b840b31b76223f148330419b",
+      "atlas-evidence:quantum_hamming_15_7_3:views:4@99068fad6da9676637b6c2fc23bf29a2c1e342d94b9a548132cc0bb5f2797938",
+      "atlas-evidence:quantum_hamming_15_7_3:views:5@22376067bb4b3168179abae849050b2d0b3f26891d3a9544a0e4a81900252974",
+      "atlas-evidence:quantum_hamming_15_7_3:categories:0@2ca75d3a9f7372bb9b68660e5f9e039d07710e19a48f1a5c210453867cfd5f2a",
+      "atlas-evidence:quantum_hamming_15_7_3:categories:1@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+      "atlas-evidence:quantum_hamming_15_7_3:decoders:0@504739818ea2853fb199be18037f264400300765dc087306ed550c36838fd7da",
+      "atlas-evidence:quantum_hamming_15_7_3:operations:0@0e85126208ca2bb779ae14d7da5d1e9d4ca9fd07987374f65ab23dff3291bc48",
+      "atlas-evidence:quantum_hamming_15_7_3:operations:1@9e0f99ff369b6ea5796e4fa13d9e8a8e559e403c6359302b03f8d670b9fbda47",
+      "atlas-evidence:quantum_hamming_15_7_3:operations:2@32a5ac79af8e6e59b92132690e13c3f3dbb06045d373d53b99c057f8b3c9ce65",
+      "atlas-evidence:quantum_hamming_15_7_3:relations:0@89c479e1a5831db6c7c6fd642802ca908b0743d771b3c1ae71832c9a6a02fc90",
+      "atlas-evidence:quantum_hamming_15_7_3:relations:1@e4c886979b42a602c066cd84e5bbc8dd193ae6c1bba6f8dd76c1a05e4d300ed8"
+    ],
+    "formalization_id": "atlas-formalization:quantum_hamming_15_7_3",
+    "instance_ids": [
+      "atlas-instance:quantum_hamming_15_7_3:n15"
+    ],
+    "page_id": "atlas-page:quantum_hamming_15_7_3",
+    "source_node_ids": [
+      "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:stab_15_7_3"
+    ]
+  },
+  "instances": [
+    {
+      "expected_comparison": "byte-and-semantic-identical",
+      "formal_ir_v1": {
+        "entry_record_sha256": "d20fe7ecc404d0d7d92ef70c64a84d8a99747f79e4a160563127a18b3808212f",
+        "payload_sha256": "2c815af934d5d41a1a568fe68dd867c3bbf79cb5031bf0a696353b778230e6ae",
+        "semantic_hash": "8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f"
+      },
+      "id": "atlas-instance:quantum_hamming_15_7_3:n15",
+      "label": "n15",
+      "lean_v1": {
+        "branch": "css-chain",
+        "certificate_ids": [
+          "certificate:8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f:small-exact-distance-enumeration:173c8abc7242a0ae71ecc82d27f80110f82a53cc11617852e1ec5c86d25d22dc@1",
+          "certificate:8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f:structural-validity:1cb1379fec9b24ecc1408aea1a131726ef97c5c56653972554c2dc55a88f6f12@1"
+        ],
+        "instance_record_sha256": "488b261b64a46559e1c26ff1b679701bf8662ef54c820e2485a253676c72ae25",
+        "lean_report_sha256": "89641dc0e0436a0d421ae32593d01df25f8a77b243cbf087fa699f6c94b44cfe",
+        "semantic_hash": "8ccac4ba6d7a6f1725dedc64d988e94f5e03b8a4616d27cc7bbda53aca4b150f"
+      },
+      "source_binding_status": "clean",
+      "source_sha256": "a169a70522d253a8f9e9ea8cbf37b0fd4c2fa7cdecf6e759dddeefb90f9996b1",
+      "v2_envelope_id": "formal-ir-v2:quantum_hamming_15_7_3:n15"
+    }
+  ],
+  "legacy_card": {
+    "categories": [
+      {
+        "id": "small-code",
+        "origin": {
+          "kind": "curated",
+          "ref": "steane1996simple"
+        }
+      },
+      {
+        "id": "css",
+        "origin": {
+          "kind": "verified"
+        }
+      }
+    ],
+    "decoders": [
+      {
+        "id": "lookup-table",
+        "noise": "one fixed block under a single physical-qubit Pauli error with perfect X- and Z-stabilizer syndromes",
+        "notes": "Read each nonzero four-bit syndrome as one of the fifteen Hamming columns. The Z-check syndrome locates an X component, the X-check syndrome locates a Z component, and simultaneous addresses identify a Y error. This exact finite rule is not a threshold claim; noisy extraction and concatenation require a circuit- or hierarchy-specific decoder.",
+        "refs": [
+          "gottesman1997stabilizer",
+          "steane1996simple"
+        ],
+        "status": "standard"
+      }
+    ],
+    "description": "A fixed CSS block whose qubits are labeled by the fifteen nonzero vectors of F_2^4. The four coordinate bits form a classical Hamming parity-check matrix, and using that same matrix for both X and Z checks gives eight commuting stabilizers. The code encodes seven qubits and corrects any one physical-qubit Pauli error. It is not the [[15,1,3]] quantum Reed–Muller code: that block is obtained only after six additional independent Z constraints fix six of these logical degrees of freedom.",
+    "eczoo": {
+      "classification": "exact-family",
+      "source": {
+        "blob_url": "https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/small_distance/small/15/stab_15_7_3.yml",
+        "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+        "page_url": "https://errorcorrectionzoo.org/c/stab_15_7_3",
+        "path": "codes/quantum/qubits/small_distance/small/15/stab_15_7_3.yml",
+        "repository_url": "https://github.com/errorcorrectionzoo/eczoo_data",
+        "retrieved_on": "2026-08-05",
+        "sha256": "4374e65a031268e497974fce1c6b083fc581f0a64f418ca733f28864d9f61315"
+      },
+      "status": "mapped",
+      "zoo_id": "stab_15_7_3"
+    },
+    "fit": {
+      "platforms": [
+        "hardware-agnostic-fixed-block",
+        "all-to-all-connected-register"
+      ],
+      "tasks": [
+        "exact-small-block-decoding",
+        "concatenated-quantum-memory",
+        "logical-automorphism-study"
+      ]
+    },
+    "id": "quantum_hamming_15_7_3",
+    "identity": {
+      "aliases": [
+        "15-qubit quantum Hamming code",
+        "15-qubit CSS Hamming block"
+      ],
+      "canonical_name": "Quantum Hamming code",
+      "variant": "fifteen-qubit CSS block"
+    },
+    "kind": "family",
+    "operations": [
+      {
+        "cost": "one layer of fifteen pairwise physical CNOTs; the pairing of the seven logical control-target pairs depends on the declared logical basis, and routing plus syndrome extraction are additional",
+        "gate": "CNOT between aligned blocks",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "gottesman1997stabilizer"
+        }
+      },
+      {
+        "cost": "one physical permutation of the fifteen nonzero-vector coordinates; hardware routing is additional and the induced seven-qubit symplectic action must be tracked in a chosen logical basis",
+        "gate": "logical Clifford transformations induced by GL(4,2)",
+        "level": "Clifford",
+        "mechanism": "transversal",
+        "origin": {
+          "kind": "claimed",
+          "ref": "grassl2013automorphisms"
+        }
+      },
+      {
+        "cost": "measure six independent Z-type normalizer constraints and condition the Pauli frame on their outcomes; only the selected remaining logical qubit is preserved",
+        "gate": "gauge-out to the [[15,1,3]] quantum Reed–Muller block",
+        "level": "code conversion with logical-dimension reduction",
+        "mechanism": "gauge-fixing",
+        "origin": {
+          "kind": "verified"
+        }
+      }
+    ],
+    "params": {},
+    "presentation": {
+      "guided_tour": {
+        "status": "available"
+      },
+      "orienting_view": {
+        "kind": "stabilizer-incidence",
+        "status": "available"
+      }
+    },
+    "realizations": [],
+    "refs": [
+      "calderbank1996good",
+      "steane1996simple",
+      "gottesman1997stabilizer",
+      "grassl2013automorphisms",
+      "steane1996quantumrm"
+    ],
+    "relations": [
+      {
+        "how": "This fixed block is the four-coordinate member of the binary CSS quantum Hamming construction. The relation records that family specialization without replacing this EC-Zoo-mapped fixed-block identity by the variable-length family.",
+        "refs": [
+          "steane1996simple",
+          "calderbank1996good"
+        ],
+        "target": "quantum_hamming_css",
+        "type": "special_case_of"
+      },
+      {
+        "how": "In the shared ordering of the fifteen nonzero four-bit labels, retain the four Hamming X checks and enlarge the four-dimensional Hamming Z row space to the ten-dimensional orthogonal complement of the coordinate rows plus the all-one row. The six added commuting Z constraints fix six Hamming logical degrees of freedom, changing k from seven to one. The entry regression verifies both row-space containment and the target constructor, so the two blocks are related by gauge-out rather than identified as alternative presentations.",
+        "refs": [
+          "steane1996simple",
+          "steane1996quantumrm"
+        ],
+        "target": "quantum_reed_muller_15",
+        "type": "gauge_fixes_to"
+      }
+    ],
+    "tier": "T2",
+    "views": [
+      {
+        "description": "Duplicating the four binary Hamming rows into X and Z sectors gives eight commuting symplectic generators. This executable matrix fixes qubit and syndrome ordering for rank, centralizer, and exact-distance calculations.",
+        "origin": {
+          "converter": "quantum_hamming_15_7_3.build -> CheckMatrix.from_css",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "steane1996simple",
+          "calderbank1996good"
+        ],
+        "rung": "R1",
+        "type": "symplectic-css-checks"
+      },
+      {
+        "description": "Order the columns as 0001, 0010, ..., 1111. Every nonzero four-bit syndrome is therefore the address of exactly one physical qubit. The four coordinate rows are mutually orthogonal over F_2, so duplicating them as X and Z checks produces a commuting CSS presentation.",
+        "origin": {
+          "kind": "canonical"
+        },
+        "refs": [
+          "steane1996simple",
+          "calderbank1996good"
+        ],
+        "rung": "R2",
+        "type": "hamming-column-css"
+      },
+      {
+        "description": "A single X error anticommutes with the Z checks in the column named by its location, and a single Z error gives the same address in the X syndrome. A Y error activates both sectors. Thus the classical Hamming lookup rule survives intact, once for each Pauli component.",
+        "origin": {
+          "converter": "constructor.HAMMING_CHECKS column lookup",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "gottesman1997stabilizer"
+        ],
+        "rung": "R5",
+        "type": "syndrome-address"
+      },
+      {
+        "description": "The [[15,7,3]] stabilizer is a strict subgroup of the repository's [[15,1,3]] quantum Reed–Muller stabilizer in the shared nonzero-vector qubit order. Their four X checks agree. The Hamming Z row space sits inside the Reed–Muller Z row space, whose six additional independent rows fix six Hamming logical Z values and leave one protected qubit.",
+        "origin": {
+          "converter": "constructor.reed_muller_gauge_out_witness + qeclib.gf2.rank",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "steane1996simple",
+          "steane1996quantumrm"
+        ],
+        "rung": "R1",
+        "type": "stabilizer-containment"
+      },
+      {
+        "description": "GL(4,2) acts on the fifteen nonzero column labels. Each invertible linear relabeling preserves the Hamming row space, hence gives a physical coordinate permutation that preserves the stabilizer. Its logical action must still be reduced in the fourteen-dimensional logical symplectic quotient; it is not merely a relabeling of seven named logical qubits.",
+        "origin": {
+          "kind": "curated",
+          "ref": "grassl2013automorphisms"
+        },
+        "refs": [
+          "grassl2013automorphisms"
+        ],
+        "rung": "R5",
+        "type": "finite-geometry-automorphisms"
+      },
+      {
+        "description": "The word “Hamming” refers to the inherited classical parity-check construction, not saturation of the nondegenerate quantum Hamming bound. The constructor-derived n, k, and distance leave unused syndrome space after all single-qubit Pauli errors are counted.",
+        "origin": {
+          "converter": "instance claims + single-error sphere count",
+          "kind": "derived",
+          "version": "v1"
+        },
+        "refs": [
+          "gottesman1997stabilizer"
+        ],
+        "rung": "R5",
+        "type": "hamming-bound-audit"
+      }
+    ],
+    "visual_instance": "n15"
+  },
+  "page": {
+    "assertion_subject_entity_id": "eczoo-entity:stab_15_7_3#object",
+    "completion_scopes": [
+      {
+        "authority": "existing Atlas completion evidence",
+        "entity_id": "eczoo-entity:stab_15_7_3#object",
+        "status": "preserved",
+        "tier": "T2"
+      }
+    ],
+    "composition": "exact-clean",
+    "id": "atlas-page:quantum_hamming_15_7_3",
+    "presented_entity_ids": [
+      "eczoo-entity:stab_15_7_3#object"
+    ],
+    "primary_entity_id": "eczoo-entity:stab_15_7_3#object",
+    "redirects": [],
+    "route": "/entries/quantum_hamming_15_7_3.html",
+    "route_action": "preserve-stable-route",
+    "route_continuity": "same-route-no-redirect",
+    "source_path": "atlas/quantum_hamming_15_7_3"
+  },
+  "parent_content": null,
+  "projection": {
+    "method": "embedded-utf8-source-v1",
+    "source_sha256": "582fd8d9498df5725735c08d93fb76b846cfcd610714d64b378e93736bb6fd2f",
+    "status": "exact"
+  },
+  "schema": "qec-atlas-entry-card-v2",
+  "scoped_facets": {
+    "categories": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "small-code",
+          "origin": {
+            "kind": "curated",
+            "ref": "steane1996simple"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:categories:0@2ca75d3a9f7372bb9b68660e5f9e039d07710e19a48f1a5c210453867cfd5f2a",
+        "field": "categories",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:categories:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/categories/0",
+        "source_sha256": "2ca75d3a9f7372bb9b68660e5f9e039d07710e19a48f1a5c210453867cfd5f2a",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:categories:0@sha256:2ca75d3a9f7372bb9b68660e5f9e039d07710e19a48f1a5c210453867cfd5f2a"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "css",
+          "origin": {
+            "kind": "verified"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:categories:1@dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "field": "categories",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:categories:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/categories/1",
+        "source_sha256": "dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:categories:1@sha256:dd3160d8a0e3ae6840f3174322cd8d7b015ef366a122703663f89b92fdd6c418"
+      }
+    ],
+    "decoders": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "id": "lookup-table",
+          "noise": "one fixed block under a single physical-qubit Pauli error with perfect X- and Z-stabilizer syndromes",
+          "notes": "Read each nonzero four-bit syndrome as one of the fifteen Hamming columns. The Z-check syndrome locates an X component, the X-check syndrome locates a Z component, and simultaneous addresses identify a Y error. This exact finite rule is not a threshold claim; noisy extraction and concatenation require a circuit- or hierarchy-specific decoder.",
+          "refs": [
+            "gottesman1997stabilizer",
+            "steane1996simple"
+          ],
+          "status": "standard"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:decoders:0@504739818ea2853fb199be18037f264400300765dc087306ed550c36838fd7da",
+        "field": "decoders",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:decoders:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/decoders/0",
+        "source_sha256": "504739818ea2853fb199be18037f264400300765dc087306ed550c36838fd7da",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:decoders:0@sha256:504739818ea2853fb199be18037f264400300765dc087306ed550c36838fd7da"
+      }
+    ],
+    "operations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one layer of fifteen pairwise physical CNOTs; the pairing of the seven logical control-target pairs depends on the declared logical basis, and routing plus syndrome extraction are additional",
+          "gate": "CNOT between aligned blocks",
+          "level": "Clifford",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "claimed",
+            "ref": "gottesman1997stabilizer"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:operations:0@0e85126208ca2bb779ae14d7da5d1e9d4ca9fd07987374f65ab23dff3291bc48",
+        "field": "operations",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:operations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/operations/0",
+        "source_sha256": "0e85126208ca2bb779ae14d7da5d1e9d4ca9fd07987374f65ab23dff3291bc48",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:operations:0@sha256:0e85126208ca2bb779ae14d7da5d1e9d4ca9fd07987374f65ab23dff3291bc48"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "one physical permutation of the fifteen nonzero-vector coordinates; hardware routing is additional and the induced seven-qubit symplectic action must be tracked in a chosen logical basis",
+          "gate": "logical Clifford transformations induced by GL(4,2)",
+          "level": "Clifford",
+          "mechanism": "transversal",
+          "origin": {
+            "kind": "claimed",
+            "ref": "grassl2013automorphisms"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:operations:1@9e0f99ff369b6ea5796e4fa13d9e8a8e559e403c6359302b03f8d670b9fbda47",
+        "field": "operations",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:operations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/operations/1",
+        "source_sha256": "9e0f99ff369b6ea5796e4fa13d9e8a8e559e403c6359302b03f8d670b9fbda47",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:operations:1@sha256:9e0f99ff369b6ea5796e4fa13d9e8a8e559e403c6359302b03f8d670b9fbda47"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "cost": "measure six independent Z-type normalizer constraints and condition the Pauli frame on their outcomes; only the selected remaining logical qubit is preserved",
+          "gate": "gauge-out to the [[15,1,3]] quantum Reed–Muller block",
+          "level": "code conversion with logical-dimension reduction",
+          "mechanism": "gauge-fixing",
+          "origin": {
+            "kind": "verified"
+          }
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:operations:2@32a5ac79af8e6e59b92132690e13c3f3dbb06045d373d53b99c057f8b3c9ce65",
+        "field": "operations",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:operations:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/operations/2",
+        "source_sha256": "32a5ac79af8e6e59b92132690e13c3f3dbb06045d373d53b99c057f8b3c9ce65",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:operations:2@sha256:32a5ac79af8e6e59b92132690e13c3f3dbb06045d373d53b99c057f8b3c9ce65"
+      }
+    ],
+    "realizations": [],
+    "relations": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "This fixed block is the four-coordinate member of the binary CSS quantum Hamming construction. The relation records that family specialization without replacing this EC-Zoo-mapped fixed-block identity by the variable-length family.",
+          "refs": [
+            "steane1996simple",
+            "calderbank1996good"
+          ],
+          "target": "quantum_hamming_css",
+          "type": "special_case_of"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:relations:0@89c479e1a5831db6c7c6fd642802ca908b0743d771b3c1ae71832c9a6a02fc90",
+        "field": "relations",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:relations:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/relations/0",
+        "source_sha256": "89c479e1a5831db6c7c6fd642802ca908b0743d771b3c1ae71832c9a6a02fc90",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:relations:0@sha256:89c479e1a5831db6c7c6fd642802ca908b0743d771b3c1ae71832c9a6a02fc90"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "how": "In the shared ordering of the fifteen nonzero four-bit labels, retain the four Hamming X checks and enlarge the four-dimensional Hamming Z row space to the ten-dimensional orthogonal complement of the coordinate rows plus the all-one row. The six added commuting Z constraints fix six Hamming logical degrees of freedom, changing k from seven to one. The entry regression verifies both row-space containment and the target constructor, so the two blocks are related by gauge-out rather than identified as alternative presentations.",
+          "refs": [
+            "steane1996simple",
+            "steane1996quantumrm"
+          ],
+          "target": "quantum_reed_muller_15",
+          "type": "gauge_fixes_to"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:relations:1@e4c886979b42a602c066cd84e5bbc8dd193ae6c1bba6f8dd76c1a05e4d300ed8",
+        "field": "relations",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:relations:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/relations/1",
+        "source_sha256": "e4c886979b42a602c066cd84e5bbc8dd193ae6c1bba6f8dd76c1a05e4d300ed8",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:relations:1@sha256:e4c886979b42a602c066cd84e5bbc8dd193ae6c1bba6f8dd76c1a05e4d300ed8"
+      }
+    ],
+    "views": [
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Duplicating the four binary Hamming rows into X and Z sectors gives eight commuting symplectic generators. This executable matrix fixes qubit and syndrome ordering for rank, centralizer, and exact-distance calculations.",
+          "origin": {
+            "converter": "quantum_hamming_15_7_3.build -> CheckMatrix.from_css",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "steane1996simple",
+            "calderbank1996good"
+          ],
+          "rung": "R1",
+          "type": "symplectic-css-checks"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:0@21b708f905a15483cf227b25ca1758cc2a88b490dc80ad76295b7972b3b59bf9",
+        "field": "views",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:views:0",
+        "index": 0,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/0",
+        "source_sha256": "21b708f905a15483cf227b25ca1758cc2a88b490dc80ad76295b7972b3b59bf9",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:0@sha256:21b708f905a15483cf227b25ca1758cc2a88b490dc80ad76295b7972b3b59bf9"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "Order the columns as 0001, 0010, ..., 1111. Every nonzero four-bit syndrome is therefore the address of exactly one physical qubit. The four coordinate rows are mutually orthogonal over F_2, so duplicating them as X and Z checks produces a commuting CSS presentation.",
+          "origin": {
+            "kind": "canonical"
+          },
+          "refs": [
+            "steane1996simple",
+            "calderbank1996good"
+          ],
+          "rung": "R2",
+          "type": "hamming-column-css"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:1@b68c44042040153b5c3d9404b818648ff8ec58f5d24815f787995ccba00c07ab",
+        "field": "views",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:views:1",
+        "index": 1,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/1",
+        "source_sha256": "b68c44042040153b5c3d9404b818648ff8ec58f5d24815f787995ccba00c07ab",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:1@sha256:b68c44042040153b5c3d9404b818648ff8ec58f5d24815f787995ccba00c07ab"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "A single X error anticommutes with the Z checks in the column named by its location, and a single Z error gives the same address in the X syndrome. A Y error activates both sectors. Thus the classical Hamming lookup rule survives intact, once for each Pauli component.",
+          "origin": {
+            "converter": "constructor.HAMMING_CHECKS column lookup",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "gottesman1997stabilizer"
+          ],
+          "rung": "R5",
+          "type": "syndrome-address"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:2@3d5c89be0fbca23ab52d180fd26a4b2d3db04dac9d26e4bfc4a0a02dfbd05828",
+        "field": "views",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:views:2",
+        "index": 2,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/2",
+        "source_sha256": "3d5c89be0fbca23ab52d180fd26a4b2d3db04dac9d26e4bfc4a0a02dfbd05828",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:2@sha256:3d5c89be0fbca23ab52d180fd26a4b2d3db04dac9d26e4bfc4a0a02dfbd05828"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The [[15,7,3]] stabilizer is a strict subgroup of the repository's [[15,1,3]] quantum Reed–Muller stabilizer in the shared nonzero-vector qubit order. Their four X checks agree. The Hamming Z row space sits inside the Reed–Muller Z row space, whose six additional independent rows fix six Hamming logical Z values and leave one protected qubit.",
+          "origin": {
+            "converter": "constructor.reed_muller_gauge_out_witness + qeclib.gf2.rank",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "steane1996simple",
+            "steane1996quantumrm"
+          ],
+          "rung": "R1",
+          "type": "stabilizer-containment"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:3@c01e747b531e0734515719b9d06121b6fa359914b840b31b76223f148330419b",
+        "field": "views",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:views:3",
+        "index": 3,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/3",
+        "source_sha256": "c01e747b531e0734515719b9d06121b6fa359914b840b31b76223f148330419b",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:3@sha256:c01e747b531e0734515719b9d06121b6fa359914b840b31b76223f148330419b"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "GL(4,2) acts on the fifteen nonzero column labels. Each invertible linear relabeling preserves the Hamming row space, hence gives a physical coordinate permutation that preserves the stabilizer. Its logical action must still be reduced in the fourteen-dimensional logical symplectic quotient; it is not merely a relabeling of seven named logical qubits.",
+          "origin": {
+            "kind": "curated",
+            "ref": "grassl2013automorphisms"
+          },
+          "refs": [
+            "grassl2013automorphisms"
+          ],
+          "rung": "R5",
+          "type": "finite-geometry-automorphisms"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:4@99068fad6da9676637b6c2fc23bf29a2c1e342d94b9a548132cc0bb5f2797938",
+        "field": "views",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:views:4",
+        "index": 4,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/4",
+        "source_sha256": "99068fad6da9676637b6c2fc23bf29a2c1e342d94b9a548132cc0bb5f2797938",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:4@sha256:99068fad6da9676637b6c2fc23bf29a2c1e342d94b9a548132cc0bb5f2797938"
+      },
+      {
+        "applies_to": {
+          "id": "eczoo-entity:stab_15_7_3#object",
+          "kind": "entity"
+        },
+        "content": {
+          "description": "The word “Hamming” refers to the inherited classical parity-check construction, not saturation of the nondegenerate quantum Hamming bound. The constructor-derived n, k, and distance leave unused syndrome space after all single-qubit Pauli errors are counted.",
+          "origin": {
+            "converter": "instance claims + single-error sphere count",
+            "kind": "derived",
+            "version": "v1"
+          },
+          "refs": [
+            "gottesman1997stabilizer"
+          ],
+          "rung": "R5",
+          "type": "hamming-bound-audit"
+        },
+        "evidence_id": "atlas-evidence:quantum_hamming_15_7_3:views:5@22376067bb4b3168179abae849050b2d0b3f26891d3a9544a0e4a81900252974",
+        "field": "views",
+        "id": "atlas-assertion:quantum_hamming_15_7_3:views:5",
+        "index": 5,
+        "legacy_scope": "subject",
+        "migration_action": "materialize-explicit-scope",
+        "source_locator": "quantum_hamming_15_7_3/card.yaml#/views/5",
+        "source_sha256": "22376067bb4b3168179abae849050b2d0b3f26891d3a9544a0e4a81900252974",
+        "version_id": "atlas-assertion:quantum_hamming_15_7_3:views:5@sha256:22376067bb4b3168179abae849050b2d0b3f26891d3a9544a0e4a81900252974"
+      }
+    ]
+  },
+  "source": {
+    "collection": "atlas",
+    "encoding": "utf-8",
+    "entry_id": "quantum_hamming_15_7_3",
+    "path": "atlas/quantum_hamming_15_7_3/card.yaml",
+    "sha256": "582fd8d9498df5725735c08d93fb76b846cfcd610714d64b378e93736bb6fd2f",
+    "text": "id: quantum_hamming_15_7_3\nkind: family\nidentity:\n  canonical_name: \"Quantum Hamming code\"\n  variant: \"fifteen-qubit CSS block\"\n  aliases:\n    - \"15-qubit quantum Hamming code\"\n    - \"15-qubit CSS Hamming block\"\npresentation:\n  orienting_view: {status: available, kind: stabilizer-incidence}\n  guided_tour: {status: available}\neczoo:\n  status: mapped\n  zoo_id: stab_15_7_3\n  classification: exact-family\n  source:\n    repository_url: https://github.com/errorcorrectionzoo/eczoo_data\n    commit: b2437d9e2dc09284e04c66ef72ee81b7ed7bd129\n    retrieved_on: \"2026-08-05\"\n    path: codes/quantum/qubits/small_distance/small/15/stab_15_7_3.yml\n    sha256: 4374e65a031268e497974fce1c6b083fc581f0a64f418ca733f28864d9f61315\n    page_url: https://errorcorrectionzoo.org/c/stab_15_7_3\n    blob_url: https://github.com/errorcorrectionzoo/eczoo_data/blob/b2437d9e2dc09284e04c66ef72ee81b7ed7bd129/codes/quantum/qubits/small_distance/small/15/stab_15_7_3.yml\ndescription: >-\n  A fixed CSS block whose qubits are labeled by the fifteen nonzero vectors\n  of F_2^4. The four coordinate bits form a classical Hamming parity-check\n  matrix, and using that same matrix for both X and Z checks gives eight\n  commuting stabilizers. The code encodes seven qubits and corrects any one\n  physical-qubit Pauli error. It is not the [[15,1,3]] quantum Reed–Muller\n  code: that block is obtained only after six additional independent Z\n  constraints fix six of these logical degrees of freedom.\nviews:\n  - rung: R1\n    type: symplectic-css-checks\n    description: >-\n      Duplicating the four binary Hamming rows into X and Z sectors gives eight\n      commuting symplectic generators. This executable matrix fixes qubit and\n      syndrome ordering for rank, centralizer, and exact-distance calculations.\n    origin:\n      kind: derived\n      converter: \"quantum_hamming_15_7_3.build -> CheckMatrix.from_css\"\n      version: \"v1\"\n    refs: [steane1996simple, calderbank1996good]\n  - rung: R2\n    type: hamming-column-css\n    description: >-\n      Order the columns as 0001, 0010, ..., 1111. Every nonzero four-bit\n      syndrome is therefore the address of exactly one physical qubit. The\n      four coordinate rows are mutually orthogonal over F_2, so duplicating\n      them as X and Z checks produces a commuting CSS presentation.\n    origin: {kind: canonical}\n    refs: [steane1996simple, calderbank1996good]\n  - rung: R5\n    type: syndrome-address\n    description: >-\n      A single X error anticommutes with the Z checks in the column named by\n      its location, and a single Z error gives the same address in the X\n      syndrome. A Y error activates both sectors. Thus the classical Hamming\n      lookup rule survives intact, once for each Pauli component.\n    origin:\n      kind: derived\n      converter: \"constructor.HAMMING_CHECKS column lookup\"\n      version: \"v1\"\n    refs: [gottesman1997stabilizer]\n  - rung: R1\n    type: stabilizer-containment\n    description: >-\n      The [[15,7,3]] stabilizer is a strict subgroup of the repository's\n      [[15,1,3]] quantum Reed–Muller stabilizer in the shared nonzero-vector\n      qubit order. Their four X checks agree. The Hamming Z row space sits\n      inside the Reed–Muller Z row space, whose six additional independent\n      rows fix six Hamming logical Z values and leave one protected qubit.\n    origin:\n      kind: derived\n      converter: \"constructor.reed_muller_gauge_out_witness + qeclib.gf2.rank\"\n      version: \"v1\"\n    refs: [steane1996simple, steane1996quantumrm]\n  - rung: R5\n    type: finite-geometry-automorphisms\n    description: >-\n      GL(4,2) acts on the fifteen nonzero column labels. Each invertible\n      linear relabeling preserves the Hamming row space, hence gives a\n      physical coordinate permutation that preserves the stabilizer. Its\n      logical action must still be reduced in the fourteen-dimensional\n      logical symplectic quotient; it is not merely a relabeling of seven\n      named logical qubits.\n    origin: {kind: curated, ref: grassl2013automorphisms}\n    refs: [grassl2013automorphisms]\n  - rung: R5\n    type: hamming-bound-audit\n    description: >-\n      The word “Hamming” refers to the inherited classical parity-check\n      construction, not saturation of the nondegenerate quantum Hamming\n      bound. The constructor-derived n, k, and distance leave unused syndrome\n      space after all single-qubit Pauli errors are counted.\n    origin:\n      kind: derived\n      converter: \"instance claims + single-error sphere count\"\n      version: \"v1\"\n    refs: [gottesman1997stabilizer]\ncategories:\n  - {id: small-code, origin: {kind: curated, ref: steane1996simple}}\n  - {id: css, origin: {kind: verified}}\nrefs:\n  - calderbank1996good\n  - steane1996simple\n  - gottesman1997stabilizer\n  - grassl2013automorphisms\n  - steane1996quantumrm\nparams: {}\nvisual_instance: n15\ntier: T2\nfit:\n  platforms:\n    - hardware-agnostic-fixed-block\n    - all-to-all-connected-register\n  tasks:\n    - exact-small-block-decoding\n    - concatenated-quantum-memory\n    - logical-automorphism-study\ndecoders:\n  - id: lookup-table\n    status: standard\n    noise: >-\n      one fixed block under a single physical-qubit Pauli error with perfect\n      X- and Z-stabilizer syndromes\n    notes: >-\n      Read each nonzero four-bit syndrome as one of the fifteen Hamming\n      columns. The Z-check syndrome locates an X component, the X-check\n      syndrome locates a Z component, and simultaneous addresses identify a\n      Y error. This exact finite rule is not a threshold claim; noisy\n      extraction and concatenation require a circuit- or hierarchy-specific\n      decoder.\n    refs: [gottesman1997stabilizer, steane1996simple]\nrealizations: []\nrelations:\n  - type: special_case_of\n    target: quantum_hamming_css\n    how: >-\n      This fixed block is the four-coordinate member of the binary CSS\n      quantum Hamming construction. The relation records that family\n      specialization without replacing this EC-Zoo-mapped fixed-block\n      identity by the variable-length family.\n    refs: [steane1996simple, calderbank1996good]\n  - type: gauge_fixes_to\n    target: quantum_reed_muller_15\n    how: >-\n      In the shared ordering of the fifteen nonzero four-bit labels, retain\n      the four Hamming X checks and enlarge the four-dimensional Hamming Z row\n      space to the ten-dimensional orthogonal complement of the coordinate\n      rows plus the all-one row. The six added commuting Z constraints fix\n      six Hamming logical degrees of freedom, changing k from seven to one.\n      The entry regression verifies both row-space containment and the target\n      constructor, so the two blocks are related by gauge-out rather than\n      identified as alternative presentations.\n    refs: [steane1996simple, steane1996quantumrm]\noperations:\n  - gate: \"CNOT between aligned blocks\"\n    mechanism: transversal\n    level: \"Clifford\"\n    cost: >-\n      one layer of fifteen pairwise physical CNOTs; the pairing of the seven\n      logical control-target pairs depends on the declared logical basis, and\n      routing plus syndrome extraction are additional\n    origin: {kind: claimed, ref: gottesman1997stabilizer}\n  - gate: \"logical Clifford transformations induced by GL(4,2)\"\n    mechanism: transversal\n    level: \"Clifford\"\n    cost: >-\n      one physical permutation of the fifteen nonzero-vector coordinates;\n      hardware routing is additional and the induced seven-qubit symplectic\n      action must be tracked in a chosen logical basis\n    origin: {kind: claimed, ref: grassl2013automorphisms}\n  - gate: \"gauge-out to the [[15,1,3]] quantum Reed–Muller block\"\n    mechanism: gauge-fixing\n    level: \"code conversion with logical-dimension reduction\"\n    cost: >-\n      measure six independent Z-type normalizer constraints and condition the\n      Pauli frame on their outcomes; only the selected remaining logical\n      qubit is preserved\n    origin: {kind: verified}\n",
+    "version": "qec-atlas-card-v1"
+  },
+  "source_binding": {
+    "binding_state": "clean",
+    "legacy_source": {
+      "commit": "b2437d9e2dc09284e04c66ef72ee81b7ed7bd129",
+      "continuity": "same-path-same-bytes",
+      "path": "codes/quantum/qubits/small_distance/small/15/stab_15_7_3.yml",
+      "sha256": "4374e65a031268e497974fce1c6b083fc581f0a64f418ca733f28864d9f61315",
+      "zoo_id": "stab_15_7_3"
+    },
+    "source_commit": "5c11f03d77895fe46564fe792288304fe4b6a998",
+    "source_node_id": "eczoo-source:5c11f03d77895fe46564fe792288304fe4b6a998:stab_15_7_3",
+    "source_path": "codes/quantum/qubits/small_distance/small/15/stab_15_7_3.yml",
+    "source_sha256": "4374e65a031268e497974fce1c6b083fc581f0a64f418ca733f28864d9f61315",
+    "t206_entity_ids": [
+      "eczoo-entity:stab_15_7_3#object"
+    ],
+    "target_denotation_entity_ids": [
+      "eczoo-entity:stab_15_7_3#object"
+    ],
+    "target_disposition": "atomic"
+  },
+  "target_version": "entry-ontology-v2"
+}
