@@ -1,0 +1,59 @@
+version: 1
+title: "Shor code: two repetition codes in one syndrome"
+subtitle: "Within-block Z pairs diagnose bit flips; between-block X parities diagnose phase flips."
+lattices:
+  main: {entry: shor_nine, label: "three repetition blocks of three qubits"}
+item_notes:
+  main:
+    incidence:
+      "0":
+        label: "First within-block Z pair"
+        explanation: "ZZ_______ compares the first two positions of the first repetition block."
+      "1":
+        label: "Second within-block Z pair"
+        explanation: "_ZZ______ compares the final two positions of the first block."
+      "2":
+        label: "Middle-block Z pair"
+        explanation: "___ZZ____ begins the same two-check pattern in the second block."
+      "6":
+        label: "First between-block X parity"
+        explanation: "XXXXXX___ compares the phase parity of the first two repetition blocks."
+      "7":
+        label: "Second between-block X parity"
+        explanation: "___XXXXXX compares the phase parity of the final two blocks."
+steps:
+  - title: "Partition the data into three repetition blocks"
+    narrative: "The node labels expose three blocks, each with three positions. Six short Z-pair relations live inside blocks, while two long X relations couple neighboring blocks."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "shor_nine incidence block coordinates and supports"}
+    refs: [shor1995scheme]
+  - title: "A Z pair locates a bit-flip component"
+    narrative: "Within the first block, ZZ_______ anticommutes with X or Y on exactly one of its two positions. Together with the adjacent Z pair, it gives the ordinary repetition-code syndrome for that block."
+    state: {lattice: main, mode: incidence, filter: Z, highlight: 0}
+    origin: {kind: verified, method: "Pauli commutation with shor_nine.STABILIZERS[0:2]"}
+    refs: [shor1995scheme]
+  - title: "The same local pattern repeats in every block"
+    narrative: "The highlighted relation starts the identical Z-pair pattern in the middle block. Repetition of the check geometry is literal concatenation structure, not merely a naming analogy."
+    state: {lattice: main, mode: incidence, filter: Z, highlight: 2}
+    origin: {kind: verified, method: "shor_nine.STABILIZERS[2]"}
+    refs: [shor1995scheme]
+  - title: "An X relation compares block phases"
+    narrative: "XXXXXX___ spans the first two blocks. A Z or Y fault anywhere in either block flips this outer phase-parity bit; its exact position inside a block is intentionally degenerate."
+    state: {lattice: main, mode: incidence, filter: X, highlight: 6}
+    origin: {kind: verified, method: "Pauli commutation with shor_nine.STABILIZERS[6]"}
+    refs: [shor1995scheme]
+  - title: "The second X relation completes outer repetition"
+    narrative: "___XXXXXX overlaps the middle and final blocks. The pair of long-check syndrome bits identifies which block carries a phase-flip component, exactly as a three-bit repetition code identifies one bad position."
+    state: {lattice: main, mode: incidence, filter: X, highlight: 7}
+    origin: {kind: verified, method: "Pauli commutation with shor_nine.STABILIZERS[6:8]"}
+    refs: [shor1995scheme]
+  - title: "Degeneracy is useful, not ambiguity"
+    narrative: "Phase faults at different positions of the same inner block can share a syndrome because their product is a Z-pair stabilizer. They act identically on the codespace, so the shared syndrome still supports correction."
+    state: {lattice: main, mode: incidence, filter: all, highlight: 1}
+    origin: {kind: verified, method: "stabilizer equivalence of within-block Z faults"}
+    refs: [shor1995scheme]
+  - title: "Now separate X, Z, and Y components"
+    narrative: "Choose one data node and predict which short and long relations anticommute with X, Z, and Y there. Y activates both concatenated channels, showing how the CSS decomposition handles an arbitrary Pauli fault."
+    state: {lattice: main, mode: incidence, filter: all}
+    origin: {kind: verified, method: "constructor-derived-scene-v2"}
+    refs: [shor1995scheme]
