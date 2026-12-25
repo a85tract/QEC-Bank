@@ -54,13 +54,15 @@ codes can be recomputed this way.
 
 ## Codes with full source
 
-`codes/` holds the entry text, the instance data, and the constructor for 13
-codes: the [[4,2,2]] code, the [[5,1,3]] code, the Steane code, the
-[[15,1,3]] quantum Reed-Muller code, the 6.6.6 color code, the surface code,
-the toric code, the Bacon-Shor code, the honeycomb Floquet code, the
-dynamic-automorphism 2D color code, the bivariate bicycle codes, the quantum
-expander code, and the Haah cubic code. The remaining entries are published
-as data under `exports/` and on the site.
+`codes/` holds the entry text, the instance data, and the constructor for 16
+of the 185 codes: the quantum repetition code, the [[4,2,2]] code, the
+[[5,1,3]] code, the Steane code, the Shor nine-qubit code, the [[15,1,3]]
+quantum Reed-Muller code, the [[15,7,3]] quantum Hamming code, the 6.6.6 color
+code, the surface code, the toric code, the Bacon-Shor code, the honeycomb
+Floquet code, the dynamic-automorphism 2D color code, the bivariate bicycle
+codes, the quantum expander code, and the Haah cubic code. The remaining
+entries are published as data under `exports/` and on the site. We are
+releasing their source in batches.
 
 ## Running the tests
 
@@ -71,7 +73,8 @@ python -m pytest
 
 The suite covers the `qeclib` modules. It also rebuilds every instance
 recorded under `codes/` and recomputes its `verified` values of n and k, and
-of d for instances of up to 40 qubits.
+of d for instances of up to 40 qubits. It also checks a few structural
+statements, such as how the [[15,7,3]] code extends to the [[15,1,3]] code.
 
 ## License
 
